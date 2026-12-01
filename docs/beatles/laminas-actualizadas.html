@@ -18,16 +18,16 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact;font-family:Ralew
 .pie b{color:var(--turq-p);font-weight:700;letter-spacing:.1em}
 /* portada */
 .portada{background:var(--selva);color:#FAF6EF}
-.portada .foto{position:absolute;right:0;top:0;width:700px;height:1125px;background:url(img/cavern.jpg) 88% center/cover}
-.portada .foto:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--selva) 0,rgba(31,43,32,0) 22%)}
+.portada .foto{position:absolute;right:0;top:0;width:1150px;height:1125px;background:url(img/beatles.jpg) 62% 45%/cover}
+.portada .foto:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--selva) 0,rgba(31,43,32,.85) 14%,rgba(31,43,32,0) 42%)}
 .portada .marca{position:absolute;left:115px;top:85px}
 .portada .marca img{width:117px;height:117px}
 .portada .marca b{font-size:22px}.portada .marca i{color:#cfcac0;font-size:22px}
 .portada h1{position:absolute;left:112px;top:270px;margin:0;font-weight:300;font-size:142px;line-height:.95;letter-spacing:-.01em}
 .portada h2{position:absolute;left:112px;top:548px;margin:0;font-weight:300;font-style:italic;font-size:80px;color:var(--turq)}
-.portada .bajada{position:absolute;left:113px;top:670px;width:1100px;font-size:34px;font-weight:300;line-height:1.5}
+.portada .bajada{position:absolute;left:113px;top:655px;width:900px;font-size:34px;font-weight:300;line-height:1.5}
 .portada .bajada b{font-weight:600}.portada .bajada em{color:var(--turq)}
-.portada .fechas{position:absolute;left:113px;top:808px;font-size:44px;font-weight:600;letter-spacing:.01em}
+.portada .fechas{position:absolute;left:113px;top:852px;font-size:44px;font-weight:600;letter-spacing:.01em}
 .portada .datos{position:absolute;left:113px;top:978px;display:flex}
 .portada .dato{padding:0 36px;border-left:2px solid #4a554b}.portada .dato:first-child{padding-left:0;border:0}
 .portada .dato b{display:block;color:var(--turq);font-weight:500;font-size:36px}
@@ -79,6 +79,22 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact;font-family:Ralew
 .caja.amarilla{background:var(--amarillo);border:0;border-top:9px solid var(--negro);padding-top:40px}
 .caja.amarilla small{color:var(--negro);font-weight:800}
 .caja.amarilla p{font-weight:700;color:var(--negro);font-size:27px;line-height:1.4}
+/* vuelos */
+.vue .cab{position:absolute;left:100px;right:100px;top:55px;display:flex;justify-content:space-between;align-items:center}
+.vue .cancion{position:absolute;left:100px;top:172px;font-style:italic;font-weight:300;color:var(--turq-p);font-size:36px}
+.vue .cancion:before{content:"";display:inline-block;width:40px;height:2px;background:var(--turq-p);vertical-align:middle;margin-right:18px}
+.vue h2{position:absolute;left:100px;top:222px;margin:0;font-weight:300;font-size:72px}
+.vue h2 em{color:var(--turq-p)}
+.vue .sello{position:absolute;right:100px;top:240px;border:3px solid var(--turq-p);color:var(--turq-p);font-weight:700;font-size:20px;letter-spacing:.28em;padding:14px 22px}
+.vue table{position:absolute;left:100px;right:100px;top:380px;width:1800px;border-collapse:collapse}
+.vue th{text-align:left;font-weight:600;font-size:18px;letter-spacing:.28em;color:var(--turq-p);padding:0 20px 18px;border-bottom:3px solid var(--turq)}
+.vue td{padding:26px 20px;border-bottom:2px solid var(--linea);font-size:30px;font-weight:400;vertical-align:top}
+.vue td small{display:block;font-size:17px;color:var(--gris);margin-top:4px;letter-spacing:.04em}
+.vue td.tramo{font-weight:700;font-size:22px;letter-spacing:.2em;color:var(--turq-p)}
+.vue td b{font-weight:600}
+.vue tr.sep td{border-bottom:3px solid var(--turq)}
+.vue .nota{position:absolute;left:100px;right:100px;top:960px;font-size:20px;color:var(--gris)}
+
 </style></head><body>
 
 <!-- 01 PORTADA -->
@@ -156,6 +172,20 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact;font-family:Ralew
     <div class="caja"><small>ALOJAMIENTO</small><p>9 noches de alojamiento en hoteles 4 estrellas con desayuno.</p></div>
   </div>
   <div class="pie"><span>THE BEATLE EXPERIENCE · DE LONDRES A LIVERPOOL</span><b>04</b></div>
+</div></div>
+
+<!-- 06 VUELOS -->
+<div class="hoja"><div class="l vue">
+  <div class="cab"><div class="marca"><img src="img/logo.png"><div><b>VIAJARENGRUPO</b><i>Experiencias de viaje</i></div></div><div class="seccion">VUELOS</div></div>
+  <div class="cancion">Here, There and Everywhere</div>
+  <h2>Vuelos <em><i>confirmados</i></em></h2>
+  <div class="sello">BLOQUEO CONFIRMADO · IBERIA</div>
+  <table>
+    <tr><th>TRAMO</th><th>FECHA</th><th>DESDE</th><th>HACIA</th><th>SALE</th><th>LLEGA</th></tr>
+    <tr><td class="tramo">IDA</td><td><b>25/08</b><small>miércoles</small></td><td>EZE<small>Buenos Aires, Ezeiza</small></td><td>MAD<small>Madrid</small></td><td><b>13:00</b></td><td><b>05:40</b><small>26/08</small></td></tr><tr class="sep"><td class="tramo"></td><td><b>26/08</b><small>jueves</small></td><td>MAD<small>Madrid</small></td><td>LHR<small>Londres Heathrow</small></td><td><b>08:05</b></td><td><b>09:30</b></td></tr><tr><td class="tramo">VUELTA</td><td><b>04/09</b><small>sábado</small></td><td>LHR<small>Londres Heathrow</small></td><td>MAD<small>Madrid</small></td><td><b>18:45</b></td><td><b>22:10</b></td></tr><tr><td class="tramo"></td><td><b>04/09</b><small>sábado</small></td><td>MAD<small>Madrid</small></td><td>EZE<small>Buenos Aires, Ezeiza</small></td><td><b>23:59</b></td><td><b>07:35</b><small>05/09</small></td></tr>
+  </table>
+  <div class="nota">Vuelos de Iberia con escala en Madrid. Horarios locales de cada ciudad, sujetos a cambios de la compañía aérea.</div>
+  <div class="pie"><span>THE BEATLE EXPERIENCE · DE LONDRES A LIVERPOOL</span><b>06</b></div>
 </div></div>
 
 </body></html>
