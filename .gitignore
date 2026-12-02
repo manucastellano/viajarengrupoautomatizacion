@@ -17,3 +17,6 @@ meses/**/*.jpeg
 meses/**/*.mp4
 meses/**/*.mov
 meses/**/*.pdf
+
+# Videos de los reels: pesan mucho, viven en el tablero y en Drive
+meses/*/piezas/*.mp4

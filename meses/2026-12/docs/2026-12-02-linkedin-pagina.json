@@ -1,0 +1,46 @@
+{
+ "assets": [
+  {
+   "id": "8bf90b2cb0bb23d5ccd8a4aa972a6f5a",
+   "nombre": "01.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "a8e6a9bf00c27fa79b4904c45494a4b0",
+   "nombre": "02.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "348f735b6311377f6db715f7c736a8e7",
+   "nombre": "03.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "ae48e41d61376b0895ef81659da7c618",
+   "nombre": "04.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "161a9b200b6250c08083a3543b44e37b",
+   "nombre": "05.png",
+   "tipo": "imagen"
+  }
+ ],
+ "comentario": "",
+ "cuenta": "pagina",
+ "estado": "pendiente",
+ "fecha": "2026-12-02",
+ "formato": "LinkedIn · página",
+ "hashtags": [],
+ "hora": "10:00",
+ "id": "2026-12-02-linkedin-pagina",
+ "imagen": "Carrusel PDF de 5 láminas (meses/linkedin/piezas/2026-12-02-linkedin-pagina/2026-12-02-linkedin-pagina.pdf). En LinkedIn se sube como documento; acá se ven las láminas.",
+ "pilar": "comunidad",
+ "primer_comentario": "Catálogo de próximas salidas grupales: https://viajarengrupo.tur.ar/salidas",
+ "red": "linkedin",
+ "tema": "Tres pasos para viajar tranquila",
+ "texto": "Viajar en grupo puede ser simple.\nLa clave es saber con quién organizás cada paso.\n\nEn Viajar en Grupo trabajamos para que cada pasajera llegue al viaje con información clara, acompañamiento y tranquilidad.\n\nEl proceso tiene tres momentos:\n\n1. Consultás.\nNos contás qué tipo de viaje te interesa, si viajás sola o acompañada, y qué necesitás tener claro antes de decidir.\n\n2. Armamos tu viaje.\nTe compartimos opciones, condiciones, qué incluye cada salida y qué conviene revisar antes de reservar.\n\n3. Viajás tranquila.\nCon documentación, asistencia y seguimiento para que no tengas que resolver todo sola.\n\nTambién podés ver el catálogo actualizado de próximas salidas grupales en nuestra web.\n\n#viajarengrupo #viajesengrupo #turismo",
+ "titulo": "Tres pasos para viajar tranquila",
+ "venta": false,
+ "version": 1
+}

@@ -1,0 +1,31 @@
+{
+ "assets": [
+  {
+   "id": "b456a31025e325cb6420a5c643aa9622",
+   "nombre": "2026-12-16-linkedin-pagina.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "b983246d6c8d6d49186561d7db7f3464",
+   "nombre": "placa-resena.png",
+   "tipo": "imagen"
+  }
+ ],
+ "comentario": "",
+ "cuenta": "pagina",
+ "estado": "pendiente",
+ "fecha": "2026-12-16",
+ "formato": "LinkedIn · página",
+ "hashtags": [],
+ "hora": "10:00",
+ "id": "2026-12-16-linkedin-pagina",
+ "imagen": "Foto real (viaje a España · Día 11 - MARBELLA y Noche de blanco) + placa con la cita textual de Susan F. Elegí una o publicá las dos.",
+ "pilar": "reseñas",
+ "primer_comentario": "Para escribirnos por WhatsApp: https://wa.me/5491144340161",
+ "red": "linkedin",
+ "tema": "España en palabras de pasajera",
+ "texto": "Hay reseñas que dicen mucho en pocas palabras.\nY nos recuerdan por qué el acompañamiento importa.\n\nSusan F. compartió en Google:\n\n“Lindisimo viaje por España.”\n\nEn Viajar en Grupo trabajamos para que cada salida tenga organización, información clara y una presencia cercana antes y durante el viaje.\n\nBettina acompaña a muchos pasajeros que quieren conocer destinos sin sentirse solos frente a cada decisión.\n\nPorque viajar en grupo no es perder independencia: es sumar compañía, estructura y tranquilidad.\n\nSi querés consultar por próximas salidas grupales, podés escribirnos por WhatsApp.\n\n#viajarengrupo #viajesengrupo #turismo",
+ "titulo": "España en palabras de pasajera",
+ "venta": false,
+ "version": 1
+}

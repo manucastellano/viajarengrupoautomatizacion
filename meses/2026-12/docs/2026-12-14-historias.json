@@ -1,0 +1,22 @@
+{
+ "assets": [
+  {
+   "id": "8fb671d049aea0380fc1950915810977",
+   "nombre": "01-historia.png",
+   "tipo": "imagen"
+  }
+ ],
+ "comentario": "",
+ "estado": "pendiente",
+ "fecha": "2026-12-14",
+ "formato": "historias",
+ "hashtags": [],
+ "hora": "10:00",
+ "id": "2026-12-14-historias",
+ "pilar": "agencia",
+ "tema": "encuesta",
+ "texto": "Encuesta: ¿viajaste alguna vez sola?\n\n———\nNota de producción (no copiar en Instagram):\nSticker de encuesta: Sí / Todavía no.\nViene del tablero de noviembre (estaba para el 24/11).",
+ "titulo": "¿Viajaste alguna vez sola?",
+ "verificacion": null,
+ "version": 1
+}

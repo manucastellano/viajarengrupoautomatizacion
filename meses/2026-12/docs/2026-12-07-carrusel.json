@@ -1,0 +1,60 @@
+{
+ "assets": [
+  {
+   "id": "f436cacd2e9840db0daa14599c00ad71",
+   "nombre": "01-lamina.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "754c1fc5e299bf4ba72ba94fd100024f",
+   "nombre": "02-lamina.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "40e950f52dccf07a35fd2dfa30299f59",
+   "nombre": "03-lamina.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "24a68cd05a551d90d4cfa29724eda4ef",
+   "nombre": "04-lamina.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "159a2b40c07d01a865125cfca52c1bb7",
+   "nombre": "05-lamina.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "ac6997fc84d61df60c728b63667696fa",
+   "nombre": "06-lamina.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "7cff0bc10a874e07c0bb580554a23773",
+   "nombre": "07-lamina.png",
+   "tipo": "imagen"
+  }
+ ],
+ "comentario": "",
+ "estado": "aprobada",
+ "fecha": "2026-12-07",
+ "formato": "carrusel",
+ "hashtags": [
+  "#viajarengrupo",
+  "#viajesgrupales",
+  "#agenciadeviajes",
+  "#tipsdeviaje",
+  "#valija",
+  "#europa"
+ ],
+ "hora": "19:00",
+ "id": "2026-12-07-carrusel",
+ "pilar": "educativo",
+ "programa": "destinos",
+ "tema": "Qué llevar a Europa en mayo",
+ "texto": "Mayo es uno de los mejores meses para viajar a Europa 🌿\n\nPero las mañanas son frescas y las tardes, templadas. Te dejo lo que nunca falta en mi valija. Deslizá 👉\n\nGuardalo para tu próximo viaje y escribinos si tenés dudas ✈️\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\n———\nNota de producción (no copiar en Instagram):\nViene del tablero de noviembre (estaba para el 16/11).",
+ "titulo": "Qué llevar a Europa",
+ "verificacion": null,
+ "version": 1
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-24-historias",
+ "fecha": "2026-12-24",
+ "hora": "10:00",
+ "formato": "historias",
+ "pilar": "agencia",
+ "programa": null,
+ "tema": "Felices fiestas",
+ "titulo": "Felices fiestas",
+ "texto": "Felices fiestas.\n\n———\nNota de producción (no copiar en Instagram):\nSubir el 24 a la mañana.",
+ "hashtags": [],
+ "assets": [
+  {
+   "id": "3b48f2bdc96ba64cb81fdaa70f6a0215",
+   "nombre": "01-felices-fiestas.png",
+   "tipo": "imagen"
+  }
+ ],
+ "version": 1,
+ "estado": "pendiente",
+ "comentario": ""
+}

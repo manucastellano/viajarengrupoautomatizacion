@@ -1,0 +1,22 @@
+{
+ "assets": [
+  {
+   "id": "ccf1b48714a0213836428852d509f00b",
+   "nombre": "01-historia_postal.png",
+   "tipo": "imagen"
+  }
+ ],
+ "comentario": "",
+ "estado": "aprobada",
+ "fecha": "2026-12-17",
+ "formato": "historias",
+ "hashtags": [],
+ "hora": "10:00",
+ "id": "2026-12-17-historias",
+ "pilar": "agencia",
+ "tema": "postal",
+ "texto": "Postal: Piemonte 2026.\n\n———\nNota de producción (no copiar en Instagram):\nPostal sin más texto.\nViene del tablero de noviembre (estaba para el 26/11).",
+ "titulo": "Piemonte",
+ "verificacion": null,
+ "version": 1
+}

@@ -1,0 +1,22 @@
+{
+ "assets": [
+  {
+   "id": "d32aa2b2aecf98f3c393b0c66c9c52c3",
+   "nombre": "01-historia.png",
+   "tipo": "imagen"
+  }
+ ],
+ "comentario": "",
+ "estado": "aprobada",
+ "fecha": "2026-12-07",
+ "formato": "historias",
+ "hashtags": [],
+ "hora": "10:00",
+ "id": "2026-12-07-historias",
+ "pilar": "agencia",
+ "tema": "tip",
+ "texto": "Tip: ropa en capas.\n\n———\nNota de producción (no copiar en Instagram):\nPlaca 1: el tip. Placa 2: compartir el carrusel del lunes.\nViene del tablero de noviembre (estaba para el 16/11).",
+ "titulo": "Capas, capas y capas",
+ "verificacion": null,
+ "version": 1
+}

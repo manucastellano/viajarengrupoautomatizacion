@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-09-reel",
+ "fecha": "2026-12-09",
+ "hora": "20:00",
+ "formato": "reel",
+ "pilar": "agencia",
+ "programa": null,
+ "tema": "Hola, soy Juana",
+ "titulo": "Hola, soy Juana",
+ "texto": "¡Hola! Soy Juana, de Viajar en Grupo 👋\n\nDesde hoy me vas a ver seguido por acá: te voy a contar el día a día de la agencia, nuestras salidas grupales y consejos para que viajes tranquila.\n\n¿Tenés una duda sobre un viaje? Escribinos y te contesto yo 💬\n\n📲 Nuestro WhatsApp está en el link del perfil.\n\n———\nNota de producción (no copiar en Instagram):\nReel de Juana grabado el 12/11. Subir el MP4 con su portada.",
+ "hashtags": [
+  "#viajarengrupo",
+  "#viajesgrupales",
+  "#agenciadeviajes",
+  "#viajesacompañados"
+ ],
+ "assets": [
+  {
+   "id": "d3a2955671fa33f347b2f6685c87c1d3",
+   "nombre": "2026-12-09-juana-presentacion.mp4",
+   "tipo": "video"
+  },
+  {
+   "id": "cec75ef9dd06f55f6bbe9ecca5db850e",
+   "nombre": "portada.jpg",
+   "tipo": "imagen"
+  }
+ ],
+ "version": 1,
+ "estado": "pendiente",
+ "comentario": ""
+}

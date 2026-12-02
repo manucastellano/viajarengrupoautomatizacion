@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-02-reel",
+ "fecha": "2026-12-02",
+ "hora": "20:00",
+ "formato": "reel",
+ "pilar": "especial",
+ "programa": "espana",
+ "tema": "Norte de España: la vista",
+ "titulo": "Norte de España: la vista",
+ "texto": "Hay paisajes que se miran una vez y no se olvidan nunca 🌊\n\nLa Playa de las Catedrales, la bahía de La Concha desde el Monte Igueldo y San Juan de Gaztelugatxe desde el mirador. Así empieza el Norte de España con los 5 sentidos.\n\nComentá NORTE y te mando el itinerario completo ✈️\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\n———\nNota de producción (no copiar en Instagram):\nReel de Bettina grabado el 12/11. Subir el MP4 con su portada. Música: elegir de la biblioteca de Instagram, a volumen bajo.",
+ "hashtags": [
+  "#viajarengrupo",
+  "#NorteDeEspaña",
+  "#viajesgrupales",
+  "#PlayaDeLasCatedrales",
+  "#SanSebastian",
+  "#viajesacompañados"
+ ],
+ "assets": [
+  {
+   "id": "7f26261b7e99640aa0a6bccfe69db7c2",
+   "nombre": "2026-12-02-bettina-norte-vista.mp4",
+   "tipo": "video"
+  },
+  {
+   "id": "0935ccf66b0b46bd7b205128c66d20f9",
+   "nombre": "portada.jpg",
+   "tipo": "imagen"
+  }
+ ],
+ "version": 1,
+ "estado": "pendiente",
+ "comentario": ""
+}

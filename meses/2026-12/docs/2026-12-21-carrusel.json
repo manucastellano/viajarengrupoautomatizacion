@@ -1,0 +1,55 @@
+{
+ "assets": [
+  {
+   "id": "e97a403b5dbf841f6ace656e8177a599",
+   "nombre": "01-lamina.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "51064142bebd90907e2a4a27147fd70f",
+   "nombre": "02-lamina.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "3d32d18ef5aa14324302ff39a26decff",
+   "nombre": "03-lamina.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "b9fb31fae66047580d6757feddfeacc4",
+   "nombre": "04-lamina.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "824c054f2244b0c526e65ad419cbf5af",
+   "nombre": "05-lamina.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "c44b8dc2e54d47ac679640e7a6e12b71",
+   "nombre": "06-lamina.png",
+   "tipo": "imagen"
+  }
+ ],
+ "comentario": "",
+ "estado": "pendiente",
+ "fecha": "2026-12-21",
+ "formato": "carrusel",
+ "hashtags": [
+  "#viajarengrupo",
+  "#viajesgrupales",
+  "#agenciadeviajes",
+  "#viajarsola",
+  "#mujeresqueviajan",
+  "#viajesacompañados"
+ ],
+ "hora": "19:00",
+ "id": "2026-12-21-carrusel",
+ "pilar": "educativo",
+ "programa": "destinos",
+ "tema": "Viajar sola sin estar sola",
+ "texto": "¿Querés viajar pero no tenés con quién? 💭\n\nNo hace falta esperar a nadie. Así es viajar sola en una salida grupal. Deslizá 👉\n\nEscribinos por WhatsApp al +54 9 11 4434-0161 y te contamos cuál es la próxima ✈️\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\n———\nNota de producción (no copiar en Instagram):\nViene del tablero de noviembre (estaba para el 30/11).",
+ "titulo": "Viajar sola sin estar sola",
+ "verificacion": null,
+ "version": 1
+}

@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-16-reel",
+ "fecha": "2026-12-16",
+ "hora": "20:00",
+ "formato": "reel",
+ "pilar": "especial",
+ "programa": "espana",
+ "tema": "Norte de España: el gusto",
+ "titulo": "Norte de España: el gusto",
+ "texto": "¿Te imaginás aprender a cocinar en San Sebastián? 🍷\n\nPulpo a feira en el Mercado de Abastos de Santiago, un tour de nueve pintxos en Bilbao, una clase de cocina vasca después de recorrer el Mercado de la Bretxa y una cena en una Sociedad Gastronómica vasca.\n\nEl Norte de España se saborea. Comentá NORTE y te mandamos el itinerario ✈️\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\n———\nNota de producción (no copiar en Instagram):\nReel de Bettina grabado el 12/11. Subir el MP4 con su portada.",
+ "hashtags": [
+  "#viajarengrupo",
+  "#NorteDeEspaña",
+  "#viajesgrupales",
+  "#pintxos",
+  "#SanSebastian",
+  "#viajesacompañados"
+ ],
+ "assets": [
+  {
+   "id": "ae1de3d251dc214eb6de123adeee4b3a",
+   "nombre": "2026-12-16-bettina-norte-gusto.mp4",
+   "tipo": "video"
+  },
+  {
+   "id": "54856a58da49424540399d1822fbf320",
+   "nombre": "portada.jpg",
+   "tipo": "imagen"
+  }
+ ],
+ "version": 1,
+ "estado": "pendiente",
+ "comentario": ""
+}
