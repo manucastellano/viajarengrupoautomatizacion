@@ -18,7 +18,7 @@ Viajar en Grupo es la agencia de Bettina Schwartz, Lic. en Turismo con 30 años 
 - Las salidas propias con precio total cerrado (hoy, Norte de España) van sin "Desde" y con la palabra "final", para que se entienda que no hay sorpresas: "**USD 9.680 final** por persona en base doble". Decisión de Manuel del 04/11/2026.
 - Las fechas, el cupo y la disponibilidad se verifican el mismo día en viajarengrupo.tur.ar y en la web del mayorista (Dopazo & Ravenna, Eurovips, King Midas, Europa BA, Tower Travel). Si no hay cupo verificado, no se publica.
 - Toda pieza de venta lleva en `letra-chica`: "Leg. 19725 · Precios sujetos a disponibilidad y cambio".
-- "Especial de agencia" es solo para las salidas propias acompañadas. Hoy son dos: **Norte de España con los 5 sentidos** (24 de mayo al 10 de junio de 2027, con Bettina) y **The Beatle Experience: de Londres a Liverpool** (25 de agosto al 4 de septiembre de 2027, con Alejandra Peñalva y Mirna Cappiello). Nunca para paquetes de mayorista.
+- "Especial de agencia" es solo para las salidas propias acompañadas. Hoy son dos: **Norte de España con los 5 sentidos** (24 de mayo al 10 de junio de 2027, con Bettina) y **The Beatle Experience: de Londres a Liverpool** (25 de agosto al 4 de septiembre de 2027, con Alejandra Peñalva y Myrna Cappiello). Nunca para paquetes de mayorista.
 
 ## Programas
 
@@ -31,7 +31,7 @@ La cuenta funciona como un canal con programas. Viajar en Grupo es el canal: pon
 | Programa | Color | Cara y voz | Qué es | Formatos | Pilar |
 | --- | --- | --- | --- | --- | --- |
 | Norte de España con los 5 sentidos | rojo teja | Bettina, primera persona | Salida propia, 24/05–10/06/2027 | Reels a cámara, serie de un sentido por semana, cuenta regresiva, recaps durante el viaje | especial |
-| The Beatle Experience | negro | Alejandra Peñalva y Mirna Cappiello, comunicadoras que acompañan el viaje | Salida propia, Londres y Liverpool, 25/08–04/09/2027, a 70 años del primer encuentro de John y Paul | Reels de las dos a cámara, sección "Una canción, un lugar", historias | especial |
+| The Beatle Experience | negro | Alejandra Peñalva y Myrna Cappiello, comunicadoras que acompañan el viaje | Salida propia, Londres y Liverpool, 25/08–04/09/2027, a 70 años del primer encuentro de John y Paul | Reels de las dos a cámara, sección "Una canción, un lugar", historias | especial |
 | La salida de la semana | ciruela | Juana, agente de viajes de Viajar en Grupo, primera persona | Paquetes de mayoristas (King Midas, Eurovips, etc.) con cupo verificado | Reel de Juana de 45 a 60 s + post de salida + historia de cupos | paquete |
 | Destinos | verde | Sin cara: plural de la agencia | Curiosidades, qué ver y postales de los destinos que vendemos | Carruseles, reels de fotos, postales | destino, educativo |
 

@@ -2,7 +2,7 @@
 
 ¿De qué se trata The Beatle Experience? 🎸
 
-Un viaje grupal de Londres a Liverpool, con Alejandra Peñalva y Mirna Cappiello, a 70 años del primer encuentro de John y Paul.
+Un viaje grupal de Londres a Liverpool, con Alejandra Peñalva y Myrna Cappiello, a 70 años del primer encuentro de John y Paul.
 
 Abbey Road, The British Library, el Cavern, un cóctel con Freda Kelly y un tour Beatle de 7 horas. Deslizá y conocé todo lo que incluye 👉
 

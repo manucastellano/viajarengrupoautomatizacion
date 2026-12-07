@@ -48,7 +48,7 @@ Serie "un sentido por semana". El quinto sentido queda para enero.
 
 ---
 
-## The Beatle Experience · Alejandra Peñalva y Mirna Cappiello
+## The Beatle Experience · Alejandra Peñalva y Myrna Cappiello
 
 Modo expectativa: **sin precio ni cupos** hasta que la agencia los confirme. El llamado a la acción es sumarse a la lista de interesados.
 
