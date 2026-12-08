@@ -1,13 +1,13 @@
 """Edición de los videos grabados el 12/11 (Bettina 1, Bettina 2 y Juana 1).
 
-Uso: .venv/bin/python herramientas/editar_videos_2026_11.py <carpeta_videos> <carpeta_salida>
+Uso: .venv/bin/python herramientas/editar_videos_2026_11.py <carpeta_videos> <carpeta_salida> [juana|vista|gusto ...]
 
 <carpeta_videos> tiene bettu1/, bettu2/ y juana/ tal como vinieron de Drive, más los JSON de
 palabras con tiempos (transcripción con faster-whisper). Para cada video:
 - saca la "claqueta" ("Bettina 1, toma 1") y los silencios de punta,
 - une arranque + desarrollo + cierre con su audio,
 - en Juana, tapa parte de la presentación con las tomas de apoyo (se sigue oyendo su voz),
-- quema subtítulos (Raleway, blanco con borde) y agrega la placa de cierre con el logo,
+- superpone subtítulos con la plantilla de marca (misma letra que las historias) y agrega la placa de cierre con el logo,
 - normaliza el volumen y exporta 1080x1920 MP4 + portada JPG.
 """
 from __future__ import annotations
@@ -124,10 +124,16 @@ def armar(nombre: str, tramos: list[dict], placa: Path, salida: Path, apoyos: li
             con_apoyo = tmp / "apoyo.mp4"
             ff(*entradas, "-filter_complex", filtro.rstrip(";"), "-map", f"[{prev}]", "-map", "0:a", *COD, con_apoyo)
             habla = con_apoyo
-        ass = tmp / "subs.ass"
-        escribir_ass(lineas, ass)
+        # Subtítulos: cada frase es una placa PNG transparente hecha con la plantilla de marca
+        # (misma letra y sombra que los títulos de las historias) y se superpone en su tramo.
+        entradas, filtro, prev = ["-i", habla], "", "0:v"
+        for k, (s, e, t) in enumerate(lineas, 1):
+            png = render_png("subtitulo", {"texto": t}, tmp / f"sub{k:03}.png", transparente=True)
+            entradas += ["-i", png]
+            filtro += f"[{prev}][{k}:v]overlay=0:0:enable='between(t,{s:.2f},{e:.2f})'[s{k}];"
+            prev = f"s{k}"
         con_subs = tmp / "subs.mp4"
-        ff("-i", habla, "-vf", f"subtitles={ass.as_posix()}:fontsdir={FUENTES.as_posix()}",
+        ff(*entradas, "-filter_complex", filtro.rstrip(";"), "-map", f"[{prev}]", "-map", "0:a",
            "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", *COD, con_subs)
         cierre = tmp / "cierre.mp4"
         ff("-loop", "1", "-t", "3", "-i", placa, "-f", "lavfi", "-t", "3", "-i", "anullsrc=channel_layout=stereo:sample_rate=48000",
@@ -141,7 +147,7 @@ def armar(nombre: str, tramos: list[dict], placa: Path, salida: Path, apoyos: li
         return final, cuadro, lineas
 
 
-def main(carpeta: Path, salida: Path):
+def main(carpeta: Path, salida: Path, solo: list[str] | None = None):
     salida.mkdir(parents=True, exist_ok=True)
     c = carpeta
     norte = render_png("placa_cierre", {"frase": "Norte de España con los 5 sentidos"}, salida / "placa-norte.png")
@@ -149,24 +155,28 @@ def main(carpeta: Path, salida: Path):
 
     videos = {
         "2026-11-bettina-norte-vista": dict(placa=norte, titulo="La vista", tramos=[
-            dict(clip=c / "bettu1/IMG_0084.mov", ws=palabras(c, "bettu1/IMG_0084.mov", 4, {})),
-            dict(clip=c / "bettu1/IMG_0088.mov", ws=palabras(c, "bettu1/IMG_0088.mov", 0, {})),
-            dict(clip=c / "bettu1/IMG_0085.mov", ws=palabras(c, "bettu1/IMG_0085.mov", 4,
-                                                          {15: "querés", 18: "comentá", 19: "NORTE."})),
+            dict(clip=c / "bettu1/IMG_0084.mov", ws=lambda a=(c, "bettu1/IMG_0084.mov", 4, {}): palabras(*a)),
+            dict(clip=c / "bettu1/IMG_0088.mov", ws=lambda a=(c, "bettu1/IMG_0088.mov", 0, {}): palabras(*a)),
+            dict(clip=c / "bettu1/IMG_0085.mov", ws=lambda a=(c, "bettu1/IMG_0085.mov", 4,
+                                                          {15: "querés", 18: "comentá", 19: "NORTE."}): palabras(*a)),
         ]),
         "2026-11-bettina-norte-gusto": dict(placa=norte, titulo="El gusto", tramos=[
-            dict(clip=c / "bettu2/IMG_0092.mov", ws=palabras(c, "bettu2/IMG_0092.mov", 2, {})),
-            dict(clip=c / "bettu2/IMG_0093.mov", ws=palabras(c, "bettu2/IMG_0093.mov", 2, {})),
-            dict(clip=c / "bettu2/IMG_0094.mov", ws=palabras(c, "bettu2/IMG_0094.mov", 0,
-                                                          {1: "Norte", 6: "Comentá", 7: "NORTE"})),
+            dict(clip=c / "bettu2/IMG_0092.mov", ws=lambda a=(c, "bettu2/IMG_0092.mov", 2, {}): palabras(*a)),
+            dict(clip=c / "bettu2/IMG_0093.mov", ws=lambda a=(c, "bettu2/IMG_0093.mov", 2, {}): palabras(*a)),
+            dict(clip=c / "bettu2/IMG_0094.mov", ws=lambda a=(c, "bettu2/IMG_0094.mov", 0,
+                                                          {1: "Norte", 6: "Comentá", 7: "NORTE"}): palabras(*a)),
         ]),
         "2026-11-juana-presentacion": dict(placa=veg, titulo="Hola, soy Juana", tramos=[
-            dict(clip=c / "juana/presentacion.mov", ws=palabras(c, "juana/presentacion.mov", 8,
+            dict(clip=c / "juana/presentacion.mov", ws=lambda a=(c, "juana/presentacion.mov", 8,
                                                              {14: "viajes", 15: "en", 16: "Viajar", 18: "Grupo.",
-                                                              61: "dudes"})),
+                                                              61: "dudes"}): palabras(*a)),
         ]),
     }
     for nombre, v in videos.items():
+        if solo and not any(x in nombre for x in solo):
+            continue
+        for tr in v["tramos"]:  # las palabras se leen recién acá, así un filtro no exige los otros clips
+            tr["ws"] = tr["ws"]()
         apoyos = None
         if nombre.endswith("juana-presentacion"):
             # "las salidas grupales ... consejos para que puedas viajar tranquilo" va tapado con Juana trabajando
@@ -185,4 +195,4 @@ def main(carpeta: Path, salida: Path):
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]), Path(sys.argv[2]))
+    main(Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3:])

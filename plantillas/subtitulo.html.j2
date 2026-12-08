@@ -1,4 +1,6 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="{{ raiz }}/base.css"><style>
-.s{position:absolute;left:90px;right:90px;bottom:430px;text-align:center}
-.s p{font-size:54px;font-weight:600;line-height:1.3;text-shadow:0 2px 14px rgba(0,0,0,.75),0 0 3px rgba(0,0,0,.6)}
-</style></head><body><div class="lienzo v"><div class="s"><p class="txt">{{ texto }}</p></div></div></body></html>
+/* Subtítulos de reels con la misma letra y sombra que los títulos de las historias (.disp + .sombra),
+   un poco más marcada porque va sobre video en movimiento. */
+.s{position:absolute;left:80px;right:80px;bottom:430px;text-align:center}
+.s h1{font-size:76px;line-height:1.12;text-shadow:0 2px 18px rgba(0,0,0,.55),0 0 6px rgba(0,0,0,.45)}
+</style></head><body><div class="lienzo v"><div class="s"><h1 class="disp sombra">{{ texto }}</h1></div></div></body></html>
