@@ -19,17 +19,17 @@ MUSICA_DESDE = 4.3  # segundo del tema donde arranca el reel (justo antes de la 
 # (fuente, segundo del reel en que entra la toma = centro del fundido, movimiento, foco 0-1 horizontal, texto)
 # movimiento: "izq"/"der" paneo, "in"/"out" zoom lento, "sube" paneo vertical (baja la cámara y revela lo de abajo)
 TOMAS = [
-    ("mathew-noche.jpg", 0.0, "in", 0.4, "Hay una semana al año en que Liverpool suena distinto."),
-    ("tour:neon", 4.2, None, 0.5, "Fines de agosto: la Beatleweek."),
-    ("pepperland-2025.jpg", 8.4, "der", 0.5, "Bandas de distintos países tocando a los Beatles."),
-    ("mathew-beatleweek-2011.jpg", 12.8, "in", 0.5, "La ciudad entera en clave Beatle."),  # entra la voz
-    ("estatua.jpg", 17.0, "izq", 0.5, "Para los fans, la peregrinación de su vida."),
-    ("tour:escenario", 21.4, None, 0.55, "Música en vivo en The Cavern."),  # "while my guitar gently weeps"
-    ("penny-lane.jpg", 26.2, "sube", 0.5, "Las calles de las canciones."),
+    ("mathew-noche.jpg", 0.0, "in", 0.4, "Cada fin de agosto, Liverpool vive la Beatleweek."),
+    ("pepperland-2025.jpg", 4.2, "der", 0.5, "Muchos viajan para ver los conciertos."),
+    ("tour:neon", 8.4, None, 0.5, "Nosotros te proponemos otra cosa."),
+    ("mathew-beatleweek-2011.jpg", 12.8, "in", 0.5, "No solo vivir la Beatleweek…"),  # entra la voz
+    ("estatua.jpg", 17.0, "izq", 0.5, "Junto a Alejandra Peñalva y Myrna Cappiello, las hermanas más fanáticas de los Beatles."),
+    ("tour:escenario", 21.4, None, 0.55, "…vivir The Beatle Experience."),  # "while my guitar gently weeps"
+    ("penny-lane.jpg", 26.2, "sube", 0.5, "Con una guía especializada que conoce cada historia."),
     ("strawberry.jpg", 28.6, "out", 0.5, None),
-    ("freda.jpg", 30.8, "in", 0.3, "Un cóctel con Freda Kelly, la secretaria de los Beatles."),
-    ("muelle-noche.jpg", 34.2, "izq", 0.5, "Y si nunca fuiste a Liverpool, empezá por acá."),
-    ("abbey-road.jpg", 37.0, "in", 0.5, "De Londres a Liverpool, cruzando Abbey Road."),
+    ("freda.jpg", 30.8, "in", 0.3, "Encuentros únicos, como un cóctel con Freda Kelly."),
+    ("muelle-noche.jpg", 34.2, "izq", 0.5, "Noches distintas, lejos de la programación de siempre."),
+    ("abbey-road.jpg", 37.0, "in", 0.5, "Londres y Liverpool, desde otra mirada."),
 ]
 CIERRE_EN = 39.8  # "still my guitar gently weeps"
 TOTAL = 45.0  # termina antes de la estrofa siguiente
@@ -101,10 +101,10 @@ def main(fuentes: Path, salida: Path, musica: Path | None = None):
         final = tmp / f"c{i:02}.mp4"
         if texto:
             png = render_png("subtitulo", {"texto": texto}, tmp / f"t{i:02}.png", transparente=True)
-            # el texto entra con un fundido corto, después del corte
+            # el texto entra y sale a mitad de cada fundido, así nunca se pisan dos textos
             ff("-i", base, "-loop", 1, "-i", png, "-filter_complex",
-               f"[1:v]format=rgba,fade=in:st={(XF if i else 0.4):.2f}:d=0.5:alpha=1,"
-               f"fade=out:st={dur - XF - 0.3:.2f}:d=0.45:alpha=1[t];"
+               f"[1:v]format=rgba,fade=in:st={(XF / 2 if i else 0.4):.2f}:d=0.45:alpha=1,"
+               f"fade=out:st={dur - XF / 2 - 0.45:.2f}:d=0.45:alpha=1[t];"
                f"[0:v]{GRADE}[g];[g][t]overlay=0:0:shortest=1,format=yuv420p",
                "-frames:v", round(dur * FPS), final)
         else:
@@ -113,7 +113,8 @@ def main(fuentes: Path, salida: Path, musica: Path | None = None):
         durs.append(dur)
 
     cierre_png = render_png("placa_cierre", {"frase": "The Beatle Experience",
-                                             "detalle": "De Londres a Liverpool · 25 de agosto al 4 de septiembre de 2027"},
+                                             "detalle": "Con Alejandra Peñalva y Myrna Cappiello · "
+                                                        "25 de agosto al 4 de septiembre de 2027"},
                             tmp / "cierre.png")
     CIERRE = TOTAL - CIERRE_EN + XF / 2
     cierre = tmp / "cierre.mp4"
@@ -155,8 +156,8 @@ def main(fuentes: Path, salida: Path, musica: Path | None = None):
     foto = tmp / "portada-foto.jpg"
     im.crop((x, 0, x + ancho, im.height)).save(foto, quality=92)
     render_png("portada_reel", {"foto": str(foto.resolve()),
-                                "etiqueta": "Liverpool · fines de agosto",
-                                "titulo": "Beatleweek", "posicion": "abajo"},
+                                "etiqueta": "No solo vivir la Beatleweek…",
+                                "titulo": "The Beatle Experience", "posicion": "abajo"},
                salida / "2026-12-reel-beatleweek-portada.png")
     print("ok", out, f"{total:.1f}s")
 

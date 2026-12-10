@@ -2,11 +2,13 @@
 
 ## Texto para Instagram
 
-Hay una semana al año en que Liverpool suena distinto 🎸
+🎸 No solo vivir la Beatleweek… vivir The Beatle Experience.
 
-A fines de agosto, la Beatleweek llena la ciudad de música Beatle. Y nosotros vamos a estar ahí, con The Beatle Experience: de Londres a Liverpool, con el Cavern, Abbey Road y un cóctel con Freda Kelly, la secretaria de los Beatles.
+Este viaje va mucho más allá de asistir a los conciertos. Es recorrer los lugares que marcaron la historia de los Beatles, descubrir anécdotas y secretos, y compartir la pasión Beatle junto a Alejandra Peñalva y Myrna Cappiello.
 
-Si sos fan, es el viaje de tu vida. Si nunca fuiste a Liverpool, es la mejor manera de conocerla.
+Con una guía especializada en destino, encuentros únicos como un cóctel con Freda Kelly y noches distintas, lejos de la programación más convencional de la Beatleweek.
+
+Londres y Liverpool desde otra mirada, con el acompañamiento de Viajar en Grupo. Una experiencia Beatle para recordar toda la vida.
 
 🗓️ Del 25 de agosto al 4 de septiembre de 2027.
 📲 Escribinos por WhatsApp al +54 9 11 4434 0161 y te mandamos el itinerario completo.
@@ -28,22 +30,28 @@ Hay dos versiones:
 - **Con música:** el tema ya va dentro del video. Ojo: es una grabación con derechos, e Instagram puede silenciar el audio, limitar el alcance o bajar el reel.
 - **Sin música:** mismo armado, con audio mudo. Se sube esta y se agrega el tema desde la biblioteca de Instagram (Agregar audio), arrancando desde el principio. Es la opción más segura. Si el tema no aparece en la biblioteca de la cuenta, puede ser porque las cuentas comerciales tienen menos catálogo.
 
-## Guion (45 segundos, 11 tomas más el cierre)
+## Guion y voz en off (45 segundos)
 
-| # | Imagen | Texto en pantalla |
-|---|--------|-------------------|
-| 1 | Mathew Street de noche, estatua de Lennon (zoom lento) | Hay una semana al año en que Liverpool suena distinto. |
-| 2 | Neón del Cavern Club (video) | Fines de agosto: la Beatleweek. |
-| 3 | Pepperland en el escenario de la Beatleweek 2025 (paneo) | Bandas de distintos países tocando a los Beatles. |
-| 4 | Mathew Street en la Beatleweek 2011, blanco y negro | La ciudad entera en clave Beatle. |
-| 5 | Escenario del Cavern (video, cámara lenta) | Música en vivo en The Cavern. |
-| 6 | Estatua de los Beatles en Pier Head (paneo) | Para los fans, la peregrinación de su vida. |
-| 7 | Cartel de Penny Lane (la cámara baja y lo revela) | Las calles de las canciones. |
-| 8 | Portones de Strawberry Field | (sin texto) |
-| 9 | Freda Kelly | Un cóctel con Freda Kelly, la secretaria de los Beatles. |
-| 10 | Costanera de Liverpool de noche (paneo) | Y si nunca fuiste a Liverpool, empezá por acá. |
-| 11 | Abbey Road | De Londres a Liverpool, cruzando Abbey Road. |
-| 12 | Placa de cierre de la marca | The Beatle Experience · 25 de agosto al 4 de septiembre de 2027 · WhatsApp |
+Los textos en pantalla son el guion de la voz en off. El segundo indica cuándo empieza cada frase en el reel. La grabación puede ir un poco antes o después: lo importante es que cada frase entre en su tramo.
+
+| Seg. | Imagen | Texto en pantalla / voz en off |
+|---|---|---|
+| 0 | Mathew Street de noche, estatua de Lennon | Cada fin de agosto, Liverpool vive la Beatleweek. |
+| 4 | Pepperland en el escenario de la Beatleweek 2025 | Muchos viajan para ver los conciertos. |
+| 8 | Neón del Cavern Club (video) | Nosotros te proponemos otra cosa. |
+| 13 | Mathew Street en la Beatleweek 2011 (entra la voz del tema) | No solo vivir la Beatleweek… |
+| 17 | Estatua de los Beatles en Pier Head | Junto a Alejandra Peñalva y Myrna Cappiello, las hermanas más fanáticas de los Beatles. |
+| 21 | El Cavern por dentro ("While my guitar gently weeps") | …vivir The Beatle Experience. |
+| 26 | Penny Lane | Con una guía especializada que conoce cada historia. |
+| 29 | Strawberry Field | (pausa, solo música) |
+| 31 | Freda Kelly | Encuentros únicos, como un cóctel con Freda Kelly. |
+| 34 | Costanera de Liverpool de noche | Noches distintas, lejos de la programación de siempre. |
+| 37 | Abbey Road | Londres y Liverpool, desde otra mirada. |
+| 40 | Placa de cierre ("Still my guitar gently weeps") | The Beatle Experience, con Viajar en Grupo. Escribinos. |
+
+En la placa de cierre dice: "The Beatle Experience · Con Alejandra Peñalva y Myrna Cappiello · 25 de agosto al 4 de septiembre de 2027 · WhatsApp +54 9 11 4434-0161".
+
+Cuando esté la voz en off, se mezcla con la música baja por debajo de la voz.
 
 - **Color:** contraste suave, sombras frías y luces cálidas, negros apenas levantados, viñeta y grano de película.
 - **Transiciones:** fundidos lentos (1,2 segundos) y paso por negro antes del cierre. Las tomas de video del Cavern van en cámara lenta, cada una de una sola toma.
@@ -51,6 +59,7 @@ Hay dos versiones:
 
 ## Notas
 
-- Penny Lane y Strawberry Field aparecen como "las calles de las canciones" y no como parte del tour: el itinerario no las nombra (el tour Beatle incluye The Casbah, The Cavern, The Jacaranda y las casas de los Beatles).
+- Penny Lane y Strawberry Field aparecen como paisaje, sin decir que están en el tour: el itinerario no las nombra (el tour Beatle incluye The Casbah, The Cavern, The Jacaranda y las casas de los Beatles).
+- El nombre del viaje figura como "The Beatle Experience", igual que en el PDF y el carrusel.
 - No lleva precio: es pieza de difusión, no de venta.
 - Fuente del montaje: `herramientas/reel_beatleweek.py`. Créditos completos de cada archivo: `creditos-fotos.json`.
