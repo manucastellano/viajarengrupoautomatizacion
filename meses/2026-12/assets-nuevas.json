@@ -1,0 +1,147 @@
+{
+ "2026-12-12-post-n": [
+  {
+   "id": "094e45511a966f9034cf04e28311b8c6",
+   "nombre": "01.jpg",
+   "tipo": "imagen"
+  }
+ ],
+ "2026-12-14-carrusel-n": [
+  {
+   "id": "8fb9242fa07149471e986822333caa3d",
+   "nombre": "01.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "9abda26e255676f1a04c24313fb3e599",
+   "nombre": "02.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "9c13d9ff70800e64b97020d245f8ac50",
+   "nombre": "03.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "b06d03dc1fc90ae8c4b780dc678613d8",
+   "nombre": "04.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "b4b7fb662cf581e23391dd796c8253f0",
+   "nombre": "05.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "2b2042f87e72c745d7cb774341082210",
+   "nombre": "06.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "ad9901043422915469d5f11e5236d4bf",
+   "nombre": "07.jpg",
+   "tipo": "imagen"
+  }
+ ],
+ "2026-12-15-historias-n": [
+  {
+   "id": "3a6228d9e876fd0bd9c04d29912a9a5b",
+   "nombre": "01.jpg",
+   "tipo": "imagen"
+  }
+ ],
+ "2026-12-18-post-n": [
+  {
+   "id": "072b1fee1ca371a962913b934e9f7076",
+   "nombre": "01.jpg",
+   "tipo": "imagen"
+  }
+ ],
+ "2026-12-20-historias-n": [
+  {
+   "id": "e7066146543707cb0038f079497798a2",
+   "nombre": "01.jpg",
+   "tipo": "imagen"
+  }
+ ],
+ "2026-12-21-carrusel-n": [
+  {
+   "id": "25cd3ba438f721757a3441c5cf95a320",
+   "nombre": "01.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "4dcd2d5f1073733fbc00276124c0c00d",
+   "nombre": "02.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "071bb55f5dafbeef4eecccf91178f431",
+   "nombre": "03.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "70f8ace90e74bd6d39b4d222389c4e61",
+   "nombre": "04.jpg",
+   "tipo": "imagen"
+  }
+ ],
+ "2026-12-24-post-n": [
+  {
+   "id": "88abb32f91023f6c39956ed19d83bebc",
+   "nombre": "01.jpg",
+   "tipo": "imagen"
+  }
+ ],
+ "2026-12-26-historias-n": [
+  {
+   "id": "b8bf4732bf9a61220b424ad8c0863147",
+   "nombre": "01.jpg",
+   "tipo": "imagen"
+  }
+ ],
+ "2026-12-28-carrusel-n": [
+  {
+   "id": "dfc2b8908dfe703988ad216db4304b77",
+   "nombre": "01.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "9dfc90e66721b13d5c8314904148e59e",
+   "nombre": "02.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "16a3bb070ff172e3fdcc6559afd7554e",
+   "nombre": "03.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "ee0e1fa17d3f0bb4ba6d8f83df257d40",
+   "nombre": "04.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "3aa52c4cf5fe66303c3fb73b484c6c84",
+   "nombre": "05.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "78cad84ce659d1c9b910e7bfa68505fa",
+   "nombre": "06.jpg",
+   "tipo": "imagen"
+  },
+  {
+   "id": "33960faec8f9d2a97e3d327e1fa78810",
+   "nombre": "07.jpg",
+   "tipo": "imagen"
+  }
+ ],
+ "2026-12-31-post-n": [
+  {
+   "id": "20a9a9c68687173870a4314083007937",
+   "nombre": "01.jpg",
+   "tipo": "imagen"
+  }
+ ]
+}

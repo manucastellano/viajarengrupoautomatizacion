@@ -1,0 +1,101 @@
+{
+ "santiago": {
+  "autor": "Fernando",
+  "licencia": "CC BY-SA 4.0",
+  "archivo": "Santiago_cathedral_2021.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Santiago_cathedral_2021.jpg"
+ },
+ "covadonga": {
+  "autor": "Tanja Freibott",
+  "licencia": "CC BY-SA 3.0 es",
+  "archivo": "Lago_Enol_(Lagos_de_Covadonga,_Picos_de_Europa,_Asturias,_España).JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Lago_Enol_%28Lagos_de_Covadonga%2C_Picos_de_Europa%2C_Asturias%2C_Espa%C3%B1a%29.JPG"
+ },
+ "santillana": {
+  "autor": "José Luis Filpo Cabana",
+  "licencia": "CC BY 3.0",
+  "archivo": "Plaza_de_la_Colegiata,_Santillana_del_Mar.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Plaza_de_la_Colegiata%2C_Santillana_del_Mar.jpg"
+ },
+ "concha": {
+  "autor": "Kent Wang",
+  "licencia": "CC BY-SA 4.0",
+  "archivo": "Kontxa_bay.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Kontxa_bay.jpg"
+ },
+ "rioja": {
+  "autor": "Basotxerri",
+  "licencia": "CC BY-SA 4.0",
+  "archivo": "Laguardia_-_Viñedo_01.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Laguardia_-_Vi%C3%B1edo_01.jpg"
+ },
+ "bilbao": {
+  "autor": "José Ligero Loarte",
+  "licencia": "CC BY-SA 4.0",
+  "archivo": "Museo_Guggenheim_--_2021_--_Bilbao,_Euskadi,_España.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Museo_Guggenheim_--_2021_--_Bilbao%2C_Euskadi%2C_Espa%C3%B1a.jpg"
+ },
+ "gaztelugatxe": {
+  "autor": "Diego Delso",
+  "licencia": "CC BY-SA 4.0",
+  "archivo": "Gaztelugache,_Bermeo,_País_Vasco,_España,_2019-08-13,_DD_14.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Gaztelugache%2C_Bermeo%2C_Pa%C3%ADs_Vasco%2C_Espa%C3%B1a%2C_2019-08-13%2C_DD_14.jpg"
+ },
+ "pintxos": {
+  "autor": "Basotxerri",
+  "licencia": "CC BY-SA 4.0",
+  "archivo": "Barra_de_pintxos_Donosti_02.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Barra_de_pintxos_Donosti_02.JPG"
+ },
+ "navidad": {
+  "autor": "Ludovic Delot",
+  "licencia": "CC BY-SA 4.0",
+  "archivo": "Christmas_market_lights_over_the_stalls_at_night_in_Salzburg_(December_2026).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Christmas_market_lights_over_the_stalls_at_night_in_Salzburg_%28December_2026%29.jpg"
+ },
+ "avion": {
+  "autor": "Paul-Vincent Roll paviro",
+  "licencia": "CC0",
+  "archivo": "Sunset_from_a_plane_(Unsplash).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Sunset_from_a_plane_%28Unsplash%29.jpg"
+ },
+ "pasaporte": {
+  "autor": "Tukp, sobre un original de Cytis",
+  "licencia": "Public domain",
+  "archivo": "Photomontage_Listenbourg_passport_-_derivative_work.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Photomontage_Listenbourg_passport_-_derivative_work.jpg"
+ },
+ "covadonga_b": {
+  "autor": "Pablo Turégano",
+  "licencia": "CC BY-SA 3.0 es",
+  "archivo": "Lagos_de_Covadonga_y_Picos_de_Europa.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lagos_de_Covadonga_y_Picos_de_Europa.JPG"
+ },
+ "gaztelugatxe_b": {
+  "autor": "Nuri Lopez bartalamus",
+  "licencia": "CC0",
+  "archivo": "San_juan_de_gaztelugatxe,_Bilbao_(Unsplash).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/San_juan_de_gaztelugatxe%2C_Bilbao_%28Unsplash%29.jpg"
+ },
+ "avion_b": {
+  "autor": "Jacky Lo hclojacky",
+  "licencia": "CC0",
+  "archivo": "Sunset_on_plane_(Unsplash).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sunset_on_plane_%28Unsplash%29.jpg"
+ },
+ "mathew-noche": {
+  "autor": "Terry Kearney",
+  "licencia": "CC0",
+  "archivo": "File:Mathew Street at night - the view point of John Lennon statue, near the Cavern Pub and Cavern Club, Liverpool (2011-11-08 18.58.20 Terry Kearney).jpg"
+ },
+ "cavern-luces": {
+  "autor": "Jennifer Boyer",
+  "licencia": "CC BY 2.0",
+  "archivo": "File:Cavern Club with lighting (2010-11-24 11.42.15 by Jennifer Boyer).jpg"
+ },
+ "estatua": {
+  "autor": "Rodhullandemu",
+  "licencia": "CC BY-SA 4.0",
+  "archivo": "File:Beatles statue, Pier Head 2018-1.jpg"
+ }
+}
