@@ -1,7 +1,9 @@
 """Reel Beatleweek: fotos y tomas libres de Wikimedia Commons, con movimiento, color de cine y textos de marca.
 
-Uso: python herramientas/reel_beatleweek.py <carpeta_fuentes> <salida>
-La música ("While My Guitar Gently Weeps") se agrega en Instagram al publicar: el MP4 sale con audio mudo.
+Uso: python herramientas/reel_beatleweek.py <carpeta_fuentes> <salida> [musica.mp3]
+Con música, los cortes caen sobre las frases de "While My Guitar Gently Weeps" (versión Love):
+la guitarra arranca en el segundo 4,5 del archivo, la voz en el 17,6 y el segundo "gently weeps" en el 42,4.
+Sin música, el MP4 sale con audio mudo.
 """
 import subprocess
 import sys
@@ -11,24 +13,26 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from veg.render import render_png  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
-XF = 0.6  # duración de cada fundido
+XF = 1.2  # duración de cada fundido (lentos)
+MUSICA_DESDE = 4.3  # segundo del tema donde arranca el reel (justo antes de la guitarra)
 
-# (fuente, segundos, movimiento, foco 0-1 horizontal, texto)
+# (fuente, segundo del reel en que entra la toma = centro del fundido, movimiento, foco 0-1 horizontal, texto)
 # movimiento: "izq"/"der" paneo, "in"/"out" zoom lento, "sube" paneo vertical (baja la cámara y revela lo de abajo)
 TOMAS = [
-    ("mathew-noche.jpg", 3.4, "in", 0.4, "Hay una semana al año en que Liverpool suena distinto."),
-    ("tour:neon", 2.8, None, 0.5, "Fines de agosto: la Beatleweek."),
-    ("pepperland-2025.jpg", 3.0, "der", 0.5, "Bandas de distintos países tocando a los Beatles."),
-    ("mathew-beatleweek-2011.jpg", 2.8, "in", 0.5, "La ciudad entera en clave Beatle."),
-    ("tour:escenario", 3.2, None, 0.45, "Música en vivo en The Cavern."),
-    ("estatua.jpg", 2.8, "izq", 0.5, "Para los fans, la peregrinación de su vida."),
-    ("penny-lane.jpg", 2.4, "sube", 0.5, "Las calles de las canciones."),
-    ("strawberry.jpg", 2.4, "out", 0.5, None),
-    ("freda.jpg", 3.0, "in", 0.3, "Un cóctel con Freda Kelly, la secretaria de los Beatles."),
-    ("muelle-noche.jpg", 3.0, "izq", 0.5, "Y si nunca fuiste a Liverpool, empezá por acá."),
-    ("abbey-road.jpg", 2.8, "in", 0.5, "De Londres a Liverpool, cruzando Abbey Road."),
+    ("mathew-noche.jpg", 0.0, "in", 0.4, "Hay una semana al año en que Liverpool suena distinto."),
+    ("tour:neon", 4.2, None, 0.5, "Fines de agosto: la Beatleweek."),
+    ("pepperland-2025.jpg", 8.4, "der", 0.5, "Bandas de distintos países tocando a los Beatles."),
+    ("mathew-beatleweek-2011.jpg", 12.8, "in", 0.5, "La ciudad entera en clave Beatle."),  # entra la voz
+    ("estatua.jpg", 17.0, "izq", 0.5, "Para los fans, la peregrinación de su vida."),
+    ("tour:escenario", 21.4, None, 0.55, "Música en vivo en The Cavern."),  # "while my guitar gently weeps"
+    ("penny-lane.jpg", 26.2, "sube", 0.5, "Las calles de las canciones."),
+    ("strawberry.jpg", 28.6, "out", 0.5, None),
+    ("freda.jpg", 30.8, "in", 0.3, "Un cóctel con Freda Kelly, la secretaria de los Beatles."),
+    ("muelle-noche.jpg", 34.2, "izq", 0.5, "Y si nunca fuiste a Liverpool, empezá por acá."),
+    ("abbey-road.jpg", 37.0, "in", 0.5, "De Londres a Liverpool, cruzando Abbey Road."),
 ]
-CIERRE = 4.2
+CIERRE_EN = 39.8  # "still my guitar gently weeps"
+TOTAL = 45.0  # termina antes de la estrofa siguiente
 
 GRADE = ("eq=contrast=1.06:saturation=0.92:gamma=0.98,"
          "colorbalance=rs=-0.03:bs=0.05:rh=0.05:bh=-0.04,"
@@ -69,18 +73,26 @@ def toma_foto(img: Path, dur: float, mov: str, foco: float, out: Path):
 
 def toma_video(src: Path, dur: float, foco: float, out: Path):
     n = round(dur * FPS)
+    largo = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(src)],
+                                 capture_output=True, text=True, check=True).stdout)
+    lento = max(1.25, dur / (largo - 0.15))  # cámara lenta: al menos 1,25x, más si la toma es corta
     # se descarta el 14 % inferior (subtítulos y marca de agua del video original)
     vf = (f"crop=iw:ih*0.86:0:0,scale=-2:{H},crop={W}:{H}:'(iw-{W})*{foco}':0,"
-          f"setpts=PTS*1.25,fps={FPS}")  # un poco de cámara lenta, más cine
+          f"setpts=PTS*{lento:.3f},")
+    # si hay que estirar mucho, se interpolan cuadros para que la cámara lenta no se trabe
+    vf += f"minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:vsbmc=1" if lento > 1.5 else f"fps={FPS}"
     ff("-i", src, "-vf", vf, "-frames:v", n, "-an", "-pix_fmt", "yuv420p", out)
 
 
-def main(fuentes: Path, salida: Path):
+def main(fuentes: Path, salida: Path, musica: Path | None = None):
     salida.mkdir(parents=True, exist_ok=True)
     tmp = salida / "tmp"
     tmp.mkdir(exist_ok=True)
     clips, durs = [], []
-    for i, (src, dur, mov, foco, texto) in enumerate(TOMAS):
+    cortes = [t for _, t, *_ in TOMAS] + [CIERRE_EN]
+    for i, (src, _, mov, foco, texto) in enumerate(TOMAS):
+        # cada toma cubre medio fundido antes y medio después de su tramo
+        dur = cortes[i + 1] - cortes[i] + (XF if i else XF / 2)
         base = tmp / f"b{i:02}.mp4"
         if src.startswith("tour:"):
             toma_video(fuentes / f"{src[5:]}.mp4", dur, foco, base)
@@ -91,7 +103,8 @@ def main(fuentes: Path, salida: Path):
             png = render_png("subtitulo", {"texto": texto}, tmp / f"t{i:02}.png", transparente=True)
             # el texto entra con un fundido corto, después del corte
             ff("-i", base, "-loop", 1, "-i", png, "-filter_complex",
-               f"[1:v]format=rgba,fade=in:st=0.35:d=0.45:alpha=1,fade=out:st={dur - 0.55:.2f}:d=0.35:alpha=1[t];"
+               f"[1:v]format=rgba,fade=in:st={(XF if i else 0.4):.2f}:d=0.5:alpha=1,"
+               f"fade=out:st={dur - XF - 0.3:.2f}:d=0.45:alpha=1[t];"
                f"[0:v]{GRADE}[g];[g][t]overlay=0:0:shortest=1,format=yuv420p",
                "-frames:v", round(dur * FPS), final)
         else:
@@ -102,6 +115,7 @@ def main(fuentes: Path, salida: Path):
     cierre_png = render_png("placa_cierre", {"frase": "The Beatle Experience",
                                              "detalle": "De Londres a Liverpool · 25 de agosto al 4 de septiembre de 2027"},
                             tmp / "cierre.png")
+    CIERRE = TOTAL - CIERRE_EN + XF / 2
     cierre = tmp / "cierre.mp4"
     ff("-loop", 1, "-i", cierre_png, "-vf",
        f"scale={W}:{H},zoompan=z='1.0+0.03*on/{round(CIERRE * FPS)}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)/2':"
@@ -111,19 +125,27 @@ def main(fuentes: Path, salida: Path):
 
     # fundidos encadenados; antes del cierre, paso por negro
     entradas = sum((["-i", c] for c in clips), [])
-    filtro, prev, t = "", "0:v", 0.0
+    filtro, prev = "", "0:v"
     for j in range(1, len(clips)):
-        t += durs[j - 1] - XF
+        t = cortes[j] - XF / 2
         tipo = "fadeblack" if j == len(clips) - 1 else "fade"
         filtro += f"[{prev}][{j}:v]xfade=transition={tipo}:duration={XF}:offset={t:.2f}[x{j}];"
         prev = f"x{j}"
-    total = t + durs[-1]
-    filtro += f"[{prev}]fade=in:st=0:d=0.5,fade=out:st={total - 0.4:.2f}:d=0.4[v]"
+    total = TOTAL
+    filtro += f"[{prev}]fade=in:st=0:d=0.8,fade=out:st={total - 1.0:.2f}:d=1.0[v]"
     out = salida / "2026-12-reel-beatleweek.mp4"
-    ff(*entradas, "-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=48000:cl=stereo",
-       "-filter_complex", filtro, "-map", "[v]", "-map", f"{len(clips)}:a",
+    if musica:
+        audio = ["-ss", MUSICA_DESDE, "-t", f"{total:.2f}", "-i", musica]
+        filtro += (f";[{len(clips)}:a]afade=in:st=0:d=0.2,afade=out:st={total - 3.5:.2f}:d=3.5,"
+                   f"loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
+        mapa_a = "[a]"
+    else:
+        audio = ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=48000:cl=stereo"]
+        mapa_a = f"{len(clips)}:a"
+    ff(*entradas, *audio,
+       "-filter_complex", filtro, "-map", "[v]", "-map", mapa_a,
        "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-profile:v", "high", "-pix_fmt", "yuv420p",
-       "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", out)
+       "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.2f}", "-movflags", "+faststart", out)
 
     # portada: recorte vertical centrado en el cartel de neón del Cavern
     from PIL import Image
@@ -140,4 +162,4 @@ def main(fuentes: Path, salida: Path):
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]), Path(sys.argv[2]))
+    main(Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3]) if len(sys.argv) > 3 else None)
