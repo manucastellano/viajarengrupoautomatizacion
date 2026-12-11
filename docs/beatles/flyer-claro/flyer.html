@@ -2,31 +2,31 @@
 <html lang="es"><head><meta charset="utf-8"><title>Flyer Beatles claro</title>
 <style>
 @font-face{font-family:"Raleway";src:url("../../../plantillas/fuentes/Raleway.ttf") format("truetype");font-weight:100 900}
-@page{size:130mm 200mm;margin:0}
+@page{size:148mm 210mm;margin:0}
 :root{--verde:#396c59;--verde-osc:#24453a;--turquesa:#2a9a9e;--marfil:#fffff0;--salvia:#c8ceb5}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{width:130mm;height:200mm;background:var(--marfil);font-family:"Raleway",Arial,sans-serif;color:var(--verde-osc)}
-.hoja{position:relative;width:130mm;height:200mm;overflow:hidden;background:var(--marfil)}
-.cab{display:flex;align-items:center;gap:5mm;padding:3.5mm 8mm 2.5mm}
-.cab img{width:27mm;height:27mm}
+html,body{width:148mm;height:210mm;background:var(--marfil);font-family:"Raleway",Arial,sans-serif;color:var(--verde-osc)}
+.hoja{position:relative;width:148mm;height:210mm;overflow:hidden;background:var(--marfil);display:flex;flex-direction:column}
+.cab{display:flex;align-items:center;gap:5mm;padding:4mm 10mm 3mm}
+.cab img{width:28mm;height:28mm}
 .marca{font-size:5.4mm;letter-spacing:.32em;font-weight:600;color:var(--verde)}
 .marca small{display:block;font-size:3.9mm;letter-spacing:0;font-style:italic;font-weight:400;margin-top:1.2mm;color:var(--verde-osc)}
-.foto{position:relative;height:61mm;background:url("foto.jpg") center 40%/cover}
+.foto{position:relative;height:60mm;flex:none;background:url("foto.jpg") center 40%/cover}
 .foto::after{content:"";position:absolute;left:0;right:0;bottom:0;height:9mm;background:linear-gradient(to bottom,rgba(255,255,240,0),var(--marfil))}
-.cuerpo{padding:1mm 9mm 0}
+.cuerpo{padding:0 10mm 5mm}
 .eti{font-size:3.4mm;letter-spacing:.2em;font-weight:700;color:var(--turquesa)}
-h1{font-weight:300;font-size:9.6mm;line-height:1.05;margin-top:1mm;color:var(--verde-osc)}
+h1{font-weight:300;font-size:10.2mm;line-height:1.05;margin-top:1mm;color:var(--verde-osc)}
 .sub{font-style:italic;font-size:5.2mm;color:var(--turquesa);margin-top:.8mm}
 .fecha{font-weight:700;letter-spacing:.06em;font-size:3.6mm;margin-top:2mm;color:var(--verde)}
 ul{list-style:none;margin-top:1.8mm}
-li{position:relative;padding-left:4mm;font-size:3.3mm;line-height:1.28;margin-bottom:.9mm}
+li{position:relative;padding-left:4.5mm;font-size:3.55mm;line-height:1.28;margin-bottom:1mm}
 li::before{content:"•";position:absolute;left:0;color:var(--turquesa);font-weight:700}
-.mas{font-style:italic;color:var(--turquesa);font-size:3.45mm;padding-left:4mm}
-.pie{position:absolute;left:9mm;right:9mm;bottom:5mm;display:flex;align-items:center;gap:6mm;border-top:.3mm solid var(--salvia);padding-top:3.2mm}
-.qr{width:29mm;height:29mm;padding:2mm;background:#fff;border:.3mm solid var(--salvia);border-radius:2mm;flex:none}
+.mas{display:inline-block;margin-top:2.2mm;padding:1.3mm 4.5mm;border-radius:10mm;background:var(--turquesa);color:#fff;font-weight:700;font-size:3.8mm;letter-spacing:.03em}
+.pie{margin:auto 10mm 6mm;display:flex;align-items:center;gap:7mm;border-top:.3mm solid var(--salvia);padding-top:4.5mm}
+.qr{width:31mm;height:31mm;padding:2mm;background:#fff;border:.3mm solid var(--salvia);border-radius:2mm;flex:none}
 .qr img{width:100%;height:100%;display:block}
-.pie h2{font-weight:600;font-size:6.8mm;color:var(--verde)}
-.pie p{font-size:3.6mm;line-height:1.35;margin-top:1.2mm}
+.pie h2{font-weight:600;font-size:7.4mm;color:var(--verde)}
+.pie p{font-size:3.8mm;line-height:1.35;margin-top:1.2mm}
 .pie .cupos{font-weight:700;letter-spacing:.12em;font-size:3.1mm;color:var(--turquesa);margin-top:2mm}
 </style></head>
 <body><div class="hoja">
