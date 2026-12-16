@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Compossio__COMPOSIO_MULTI_EXECUTE_TOOL",
+      "mcp__Compossio__COMPOSIO_SEARCH_TOOLS",
+      "mcp__Compossio__COMPOSIO_GET_TOOL_SCHEMAS",
+      "ArtifactData"
+    ]
+  }
+}
