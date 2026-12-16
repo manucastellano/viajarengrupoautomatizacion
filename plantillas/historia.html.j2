@@ -6,10 +6,11 @@
 .b .x{font-size:58px}
 .b .cta{font-size:58px;font-weight:700}
 .b.abajo{top:auto;bottom:{{ bottom|default(380) }}px}
+.cred{position:absolute;left:60px;right:60px;bottom:40px;font-size:24px;color:#fff;opacity:.8;text-align:center}
 </style></head><body><div class="lienzo v"><div class="foto"{% if foto %} style="background-image:url('{{ foto }}')"{% endif %}></div><div class="{{ 'velo-abajo' if posicion == 'abajo' else ('velo-centro' if alineacion == 'centro' else 'velo-arriba') }}"></div>
 <div class="b sombra{{ ' centro' if alineacion == 'centro' }}{{ ' abajo' if posicion == 'abajo' }}">
 {% if etiqueta %}<p class="txt ante">{{ etiqueta }}</p>{% endif %}
 <h1 class="disp">{{ titulo }}</h1>
 {% if texto %}<p class="txt x">{{ texto }}</p>{% endif %}
 {% if cta %}<p class="txt cta">{{ cta }}</p>{% endif %}
-</div></div></body></html>
+</div>{% if credito %}<p class="txt cred">{{ credito }}</p>{% endif %}</div></body></html>
