@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-30-carrusel-etias",
+  "fecha": "2026-12-30",
+  "hora": "19:00",
+  "formato": "carrusel",
+  "pilar": "agencia",
+  "tema": "ETIAS: el permiso que se viene",
+  "titulo": "ETIAS: lo que se viene",
+  "texto": "Seguro escuchaste hablar del ETIAS ✈️ Te contamos qué es, sin vueltas.\n\nEs una autorización de viaje que la Unión Europea les va a pedir a quienes, como los argentinos, hoy entran a Europa sin visa. Se va a tramitar online, antes de viajar.\n\nLo importante: todavía no se pide. La UE va a anunciar la fecha de inicio con al menos seis meses de anticipación, y apenas se sepa te avisamos.\n\nDeslizá para ver cuánto va a costar, cuánto dura y quiénes no lo pagan.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFoto: Jacky Lo hclojacky (CC0), vía Wikimedia Commons.\n\n———\nNota de producción (no copiar en Instagram):\nDatos verificados el 21/12/2026 en home-affairs.ec.europa.eu y eeas.europa.eu. No poner fecha de inicio: no hay una oficial confirmada (medios hablan de 2027). Revisar el día antes de publicar que siga sin anunciarse.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#viajaraeuropa",
+    "#tipsdeviaje",
+    "#etias",
+    "#schengen"
+  ],
+  "estado": "pendiente",
+  "comentario": "",
+  "version": 1,
+  "verificacion": {
+    "fecha": "2026-12-21",
+    "fuentes": [
+      "home-affairs.ec.europa.eu",
+      "eeas.europa.eu"
+    ]
+  },
+  "assets": [
+    {
+      "id": "73a1695b4d0112bff506a66a7aa998a5",
+      "nombre": "01.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "9808a889635f90303b81de7564d01782",
+      "nombre": "02.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "0a8374d46eb97587938162a3e0a1cd58",
+      "nombre": "03.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "5c935431f7efc4a9e28d45dff8642e66",
+      "nombre": "04.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "ff88c1997dce582d1cb39acb4f82a358",
+      "nombre": "05.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "0580eea64f06a6c5b3add43e173b07b2",
+      "nombre": "06.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "8625fdf33edfe9db5d2fb481b8906bea",
+      "nombre": "07.png",
+      "tipo": "imagen"
+    }
+  ]
+}

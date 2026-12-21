@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-27-historias-ees",
+  "fecha": "2026-12-27",
+  "hora": "10:00",
+  "formato": "historias",
+  "pilar": "agencia",
+  "tema": "EES: adelanto",
+  "titulo": "¿Sabías que Europa ya no sella el pasaporte?",
+  "texto": "Adelanto del carrusel del EES.\n\n———\nNota de producción (no copiar en Instagram):\nSubir tal cual. A la noche, si se quiere, Bettina puede compartir el carrusel desde el celular.",
+  "hashtags": [],
+  "estado": "pendiente",
+  "comentario": "",
+  "version": 1,
+  "verificacion": {
+    "fecha": "2026-12-21",
+    "fuentes": [
+      "home-affairs.ec.europa.eu",
+      "eeas.europa.eu"
+    ]
+  },
+  "assets": [
+    {
+      "id": "2fe68b01b370a2b13367420533176946",
+      "nombre": "01.png",
+      "tipo": "imagen"
+    }
+  ]
+}

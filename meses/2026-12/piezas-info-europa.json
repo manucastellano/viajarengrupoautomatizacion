@@ -1,0 +1,69 @@
+[
+  {
+    "id": "2026-12-27-carrusel-ees",
+    "fecha": "2026-12-27",
+    "hora": "19:00",
+    "formato": "carrusel",
+    "pilar": "agencia",
+    "tema": "EES: nuevo control de entrada a Europa",
+    "salida_id": null,
+    "titulo": "Chau sello en Europa",
+    "texto": "¿Viajás a Europa en 2027? Esto cambió 🛂\n\nDesde el 10 de abril de 2026 funciona en todas las fronteras del espacio Schengen el EES, el nuevo sistema de entradas y salidas de la Unión Europea. Ya no te sellan el pasaporte: la primera vez que entrás, registran tus huellas y una foto de tu cara.\n\nDeslizá y te contamos qué tenés que saber para llegar tranquila.\n\nY si viajás con nosotros, no te preocupes: te acompañamos en cada paso, también en el aeropuerto.\n\nGuardá este posteo para tu próximo viaje.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFoto: Tukp, sobre un original de Cytis (Public domain), vía Wikimedia Commons.\n\n———\nNota de producción (no copiar en Instagram):\nDatos verificados el 21/12/2026 en home-affairs.ec.europa.eu (Comisión Europea). La foto es un pasaporte ficticio (dominio público). Va antes del carrusel de ETIAS del 30/12.",
+    "hashtags": [
+      "#viajarengrupo",
+      "#viajesgrupales",
+      "#agenciadeviajes",
+      "#viajaraeuropa",
+      "#tipsdeviaje",
+      "#ees",
+      "#schengen"
+    ],
+    "assets": [],
+    "version": 1,
+    "estado": "pendiente",
+    "comentario": "",
+    "programa": null
+  },
+  {
+    "id": "2026-12-27-historias-ees",
+    "fecha": "2026-12-27",
+    "hora": "10:00",
+    "formato": "historias",
+    "pilar": "agencia",
+    "tema": "EES: adelanto",
+    "salida_id": null,
+    "titulo": "¿Sabías que Europa ya no sella el pasaporte?",
+    "texto": "Adelanto del carrusel del EES.\n\n———\nNota de producción (no copiar en Instagram):\nSubir tal cual. A la noche, si se quiere, Bettina puede compartir el carrusel desde el celular.",
+    "hashtags": [],
+    "assets": [],
+    "version": 1,
+    "estado": "pendiente",
+    "comentario": "",
+    "programa": null
+  },
+  {
+    "id": "2026-12-30-carrusel-etias",
+    "fecha": "2026-12-30",
+    "hora": "19:00",
+    "formato": "carrusel",
+    "pilar": "agencia",
+    "tema": "ETIAS: el permiso que se viene",
+    "salida_id": null,
+    "titulo": "ETIAS: lo que se viene",
+    "texto": "Seguro escuchaste hablar del ETIAS ✈️ Te contamos qué es, sin vueltas.\n\nEs una autorización de viaje que la Unión Europea les va a pedir a quienes, como los argentinos, hoy entran a Europa sin visa. Se va a tramitar online, antes de viajar.\n\nLo importante: todavía no se pide. La UE va a anunciar la fecha de inicio con al menos seis meses de anticipación, y apenas se sepa te avisamos.\n\nDeslizá para ver cuánto va a costar, cuánto dura y quiénes no lo pagan.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFoto: Jacky Lo hclojacky (CC0), vía Wikimedia Commons.\n\n———\nNota de producción (no copiar en Instagram):\nDatos verificados el 21/12/2026 en home-affairs.ec.europa.eu y eeas.europa.eu. No poner fecha de inicio: no hay una oficial confirmada (medios hablan de 2027). Revisar el día antes de publicar que siga sin anunciarse.",
+    "hashtags": [
+      "#viajarengrupo",
+      "#viajesgrupales",
+      "#agenciadeviajes",
+      "#viajaraeuropa",
+      "#tipsdeviaje",
+      "#etias",
+      "#schengen"
+    ],
+    "assets": [],
+    "version": 1,
+    "estado": "pendiente",
+    "comentario": "",
+    "programa": null
+  }
+]

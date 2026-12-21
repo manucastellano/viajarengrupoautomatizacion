@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-27-carrusel-ees",
+  "fecha": "2026-12-27",
+  "hora": "19:00",
+  "formato": "carrusel",
+  "pilar": "agencia",
+  "tema": "EES: nuevo control de entrada a Europa",
+  "titulo": "Chau sello en Europa",
+  "texto": "¿Viajás a Europa en 2027? Esto cambió 🛂\n\nDesde el 10 de abril de 2026 funciona en todas las fronteras del espacio Schengen el EES, el nuevo sistema de entradas y salidas de la Unión Europea. Ya no te sellan el pasaporte: la primera vez que entrás, registran tus huellas y una foto de tu cara.\n\nDeslizá y te contamos qué tenés que saber para llegar tranquila.\n\nY si viajás con nosotros, no te preocupes: te acompañamos en cada paso, también en el aeropuerto.\n\nGuardá este posteo para tu próximo viaje.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFoto: Tukp, sobre un original de Cytis (Public domain), vía Wikimedia Commons.\n\n———\nNota de producción (no copiar en Instagram):\nDatos verificados el 21/12/2026 en home-affairs.ec.europa.eu (Comisión Europea). La foto es un pasaporte ficticio (dominio público). Va antes del carrusel de ETIAS del 30/12.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#viajaraeuropa",
+    "#tipsdeviaje",
+    "#ees",
+    "#schengen"
+  ],
+  "estado": "pendiente",
+  "comentario": "",
+  "version": 1,
+  "verificacion": {
+    "fecha": "2026-12-21",
+    "fuentes": [
+      "home-affairs.ec.europa.eu",
+      "eeas.europa.eu"
+    ]
+  },
+  "assets": [
+    {
+      "id": "28a3c88aa6b84c4241daec8c9d7d188e",
+      "nombre": "01.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "406af6a2f43d15afed12c295b48f139c",
+      "nombre": "02.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "7e16c27932ba19679f50fd3dcb261a11",
+      "nombre": "03.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "0bdc40b39a65a2f72c9807a20f2d5592",
+      "nombre": "04.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "f2ede3fb69091aaec990704767422c42",
+      "nombre": "05.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "9cf882e19c19a93d4013626671039208",
+      "nombre": "06.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "649977da23d8ad4ee5a66b9487655149",
+      "nombre": "07.png",
+      "tipo": "imagen"
+    }
+  ]
+}
