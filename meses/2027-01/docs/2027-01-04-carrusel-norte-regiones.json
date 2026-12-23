@@ -18,42 +18,42 @@
   "assets": [
     {
       "id": "c465e9690cc77a2f47043e33ebc4f276",
-      "tipo": "image/jpeg",
+      "tipo": "imagen",
       "nombre": "01-revista.jpg"
     },
     {
       "id": "f644aa073b2a6eb5b521de89a2c05fdf",
-      "tipo": "image/jpeg",
+      "tipo": "imagen",
       "nombre": "02-revista.jpg"
     },
     {
       "id": "a961a81b6d1dccc63f4dd58ed9a2b1ed",
-      "tipo": "image/jpeg",
+      "tipo": "imagen",
       "nombre": "03-revista.jpg"
     },
     {
       "id": "1a0f10db7f7bca80f20b643a7dbe582d",
-      "tipo": "image/jpeg",
+      "tipo": "imagen",
       "nombre": "04-revista.jpg"
     },
     {
       "id": "c04dbfbab86eda58ae8827d7da276596",
-      "tipo": "image/jpeg",
+      "tipo": "imagen",
       "nombre": "05-revista.jpg"
     },
     {
       "id": "1d36295511a11a81239bf9520ce5c47b",
-      "tipo": "image/jpeg",
+      "tipo": "imagen",
       "nombre": "06-revista.jpg"
     },
     {
       "id": "48866ad87efaa747334a677db46824af",
-      "tipo": "image/jpeg",
+      "tipo": "imagen",
       "nombre": "07-revista.jpg"
     },
     {
       "id": "79f97f1d6c9ff029c788e0cb140f9ec7",
-      "tipo": "image/jpeg",
+      "tipo": "imagen",
       "nombre": "08-revista.jpg"
     }
   ],

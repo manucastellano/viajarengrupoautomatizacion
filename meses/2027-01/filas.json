@@ -21,27 +21,27 @@
       "assets": [
         {
           "id": "04a36554e14b9d675fccf1960ea05567",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         },
         {
           "id": "4ebc2d897a72f30056a69def4c0bab3d",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "02-revista.jpg"
         },
         {
           "id": "11e450968617fc07e727bd2d3d5b27fa",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "03-revista.jpg"
         },
         {
           "id": "7d282268ae7d8f749fb6797dfc728efa",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "04-revista.jpg"
         },
         {
           "id": "b20f72b6c892178c4ffa0033888958c6",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "05-revista.jpg"
         }
       ],
@@ -67,7 +67,7 @@
       "assets": [
         {
           "id": "0382bc80af99121d71596b5daaa9f253",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -100,42 +100,42 @@
       "assets": [
         {
           "id": "c465e9690cc77a2f47043e33ebc4f276",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         },
         {
           "id": "f644aa073b2a6eb5b521de89a2c05fdf",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "02-revista.jpg"
         },
         {
           "id": "a961a81b6d1dccc63f4dd58ed9a2b1ed",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "03-revista.jpg"
         },
         {
           "id": "1a0f10db7f7bca80f20b643a7dbe582d",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "04-revista.jpg"
         },
         {
           "id": "c04dbfbab86eda58ae8827d7da276596",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "05-revista.jpg"
         },
         {
           "id": "1d36295511a11a81239bf9520ce5c47b",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "06-revista.jpg"
         },
         {
           "id": "48866ad87efaa747334a677db46824af",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "07-revista.jpg"
         },
         {
           "id": "79f97f1d6c9ff029c788e0cb140f9ec7",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "08-revista.jpg"
         }
       ],
@@ -161,7 +161,7 @@
       "assets": [
         {
           "id": "1f8ad2cc0cefe048be3f2aa861530111",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-lamina_linkedin.jpg"
         }
       ],
@@ -187,7 +187,7 @@
       "assets": [
         {
           "id": "f10cd7ea3763113dbbf8a1ee0496e405",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia_frase.jpg"
         }
       ],
@@ -213,7 +213,7 @@
       "assets": [
         {
           "id": "9add6d79c1b88950178f5dca4f684502",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -246,32 +246,32 @@
       "assets": [
         {
           "id": "45828a43eb76ba6031f47d18f493a61e",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         },
         {
           "id": "1dc53c3421d941fdffc5130a3042e030",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "02-revista.jpg"
         },
         {
           "id": "dffa04ee8fb2e5397689c11ec2e0d869",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "03-revista.jpg"
         },
         {
           "id": "55529c83b0c2d180825aadf6df164b22",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "04-revista.jpg"
         },
         {
           "id": "6669a439b28d8a1cf2a6851f4609ecd8",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "05-revista.jpg"
         },
         {
           "id": "d3df9fa94a224a4c3a48f10ae93432c9",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "06-revista.jpg"
         }
       ],
@@ -297,7 +297,7 @@
       "assets": [
         {
           "id": "6b282f2aecf0069ce84d6ea38ecf8c9f",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -323,7 +323,7 @@
       "assets": [
         {
           "id": "db43236608c87014f76bb75a8a44fbda",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -356,37 +356,37 @@
       "assets": [
         {
           "id": "f5f5c82319089bf45b34e8902cab9f2e",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         },
         {
           "id": "d3369c36912a959339c28075bb0cbc5f",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "02-revista.jpg"
         },
         {
           "id": "badcc3a67a6a957272cab7da8b640e91",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "03-revista.jpg"
         },
         {
           "id": "24509190a27bdfe188bc7d457fd2a9bf",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "04-revista.jpg"
         },
         {
           "id": "6ca023ad9b21b6e523d134ee808374ea",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "05-revista.jpg"
         },
         {
           "id": "97eb47747b8be76b24dbf127878762ec",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "06-revista.jpg"
         },
         {
           "id": "3a9260b6056cf27bd6b0563bbef2f64b",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "07-revista.jpg"
         }
       ],
@@ -419,7 +419,7 @@
       "assets": [
         {
           "id": "eb0766ae2502bfeeb55db42be03bac65",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         }
       ],
@@ -445,7 +445,7 @@
       "assets": [
         {
           "id": "9d23c73313c5bad8ac03c698ddfc216d",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -478,37 +478,37 @@
       "assets": [
         {
           "id": "2f76a809a453d5e659bfdc2cca0a37b2",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         },
         {
           "id": "85dcde22ff1915d76baf2f803e8b4436",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "02-revista.jpg"
         },
         {
           "id": "90c4971910437331de18ab18a5e7b8b8",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "03-revista.jpg"
         },
         {
           "id": "a3bb6c0f282ffe7fceba1a7cbcb191f3",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "04-revista.jpg"
         },
         {
           "id": "0127215b486b34e8acd51cf66abc8867",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "05-revista.jpg"
         },
         {
           "id": "498dff20dda592a12fbee020867b8ad3",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "06-revista.jpg"
         },
         {
           "id": "0c0d1f4f5171fe72e09fb81c5d5ae4cc",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "07-revista.jpg"
         }
       ],
@@ -534,7 +534,7 @@
       "assets": [
         {
           "id": "8861c4d9250ea3cb7ec3571452129a1b",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-lamina_linkedin.jpg"
         }
       ],
@@ -560,7 +560,7 @@
       "assets": [
         {
           "id": "7fd168490e5863e57f6138a6a42dde64",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia_frase.jpg"
         }
       ],
@@ -586,7 +586,7 @@
       "assets": [
         {
           "id": "3934bb6da80dd2e137687d57e0067080",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -620,37 +620,37 @@
       "assets": [
         {
           "id": "5511a0b59f09d19d02c3fa1e7f00634c",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         },
         {
           "id": "7551fefdfcbd903afefb4d56a8685599",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "02-revista.jpg"
         },
         {
           "id": "28ed60f18ba967bbddd463a74c6b0286",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "03-revista.jpg"
         },
         {
           "id": "11abc7c77831d600a5bfc7b49c5e9782",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "04-revista.jpg"
         },
         {
           "id": "442abc1cd6e2a9d13111bf3edb9dfb15",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "05-revista.jpg"
         },
         {
           "id": "1fd2bb282903fe89bb6cc626b510a7c3",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "06-revista.jpg"
         },
         {
           "id": "5013a324a6a0fdbfbb8a199229628c71",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "07-revista.jpg"
         }
       ],
@@ -676,7 +676,7 @@
       "assets": [
         {
           "id": "e82108b93d7a423f08a0eb3eff1384ac",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -702,7 +702,7 @@
       "assets": [
         {
           "id": "547b5f67adf1b611f7756aba0afeb8b4",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -735,37 +735,37 @@
       "assets": [
         {
           "id": "de9a1f23845c7af720f4eac25c38cd7f",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         },
         {
           "id": "a4acbc2759f83475ddd27e9683bc405d",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "02-revista.jpg"
         },
         {
           "id": "f1a5c6524780ec40baa4dcbf2a895560",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "03-revista.jpg"
         },
         {
           "id": "5c870623c1ad3dff932a42d2ba1f31cc",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "04-revista.jpg"
         },
         {
           "id": "cc761049f9fa53664ea166c74372bbc7",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "05-revista.jpg"
         },
         {
           "id": "e16cf72f8477ba0abdad9e82e1474847",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "06-revista.jpg"
         },
         {
           "id": "a99c7b270419972d420e6d73a901c7e3",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "07-revista.jpg"
         }
       ],
@@ -798,32 +798,32 @@
       "assets": [
         {
           "id": "3e238efbacbb5549156cc0a96cfeb141",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         },
         {
           "id": "10622eb91ab3e5efe5471014e38fa4ce",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "02-revista.jpg"
         },
         {
           "id": "d534ca69f49ec70e5e367e0d4e9ed4ab",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "03-revista.jpg"
         },
         {
           "id": "64961e2ca272418f25a5106283efe8fe",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "04-revista.jpg"
         },
         {
           "id": "b41b74397106d12d38000738366967fc",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "05-revista.jpg"
         },
         {
           "id": "5579667c58c961799492eea2a8401706",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "06-revista.jpg"
         }
       ],
@@ -849,7 +849,7 @@
       "assets": [
         {
           "id": "288976c1c1b53bb92bfcb3a040a7efc0",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -882,32 +882,32 @@
       "assets": [
         {
           "id": "39011c2bd1d234e4ac0c3bbb16bf2be9",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         },
         {
           "id": "31a383b353d44341943ac5f851cb15a3",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "02-revista.jpg"
         },
         {
           "id": "6771163a3cc00cc476d1b5fad0d103aa",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "03-revista.jpg"
         },
         {
           "id": "6901b17874f1bfb1ae74224981ce1c92",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "04-revista.jpg"
         },
         {
           "id": "86145ceb4d797440d39892073c19a61a",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "05-revista.jpg"
         },
         {
           "id": "56d3a4e2730707bfcc3e1c3e59475148",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "06-revista.jpg"
         }
       ],
@@ -933,7 +933,7 @@
       "assets": [
         {
           "id": "31267bf6d1950ae86260a69f5e425563",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-lamina_linkedin.jpg"
         }
       ],
@@ -959,7 +959,7 @@
       "assets": [
         {
           "id": "c8090c525c983bca8ddbac11f155c04e",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia_frase.jpg"
         }
       ],
@@ -985,7 +985,7 @@
       "assets": [
         {
           "id": "68aa920eb7bb22effc286fb5d6967899",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -1018,32 +1018,32 @@
       "assets": [
         {
           "id": "d7f57ee0fdd1d63b21c4023b00103a15",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         },
         {
           "id": "8503c6407614008643d8833e4db7e70c",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "02-revista.jpg"
         },
         {
           "id": "648d7956c839975c3384b6eea7c1853e",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "03-revista.jpg"
         },
         {
           "id": "bc05b5a37db7596c9ec507b6734b5279",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "04-revista.jpg"
         },
         {
           "id": "dc92e1cf09353a0d0908c9dda997363b",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "05-revista.jpg"
         },
         {
           "id": "cb267b26da8855a2a737469a32df6bda",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "06-revista.jpg"
         }
       ],
@@ -1069,7 +1069,7 @@
       "assets": [
         {
           "id": "f7b040335655de24bff89b1f4d94fece",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -1095,7 +1095,7 @@
       "assets": [
         {
           "id": "73945fa46923db08c15280ab40a55024",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -1129,32 +1129,32 @@
       "assets": [
         {
           "id": "2652db12d203f6ba8ecfa4d54d71daef",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         },
         {
           "id": "e25b7135b28436c6003e351606cb9a54",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "02-revista.jpg"
         },
         {
           "id": "16fc0902d053c568f28eb9e440b24f47",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "03-revista.jpg"
         },
         {
           "id": "08485b0d990f286438774baa97f4977b",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "04-revista.jpg"
         },
         {
           "id": "36674b21bd2614b10cedbbf6c69b3f68",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "05-revista.jpg"
         },
         {
           "id": "ce14cde2cb2942d9b5ee90ad48aa3af1",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "06-revista.jpg"
         }
       ],
@@ -1187,7 +1187,7 @@
       "assets": [
         {
           "id": "715fed5db541054448bf0ed30edef8db",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         }
       ],
@@ -1213,7 +1213,7 @@
       "assets": [
         {
           "id": "260f813217b52ae6d44dc6e79132bd69",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -1246,32 +1246,32 @@
       "assets": [
         {
           "id": "99ea31dc69a541b9f5e3f34939062cf5",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         },
         {
           "id": "934be7591ae31efc0d48df67e2ffc315",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "02-revista.jpg"
         },
         {
           "id": "355cd088c8a0dbc4bc8ef53bf0015a8d",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "03-revista.jpg"
         },
         {
           "id": "0a3a80abcf0bbae5498d7a4a66f8718c",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "04-revista.jpg"
         },
         {
           "id": "4de23b3f4bb48c8ad2e2acd10be740ff",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "05-revista.jpg"
         },
         {
           "id": "ed20ae29fdfc8b80a7a4eff9dc881fdd",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "06-revista.jpg"
         }
       ],
@@ -1297,7 +1297,7 @@
       "assets": [
         {
           "id": "808dabe2ff2dfa9de602c3a71b8f3e4f",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-lamina_linkedin.jpg"
         }
       ],
@@ -1323,7 +1323,7 @@
       "assets": [
         {
           "id": "b35f24d4f7d51d0b5a1c0f996781058d",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia_frase.jpg"
         }
       ],
@@ -1349,7 +1349,7 @@
       "assets": [
         {
           "id": "3ce5b9c1a0d17bfd6d3019b6f0b7ac3a",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -1382,27 +1382,27 @@
       "assets": [
         {
           "id": "9ddc5d27b10a7df3e6d9ddc7d17fb6d5",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         },
         {
           "id": "13028926c717caacfbd1c9be2f2244a0",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "02-revista.jpg"
         },
         {
           "id": "4341290b3f3dab1bf166338fe8b82a77",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "03-revista.jpg"
         },
         {
           "id": "868b51c46cecb0517e24083f7a63ce79",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "04-revista.jpg"
         },
         {
           "id": "e3535cf5badba7e3b77325288d12f138",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "05-revista.jpg"
         }
       ],
@@ -1428,7 +1428,7 @@
       "assets": [
         {
           "id": "9aa52691f5666251c8277d214719bb50",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -1454,7 +1454,7 @@
       "assets": [
         {
           "id": "d6ae38fed61910716678edbc0a2ad99a",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-historia.jpg"
         }
       ],
@@ -1487,32 +1487,32 @@
       "assets": [
         {
           "id": "712b67efca777965e7dd95eb515e54c1",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         },
         {
           "id": "79950dd72f3c8f1caa6d45a117883be2",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "02-revista.jpg"
         },
         {
           "id": "4a86c4099856332600eab91a863a317d",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "03-revista.jpg"
         },
         {
           "id": "abb741dd1e2f846215020a7ad1b06667",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "04-revista.jpg"
         },
         {
           "id": "f6a1ffe7c8a370ee1471ff5422467fdc",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "05-revista.jpg"
         },
         {
           "id": "851368c56ddb681862f5037546b0d3eb",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "06-revista.jpg"
         }
       ],
@@ -1545,7 +1545,7 @@
       "assets": [
         {
           "id": "13764c2d063674bb93c8a86289b28591",
-          "tipo": "image/jpeg",
+          "tipo": "imagen",
           "nombre": "01-revista.jpg"
         }
       ],

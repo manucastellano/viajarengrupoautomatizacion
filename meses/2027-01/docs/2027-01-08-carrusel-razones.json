@@ -18,37 +18,37 @@
   "assets": [
     {
       "id": "f5f5c82319089bf45b34e8902cab9f2e",
-      "tipo": "image/jpeg",
+      "tipo": "imagen",
       "nombre": "01-revista.jpg"
     },
     {
       "id": "d3369c36912a959339c28075bb0cbc5f",
-      "tipo": "image/jpeg",
+      "tipo": "imagen",
       "nombre": "02-revista.jpg"
     },
     {
       "id": "badcc3a67a6a957272cab7da8b640e91",
-      "tipo": "image/jpeg",
+      "tipo": "imagen",
       "nombre": "03-revista.jpg"
     },
     {
       "id": "24509190a27bdfe188bc7d457fd2a9bf",
-      "tipo": "image/jpeg",
+      "tipo": "imagen",
       "nombre": "04-revista.jpg"
     },
     {
       "id": "6ca023ad9b21b6e523d134ee808374ea",
-      "tipo": "image/jpeg",
+      "tipo": "imagen",
       "nombre": "05-revista.jpg"
     },
     {
       "id": "97eb47747b8be76b24dbf127878762ec",
-      "tipo": "image/jpeg",
+      "tipo": "imagen",
       "nombre": "06-revista.jpg"
     },
     {
       "id": "3a9260b6056cf27bd6b0563bbef2f64b",
-      "tipo": "image/jpeg",
+      "tipo": "imagen",
       "nombre": "07-revista.jpg"
     }
   ],
