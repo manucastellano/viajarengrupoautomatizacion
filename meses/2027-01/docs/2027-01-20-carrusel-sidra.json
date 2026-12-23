@@ -1,0 +1,55 @@
+{
+  "id": "2027-01-20-carrusel-sidra",
+  "fecha": "2027-01-20",
+  "hora": "19:00",
+  "formato": "carrusel",
+  "pilar": "destino",
+  "tema": "Curiosidad: por qué se escancia la sidra",
+  "titulo": "¿Por qué tan alto?",
+  "texto": "Si alguna vez viste a alguien servir sidra con el brazo bien arriba, no es para lucirse 😄\n\nEn Asturias la sidra se escancia: se tira desde lo alto para que golpee contra el borde del vaso. Ese golpe libera el gas y la vuelve espumosa por unos segundos. Por eso se sirve poquito, un culín, y se toma enseguida.\n\nLo vas a vivir en nuestro Norte de España 2027. Escribinos y te contamos el recorrido.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Pablo Turégano (CC BY-SA 3.0 es); Tanja Freibott (CC BY-SA 3.0 es), vía Wikimedia Commons.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#asturias",
+    "#sidra",
+    "#nortedeespaña"
+  ],
+  "assets": [
+    {
+      "id": "d7f57ee0fdd1d63b21c4023b00103a15",
+      "tipo": "image/jpeg",
+      "nombre": "01-revista.jpg"
+    },
+    {
+      "id": "8503c6407614008643d8833e4db7e70c",
+      "tipo": "image/jpeg",
+      "nombre": "02-revista.jpg"
+    },
+    {
+      "id": "648d7956c839975c3384b6eea7c1853e",
+      "tipo": "image/jpeg",
+      "nombre": "03-revista.jpg"
+    },
+    {
+      "id": "bc05b5a37db7596c9ec507b6734b5279",
+      "tipo": "image/jpeg",
+      "nombre": "04-revista.jpg"
+    },
+    {
+      "id": "dc92e1cf09353a0d0908c9dda997363b",
+      "tipo": "image/jpeg",
+      "nombre": "05-revista.jpg"
+    },
+    {
+      "id": "cb267b26da8855a2a737469a32df6bda",
+      "tipo": "image/jpeg",
+      "nombre": "06-revista.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": "espana",
+  "verificacion": null
+}

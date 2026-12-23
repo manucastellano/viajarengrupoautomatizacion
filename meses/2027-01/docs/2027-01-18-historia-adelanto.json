@@ -1,0 +1,23 @@
+{
+  "id": "2027-01-18-historia-adelanto",
+  "fecha": "2027-01-18",
+  "hora": "10:00",
+  "formato": "historias",
+  "pilar": "destino",
+  "tema": "Adelanto: Penny Lane existe",
+  "titulo": "Penny Lane existe",
+  "texto": "Adelanto del carrusel de la noche.\n\n———\nNota de producción (no copiar en Instagram):\nSe publica sola. A la noche, si quiere, Bettina comparte el carrusel en historias desde el celular.",
+  "hashtags": [],
+  "assets": [
+    {
+      "id": "288976c1c1b53bb92bfcb3a040a7efc0",
+      "tipo": "image/jpeg",
+      "nombre": "01-historia.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "verificacion": null
+}

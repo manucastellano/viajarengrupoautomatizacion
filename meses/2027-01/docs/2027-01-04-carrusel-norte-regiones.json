@@ -1,0 +1,65 @@
+{
+  "id": "2027-01-04-carrusel-norte-regiones",
+  "fecha": "2027-01-04",
+  "hora": "19:00",
+  "formato": "carrusel",
+  "pilar": "destino",
+  "tema": "Norte de España: 6 regiones en 5 bases",
+  "titulo": "Seis regiones, cinco bases",
+  "texto": "Si te dijéramos que en mayo recorrés el norte de España sin hacer y deshacer la valija cada día… ¿te sumás? 💚\n\nAsí pensamos este viaje: cinco bases de tres noches para conocer Galicia, Asturias, Cantabria, el País Vasco, Navarra y La Rioja con calma, saboreando cada lugar.\n\nSalimos el 24 de mayo y volvemos el 10 de junio de 2027, y viajo con ustedes.\n\nDeslizá y elegí tu región favorita. Comentá NORTE y te mando el itinerario completo.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Tanja Freibott (CC BY-SA 3.0 es); Fernando (CC BY-SA 4.0); Pablo Turégano (CC BY-SA 3.0 es); José Luis Filpo Cabana (CC BY 3.0); Diego Delso (CC BY-SA 4.0); Basotxerri (CC BY-SA 4.0), vía Wikimedia Commons.\n\n———\nNota de producción (no copiar en Instagram):\nSin precio: la última verificación es del 28/10/2026. Si Manuel confirma el precio final, se puede sumar al texto.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#nortedeespaña",
+    "#españa",
+    "#viajaraespaña"
+  ],
+  "assets": [
+    {
+      "id": "c465e9690cc77a2f47043e33ebc4f276",
+      "tipo": "image/jpeg",
+      "nombre": "01-revista.jpg"
+    },
+    {
+      "id": "f644aa073b2a6eb5b521de89a2c05fdf",
+      "tipo": "image/jpeg",
+      "nombre": "02-revista.jpg"
+    },
+    {
+      "id": "a961a81b6d1dccc63f4dd58ed9a2b1ed",
+      "tipo": "image/jpeg",
+      "nombre": "03-revista.jpg"
+    },
+    {
+      "id": "1a0f10db7f7bca80f20b643a7dbe582d",
+      "tipo": "image/jpeg",
+      "nombre": "04-revista.jpg"
+    },
+    {
+      "id": "c04dbfbab86eda58ae8827d7da276596",
+      "tipo": "image/jpeg",
+      "nombre": "05-revista.jpg"
+    },
+    {
+      "id": "1d36295511a11a81239bf9520ce5c47b",
+      "tipo": "image/jpeg",
+      "nombre": "06-revista.jpg"
+    },
+    {
+      "id": "48866ad87efaa747334a677db46824af",
+      "tipo": "image/jpeg",
+      "nombre": "07-revista.jpg"
+    },
+    {
+      "id": "0bb782250eb699151cad20dbd949299b",
+      "tipo": "image/jpeg",
+      "nombre": "08-revista.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": "espana",
+  "verificacion": null
+}

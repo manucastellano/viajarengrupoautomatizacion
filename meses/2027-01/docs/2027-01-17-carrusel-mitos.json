@@ -1,0 +1,55 @@
+{
+  "id": "2027-01-17-carrusel-mitos",
+  "fecha": "2027-01-17",
+  "hora": "13:00",
+  "formato": "carrusel",
+  "pilar": "agencia",
+  "tema": "Mitos de viajar en grupo",
+  "titulo": "Mitos de viajar en grupo",
+  "texto": "\"Viajar en grupo es ir corriendo con un paraguas adelante\"… ¿seguro? 🙃\n\nMuchas de nuestras pasajeras llegaron con esas dudas y se fueron con amigas nuevas. Deslizá y derribamos cuatro mitos.\n\nViajar en grupo no es perder libertad: es tener a alguien que se ocupa de los detalles mientras vos disfrutás, y compañía para compartir una cena, una charla o una foto.\n\n¿Tenés otra duda? Dejala en los comentarios y te respondemos.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Basotxerri (CC BY-SA 4.0), vía Wikimedia Commons.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#viajarsola",
+    "#viajesacompañados",
+    "#mitos"
+  ],
+  "assets": [
+    {
+      "id": "3e238efbacbb5549156cc0a96cfeb141",
+      "tipo": "image/jpeg",
+      "nombre": "01-revista.jpg"
+    },
+    {
+      "id": "10622eb91ab3e5efe5471014e38fa4ce",
+      "tipo": "image/jpeg",
+      "nombre": "02-revista.jpg"
+    },
+    {
+      "id": "d534ca69f49ec70e5e367e0d4e9ed4ab",
+      "tipo": "image/jpeg",
+      "nombre": "03-revista.jpg"
+    },
+    {
+      "id": "64961e2ca272418f25a5106283efe8fe",
+      "tipo": "image/jpeg",
+      "nombre": "04-revista.jpg"
+    },
+    {
+      "id": "b41b74397106d12d38000738366967fc",
+      "tipo": "image/jpeg",
+      "nombre": "05-revista.jpg"
+    },
+    {
+      "id": "5579667c58c961799492eea2a8401706",
+      "tipo": "image/jpeg",
+      "nombre": "06-revista.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "verificacion": null
+}

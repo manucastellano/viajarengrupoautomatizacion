@@ -1,0 +1,23 @@
+{
+  "id": "2027-01-21-historia-tip",
+  "fecha": "2027-01-21",
+  "hora": "10:00",
+  "formato": "historias",
+  "pilar": "educativo",
+  "tema": "Tip: Un candado chico",
+  "titulo": "Un candado chico",
+  "texto": "Para la valija y para el locker del hotel.",
+  "hashtags": [],
+  "assets": [
+    {
+      "id": "f7b040335655de24bff89b1f4d94fece",
+      "tipo": "image/jpeg",
+      "nombre": "01-historia.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "verificacion": null
+}

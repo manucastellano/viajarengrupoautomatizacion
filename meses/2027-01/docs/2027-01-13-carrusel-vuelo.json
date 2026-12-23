@@ -1,0 +1,61 @@
+{
+  "id": "2027-01-13-carrusel-vuelo",
+  "fecha": "2027-01-13",
+  "hora": "19:00",
+  "formato": "carrusel",
+  "pilar": "educativo",
+  "tema": "Guía: sobrevivir a un vuelo largo",
+  "titulo": "Guía para vuelos largos",
+  "texto": "Para llegar a Europa hay que pasar muchas horas arriba de un avión ✈️ Pero con un poco de preparación, se pasan mucho mejor.\n\nEstos son los consejos que les damos a nuestras pasajeras antes de cada salida. Deslizá, guardalo y mandáselo a tu compañera de viaje.\n\n¿Tenés algún truco propio? Dejalo en los comentarios, que nos encanta aprender.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Paul-Vincent Roll paviro (CC0), vía Wikimedia Commons.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#tipsdeviaje",
+    "#viajaraeuropa",
+    "#vuelolargo",
+    "#consejosdeviaje"
+  ],
+  "assets": [
+    {
+      "id": "5511a0b59f09d19d02c3fa1e7f00634c",
+      "tipo": "image/jpeg",
+      "nombre": "01-revista.jpg"
+    },
+    {
+      "id": "7551fefdfcbd903afefb4d56a8685599",
+      "tipo": "image/jpeg",
+      "nombre": "02-revista.jpg"
+    },
+    {
+      "id": "28ed60f18ba967bbddd463a74c6b0286",
+      "tipo": "image/jpeg",
+      "nombre": "03-revista.jpg"
+    },
+    {
+      "id": "11abc7c77831d600a5bfc7b49c5e9782",
+      "tipo": "image/jpeg",
+      "nombre": "04-revista.jpg"
+    },
+    {
+      "id": "442abc1cd6e2a9d13111bf3edb9dfb15",
+      "tipo": "image/jpeg",
+      "nombre": "05-revista.jpg"
+    },
+    {
+      "id": "1fd2bb282903fe89bb6cc626b510a7c3",
+      "tipo": "image/jpeg",
+      "nombre": "06-revista.jpg"
+    },
+    {
+      "id": "5013a324a6a0fdbfbb8a199229628c71",
+      "tipo": "image/jpeg",
+      "nombre": "07-revista.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "verificacion": null
+}

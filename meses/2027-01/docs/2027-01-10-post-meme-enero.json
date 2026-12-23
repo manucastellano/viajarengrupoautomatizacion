@@ -1,0 +1,30 @@
+{
+  "id": "2027-01-10-post-meme-enero",
+  "fecha": "2027-01-10",
+  "hora": "13:00",
+  "formato": "post",
+  "pilar": "agencia",
+  "tema": "Humor: el plan de 2027",
+  "titulo": "Mi plan para 2027",
+  "texto": "Enero: el mes en que todas decimos \"este año me quedo tranquila\"… y terminamos mirando pasajes 😂\n\nSi ya estás soñando con tu próximo viaje, no lo dejes para después. Contanos en los comentarios a dónde te gustaría ir en 2027 y te ayudamos a armarlo.\n\nY si no querés viajar sola, para eso estamos: salidas en grupo, acompañadas de principio a fin.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Nuri Lopez bartalamus (CC0), vía Wikimedia Commons.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#humorviajero",
+    "#viajes2027",
+    "#viajarsola"
+  ],
+  "assets": [
+    {
+      "id": "eb0766ae2502bfeeb55db42be03bac65",
+      "tipo": "image/jpeg",
+      "nombre": "01-revista.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "verificacion": null
+}

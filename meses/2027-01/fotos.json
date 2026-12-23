@@ -1,0 +1,122 @@
+{
+ "santiago": {
+  "archivo": "material/stock/2026-12/santiago.jpg",
+  "autor": "Fernando",
+  "licencia": "CC BY-SA 4.0",
+  "original": "Santiago_cathedral_2021.jpg"
+ },
+ "covadonga": {
+  "archivo": "material/stock/2026-12/covadonga.jpg",
+  "autor": "Tanja Freibott",
+  "licencia": "CC BY-SA 3.0 es",
+  "original": "Lago_Enol_(Lagos_de_Covadonga,_Picos_de_Europa,_Asturias,_España).JPG"
+ },
+ "santillana": {
+  "archivo": "material/stock/2026-12/santillana.jpg",
+  "autor": "José Luis Filpo Cabana",
+  "licencia": "CC BY 3.0",
+  "original": "Plaza_de_la_Colegiata,_Santillana_del_Mar.jpg"
+ },
+ "concha": {
+  "archivo": "material/stock/2026-12/concha.jpg",
+  "autor": "Kent Wang",
+  "licencia": "CC BY-SA 4.0",
+  "original": "Kontxa_bay.jpg"
+ },
+ "rioja": {
+  "archivo": "material/stock/2026-12/rioja.jpg",
+  "autor": "Basotxerri",
+  "licencia": "CC BY-SA 4.0",
+  "original": "Laguardia_-_Viñedo_01.jpg"
+ },
+ "bilbao": {
+  "archivo": "material/stock/2026-12/bilbao.jpg",
+  "autor": "José Ligero Loarte",
+  "licencia": "CC BY-SA 4.0",
+  "original": "Museo_Guggenheim_--_2021_--_Bilbao,_Euskadi,_España.jpg"
+ },
+ "gaztelugatxe": {
+  "archivo": "material/stock/2026-12/gaztelugatxe.jpg",
+  "autor": "Diego Delso",
+  "licencia": "CC BY-SA 4.0",
+  "original": "Gaztelugache,_Bermeo,_País_Vasco,_España,_2019-08-13,_DD_14.jpg"
+ },
+ "pintxos": {
+  "archivo": "material/stock/2026-12/pintxos.jpg",
+  "autor": "Basotxerri",
+  "licencia": "CC BY-SA 4.0",
+  "original": "Barra_de_pintxos_Donosti_02.JPG"
+ },
+ "navidad": {
+  "archivo": "material/stock/2026-12/navidad.jpg",
+  "autor": "Ludovic Delot",
+  "licencia": "CC BY-SA 4.0",
+  "original": "Christmas_market_lights_over_the_stalls_at_night_in_Salzburg_(December_2026).jpg"
+ },
+ "avion": {
+  "archivo": "material/stock/2026-12/avion.jpg",
+  "autor": "Paul-Vincent Roll paviro",
+  "licencia": "CC0",
+  "original": "Sunset_from_a_plane_(Unsplash).jpg"
+ },
+ "pasaporte": {
+  "archivo": "material/stock/2026-12/pasaporte.jpg",
+  "autor": "Tukp, sobre un original de Cytis",
+  "licencia": "Public domain",
+  "original": "Photomontage_Listenbourg_passport_-_derivative_work.jpg"
+ },
+ "covadonga_b": {
+  "archivo": "material/stock/2026-12/covadonga_b.jpg",
+  "autor": "Pablo Turégano",
+  "licencia": "CC BY-SA 3.0 es",
+  "original": "Lagos_de_Covadonga_y_Picos_de_Europa.JPG"
+ },
+ "gaztelugatxe_b": {
+  "archivo": "material/stock/2026-12/gaztelugatxe_b.jpg",
+  "autor": "Nuri Lopez bartalamus",
+  "licencia": "CC0",
+  "original": "San_juan_de_gaztelugatxe,_Bilbao_(Unsplash).jpg"
+ },
+ "avion_b": {
+  "archivo": "material/stock/2026-12/avion_b.jpg",
+  "autor": "Jacky Lo hclojacky",
+  "licencia": "CC0",
+  "original": "Sunset_on_plane_(Unsplash).jpg"
+ },
+ "mathew-noche": {
+  "archivo": "material/stock/2026-12/mathew-noche.jpg",
+  "autor": "Terry Kearney",
+  "licencia": "CC0",
+  "original": "File:Mathew Street at night - the view point of John Lennon statue, near the Cavern Pub and Cavern Club, Liverpool (2011-11-08 18.58.20 Terry Kearney).jpg"
+ },
+ "cavern-luces": {
+  "archivo": "material/stock/2026-12/cavern-luces.jpg",
+  "autor": "Jennifer Boyer",
+  "licencia": "CC BY 2.0",
+  "original": "File:Cavern Club with lighting (2010-11-24 11.42.15 by Jennifer Boyer).jpg"
+ },
+ "estatua": {
+  "archivo": "material/stock/2026-12/estatua.jpg",
+  "autor": "Rodhullandemu",
+  "licencia": "CC BY-SA 4.0",
+  "original": "File:Beatles statue, Pier Head 2018-1.jpg"
+ },
+ "pasaporte_osc": {
+  "archivo": "material/stock/2026-12/pasaporte_osc.jpg",
+  "autor": "Tukp, sobre un original de Cytis",
+  "licencia": "Public domain",
+  "original": "Photomontage_Listenbourg_passport_-_derivative_work.jpg"
+ },
+ "pennylane": {
+  "archivo": "material/stock/2027-01/pennylane.jpg",
+  "autor": "Rept0n1x",
+  "licencia": "CC BY-SA 3.0",
+  "original": "File:Penny Lane sign, Liverpool (1).JPG"
+ },
+ "strawberry": {
+  "archivo": "material/stock/2027-01/strawberry.jpg",
+  "autor": "Rodhullandemu",
+  "licencia": "CC BY-SA 4.0",
+  "original": "File:Gates of Strawberry Field 2020.jpg"
+ }
+}

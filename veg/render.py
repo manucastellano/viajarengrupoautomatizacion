@@ -14,7 +14,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 PLANTILLAS = RAIZ / "plantillas"
 CHROMIUM_NUBE = Path("/opt/pw-browsers/chromium")
 TAMANOS = {
-    "post_paquete": (1080, 1350), "lamina": (1080, 1350),
+    "post_paquete": (1080, 1350), "lamina": (1080, 1350), "revista": (1080, 1350),
     "lamina_linkedin": (1080, 1350), "placa_resena": (1080, 1350),
     "portada_reel": (1080, 1920), "historia": (1080, 1920),
     "placa_cierre": (1080, 1920), "subtitulo": (1080, 1920),
@@ -60,6 +60,13 @@ def render_png(plantilla: str, datos: dict, salida: Path, transparente: bool = F
             pagina = navegador.new_page(viewport={"width": ancho, "height": alto})
             pagina.goto(temporal.resolve().as_uri())
             pagina.evaluate("document.fonts.ready.then(() => true)")
+            # Esperar a que las fotos de fondo (CSS) estén decodificadas: si no, la captura puede salir sin foto.
+            pagina.evaluate("""() => Promise.all([...document.querySelectorAll('*')].flatMap(el => {
+                const m = getComputedStyle(el).backgroundImage.match(/url\\(["']?([^"')]+)["']?\\)/);
+                if (!m) return [];
+                const im = new Image(); im.src = m[1];
+                return [im.decode().catch(() => null)];
+            }))""")
             pagina.screenshot(path=str(salida), omit_background=transparente)
             navegador.close()
     finally:

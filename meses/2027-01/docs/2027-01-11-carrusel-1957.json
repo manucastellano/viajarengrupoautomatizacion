@@ -1,0 +1,60 @@
+{
+  "id": "2027-01-11-carrusel-1957",
+  "fecha": "2027-01-11",
+  "hora": "19:00",
+  "formato": "carrusel",
+  "pilar": "destino",
+  "tema": "Beatles: el día que John conoció a Paul",
+  "titulo": "El día que empezó todo",
+  "texto": "El 6 de julio de 1957, en una kermés de iglesia en Woolton, Liverpool, un chico de 15 años fue a escuchar a una banda de skiffle. El cantante tenía 16. Se llamaban Paul y John 🎸\n\nEn 2027 se cumplen 70 años de ese encuentro, y lo vamos a celebrar en Liverpool con The Beatle Experience, de la mano de Alejandra Peñalva y Myrna Cappiello.\n\nDel 25 de agosto al 4 de septiembre de 2027. Escribinos y te mandamos el itinerario.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Rodhullandemu (CC BY-SA 4.0), vía Wikimedia Commons.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#thebeatles",
+    "#liverpool",
+    "#beatlesexperience"
+  ],
+  "assets": [
+    {
+      "id": "2f76a809a453d5e659bfdc2cca0a37b2",
+      "tipo": "image/jpeg",
+      "nombre": "01-revista.jpg"
+    },
+    {
+      "id": "85dcde22ff1915d76baf2f803e8b4436",
+      "tipo": "image/jpeg",
+      "nombre": "02-revista.jpg"
+    },
+    {
+      "id": "90c4971910437331de18ab18a5e7b8b8",
+      "tipo": "image/jpeg",
+      "nombre": "03-revista.jpg"
+    },
+    {
+      "id": "a3bb6c0f282ffe7fceba1a7cbcb191f3",
+      "tipo": "image/jpeg",
+      "nombre": "04-revista.jpg"
+    },
+    {
+      "id": "0127215b486b34e8acd51cf66abc8867",
+      "tipo": "image/jpeg",
+      "nombre": "05-revista.jpg"
+    },
+    {
+      "id": "498dff20dda592a12fbee020867b8ad3",
+      "tipo": "image/jpeg",
+      "nombre": "06-revista.jpg"
+    },
+    {
+      "id": "0c0d1f4f5171fe72e09fb81c5d5ae4cc",
+      "tipo": "image/jpeg",
+      "nombre": "07-revista.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": "beatles",
+  "verificacion": null
+}

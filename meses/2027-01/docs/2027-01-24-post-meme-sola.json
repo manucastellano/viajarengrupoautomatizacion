@@ -1,0 +1,30 @@
+{
+  "id": "2027-01-24-post-meme-sola",
+  "fecha": "2027-01-24",
+  "hora": "13:00",
+  "formato": "post",
+  "pilar": "agencia",
+  "tema": "Humor: viajar sola en grupo",
+  "titulo": "Viajar sola, ¿sola?",
+  "texto": "Lo que una imagina antes de su primer viaje sola en grupo… y lo que pasa en realidad 😄\n\nCasi todas llegan con la misma duda: \"¿y si no conozco a nadie?\". Y casi todas vuelven con un grupo de WhatsApp nuevo y planes para el próximo viaje.\n\nSi tenés ganas de viajar y no tenés con quién, escribinos: te contamos cómo son nuestras salidas.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Jacky Lo hclojacky (CC0); Basotxerri (CC BY-SA 4.0), vía Wikimedia Commons.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#viajarsola",
+    "#humorviajero",
+    "#viajesacompañados"
+  ],
+  "assets": [
+    {
+      "id": "715fed5db541054448bf0ed30edef8db",
+      "tipo": "image/jpeg",
+      "nombre": "01-revista.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "verificacion": null
+}

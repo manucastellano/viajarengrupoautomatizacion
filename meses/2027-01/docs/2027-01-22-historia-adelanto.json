@@ -1,0 +1,23 @@
+{
+  "id": "2027-01-22-historia-adelanto",
+  "fecha": "2027-01-22",
+  "hora": "10:00",
+  "formato": "historias",
+  "pilar": "destino",
+  "tema": "Adelanto: Mirá tu pasaporte hoy",
+  "titulo": "Mirá tu pasaporte hoy",
+  "texto": "Adelanto del carrusel de la noche.\n\n———\nNota de producción (no copiar en Instagram):\nSe publica sola. A la noche, si quiere, Bettina comparte el carrusel en historias desde el celular.",
+  "hashtags": [],
+  "assets": [
+    {
+      "id": "73945fa46923db08c15280ab40a55024",
+      "tipo": "image/jpeg",
+      "nombre": "01-historia.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "verificacion": null
+}

@@ -1,0 +1,50 @@
+{
+  "id": "2027-01-02-carrusel-valija",
+  "fecha": "2027-01-02",
+  "hora": "13:00",
+  "formato": "carrusel",
+  "pilar": "educativo",
+  "tema": "Humor y tips de valija",
+  "titulo": "Esta vez llevo poco",
+  "texto": "¿Te pasa? Decís \"esta vez llevo poco\"… y la valija no cierra 😅\n\nA todas nos pasó. Por eso te dejamos tres trucos que usamos en cada salida para viajar más livianas y disfrutar más.\n\nGuardá este posteo para tu próxima valija y contanos en los comentarios: ¿sos de las que llevan \"por las dudas\"?\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Jacky Lo hclojacky (CC0), vía Wikimedia Commons.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#valija",
+    "#tipsdeviaje",
+    "#humorviajero"
+  ],
+  "assets": [
+    {
+      "id": "04a36554e14b9d675fccf1960ea05567",
+      "tipo": "image/jpeg",
+      "nombre": "01-revista.jpg"
+    },
+    {
+      "id": "4ebc2d897a72f30056a69def4c0bab3d",
+      "tipo": "image/jpeg",
+      "nombre": "02-revista.jpg"
+    },
+    {
+      "id": "11e450968617fc07e727bd2d3d5b27fa",
+      "tipo": "image/jpeg",
+      "nombre": "03-revista.jpg"
+    },
+    {
+      "id": "7d282268ae7d8f749fb6797dfc728efa",
+      "tipo": "image/jpeg",
+      "nombre": "04-revista.jpg"
+    },
+    {
+      "id": "b20f72b6c892178c4ffa0033888958c6",
+      "tipo": "image/jpeg",
+      "nombre": "05-revista.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "verificacion": null
+}

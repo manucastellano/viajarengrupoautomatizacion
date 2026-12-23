@@ -1,0 +1,63 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="{{ raiz }}/base.css"><style>
+/* Estilo "revista" (enero 2027): foto a sangre, título grande con una palabra en turquesa,
+   logo abajo a la izquierda y el avión con su línea punteada abajo a la derecha (invita a deslizar). */
+.lienzo{background:var(--verde)}
+.oscuro{background:var(--programa,var(--verde));color:var(--marfil)}
+.claro{background:var(--marfil);color:var(--verde)}
+.acento{color:var(--turquesa)}
+.c{position:absolute;left:96px;right:96px;display:flex;flex-direction:column;gap:26px}
+.c.abajo{bottom:220px}
+.c.arriba{top:120px}
+.c.centro{top:0;bottom:170px;justify-content:center}
+.ante{font-size:40px;font-weight:500;letter-spacing:.02em}
+.c h1{font-size:{{ tam|default(104) }}px}
+.portada .c h1{font-size:{{ tam|default(124) }}px}
+.x{font-size:{{ tam_texto|default(46) }}px}
+.n{font-family:var(--font-display);font-size:150px;line-height:.9;color:var(--turquesa)}
+.dato{font-family:var(--font-display);font-size:{{ tam_dato|default(300) }}px;line-height:.9;color:var(--turquesa)}
+.con-foto .c{color:var(--blanco)}
+.pie{position:absolute;left:96px;right:96px;bottom:56px;height:120px;display:flex;align-items:center;justify-content:space-between}
+.logo{width:120px;height:120px;border-radius:50%}
+.desliza{display:flex;align-items:center;gap:0;width:300px}
+.desliza .linea{flex:1;border-top:5px dotted currentColor;height:0}
+.desliza svg{width:62px;height:62px;fill:currentColor;flex:none}
+.con-foto .pie,.oscuro .pie{color:var(--marfil)}
+.claro .pie{color:var(--verde)}
+.cred{position:absolute;right:30px;top:30px;font-size:20px;color:#fff;opacity:.75;max-width:640px;text-align:right}
+.claro .cred{color:var(--verde)}
+/* meme: dos mitades */
+.mitad{position:absolute;left:0;right:0;height:675px;overflow:hidden}
+.mitad.a{top:0}.mitad.b{top:675px}
+.mitad .foto{position:absolute;inset:0;background-size:cover;background-position:center}
+.mitad .velo{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.15) 60%,rgba(0,0,0,0) 100%)}
+.mitad .rot{position:absolute;left:96px;top:70px;right:96px;color:#fff}
+.mitad .rot h2{font-size:84px}
+.mitad.lisa{background:var(--salvia)}.mitad.lisa .rot{color:var(--verde)}
+.separa{position:absolute;left:0;right:0;top:672px;height:6px;background:var(--marfil)}
+.meme .pie{color:var(--marfil)}
+</style></head><body>
+{% set plano %}<svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z" transform="rotate(90 12 12)"/></svg>{% endset %}
+{% if modo == 'meme' %}
+<div class="lienzo p meme">
+  {% for lado, f, t in [('a', foto_arriba, arriba), ('b', foto_abajo, abajo)] %}
+  <div class="mitad {{ lado }}{{ '' if f else ' lisa' }}">{% if f %}<div class="foto" style="background-image:url('{{ f }}')"></div><div class="velo"></div>{% endif %}<div class="rot{{ ' sombra' if f }}"><h2 class="disp">{{ t }}</h2></div></div>
+  {% endfor %}
+  <div class="separa"></div>
+  {% if credito %}<p class="txt cred">{{ credito }}</p>{% endif %}
+  <div class="pie"><img class="logo" src="{{ raiz }}/logo-circular.png"><div class="desliza"><span class="linea"></span>{{ plano|safe }}</div></div>
+</div>
+{% else %}
+<div{% if color_programa %} style="--programa:{{ color_programa }}"{% endif %} class="lienzo p {{ 'con-foto' if foto else ('oscuro' if oscuro else 'claro') }}{{ ' portada' if modo == 'portada' }}">
+{% if foto %}<div class="foto" style="background-image:url('{{ foto }}');{% if foco %}background-position:{{ foco }}{% endif %}"></div><div class="{{ 'velo-arriba' if posicion == 'arriba' else 'velo-abajo' }}"></div>{% endif %}
+<div class="c {{ posicion|default('abajo') if foto else 'centro' }}{{ ' sombra' if foto }}">
+  {% if numero %}<div class="n">{{ numero }}</div>{% endif %}
+  {% if dato %}<div class="dato">{{ dato }}</div>{% endif %}
+  {% if etiqueta %}<p class="txt ante">{{ etiqueta }}</p>{% endif %}
+  {% if titulo %}<h1 class="disp">{{ titulo }}{% if acento %} <span class="acento">{{ acento }}</span>{% endif %}{% if titulo_fin %} {{ titulo_fin }}{% endif %}</h1>{% endif %}
+  {% if texto %}<p class="txt x">{{ texto|safe }}</p>{% endif %}
+</div>
+{% if credito %}<p class="txt cred">{{ credito }}</p>{% endif %}
+<div class="pie"><img class="logo" src="{{ raiz }}/logo-circular.png">{% if modo != 'cierre' %}<div class="desliza"><span class="linea"></span>{{ plano|safe }}</div>{% else %}<span class="txt" style="font-size:30px;font-weight:500">@viajar.en.grupo</span>{% endif %}</div>
+</div>
+{% endif %}
+</body></html>

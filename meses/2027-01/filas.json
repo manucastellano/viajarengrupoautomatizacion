@@ -1,0 +1,1559 @@
+[
+  {
+    "doc_id": "2027-01-02-carrusel-valija",
+    "data": {
+      "id": "2027-01-02-carrusel-valija",
+      "fecha": "2027-01-02",
+      "hora": "13:00",
+      "formato": "carrusel",
+      "pilar": "educativo",
+      "tema": "Humor y tips de valija",
+      "titulo": "Esta vez llevo poco",
+      "texto": "¿Te pasa? Decís \"esta vez llevo poco\"… y la valija no cierra 😅\n\nA todas nos pasó. Por eso te dejamos tres trucos que usamos en cada salida para viajar más livianas y disfrutar más.\n\nGuardá este posteo para tu próxima valija y contanos en los comentarios: ¿sos de las que llevan \"por las dudas\"?\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Jacky Lo hclojacky (CC0), vía Wikimedia Commons.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#valija",
+        "#tipsdeviaje",
+        "#humorviajero"
+      ],
+      "assets": [
+        {
+          "id": "04a36554e14b9d675fccf1960ea05567",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        },
+        {
+          "id": "4ebc2d897a72f30056a69def4c0bab3d",
+          "tipo": "image/jpeg",
+          "nombre": "02-revista.jpg"
+        },
+        {
+          "id": "11e450968617fc07e727bd2d3d5b27fa",
+          "tipo": "image/jpeg",
+          "nombre": "03-revista.jpg"
+        },
+        {
+          "id": "7d282268ae7d8f749fb6797dfc728efa",
+          "tipo": "image/jpeg",
+          "nombre": "04-revista.jpg"
+        },
+        {
+          "id": "b20f72b6c892178c4ffa0033888958c6",
+          "tipo": "image/jpeg",
+          "nombre": "05-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-04-historia-adelanto",
+    "data": {
+      "id": "2027-01-04-historia-adelanto",
+      "fecha": "2027-01-04",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "destino",
+      "tema": "Adelanto: Seis regiones, cinco bases",
+      "titulo": "Seis regiones, cinco bases",
+      "texto": "Adelanto del carrusel de la noche.\n\n———\nNota de producción (no copiar en Instagram):\nSe publica sola. A la noche, si quiere, Bettina comparte el carrusel en historias desde el celular.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "0382bc80af99121d71596b5daaa9f253",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-04-carrusel-norte-regiones",
+    "data": {
+      "id": "2027-01-04-carrusel-norte-regiones",
+      "fecha": "2027-01-04",
+      "hora": "19:00",
+      "formato": "carrusel",
+      "pilar": "destino",
+      "tema": "Norte de España: 6 regiones en 5 bases",
+      "titulo": "Seis regiones, cinco bases",
+      "texto": "Si te dijéramos que en mayo recorrés el norte de España sin hacer y deshacer la valija cada día… ¿te sumás? 💚\n\nAsí pensamos este viaje: cinco bases de tres noches para conocer Galicia, Asturias, Cantabria, el País Vasco, Navarra y La Rioja con calma, saboreando cada lugar.\n\nSalimos el 24 de mayo y volvemos el 10 de junio de 2027, y viajo con ustedes.\n\nDeslizá y elegí tu región favorita. Comentá NORTE y te mando el itinerario completo.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Tanja Freibott (CC BY-SA 3.0 es); Fernando (CC BY-SA 4.0); Pablo Turégano (CC BY-SA 3.0 es); José Luis Filpo Cabana (CC BY 3.0); Diego Delso (CC BY-SA 4.0); Basotxerri (CC BY-SA 4.0), vía Wikimedia Commons.\n\n———\nNota de producción (no copiar en Instagram):\nSin precio: la última verificación es del 28/10/2026. Si Manuel confirma el precio final, se puede sumar al texto.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#nortedeespaña",
+        "#españa",
+        "#viajaraespaña"
+      ],
+      "assets": [
+        {
+          "id": "c465e9690cc77a2f47043e33ebc4f276",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        },
+        {
+          "id": "f644aa073b2a6eb5b521de89a2c05fdf",
+          "tipo": "image/jpeg",
+          "nombre": "02-revista.jpg"
+        },
+        {
+          "id": "a961a81b6d1dccc63f4dd58ed9a2b1ed",
+          "tipo": "image/jpeg",
+          "nombre": "03-revista.jpg"
+        },
+        {
+          "id": "1a0f10db7f7bca80f20b643a7dbe582d",
+          "tipo": "image/jpeg",
+          "nombre": "04-revista.jpg"
+        },
+        {
+          "id": "c04dbfbab86eda58ae8827d7da276596",
+          "tipo": "image/jpeg",
+          "nombre": "05-revista.jpg"
+        },
+        {
+          "id": "1d36295511a11a81239bf9520ce5c47b",
+          "tipo": "image/jpeg",
+          "nombre": "06-revista.jpg"
+        },
+        {
+          "id": "48866ad87efaa747334a677db46824af",
+          "tipo": "image/jpeg",
+          "nombre": "07-revista.jpg"
+        },
+        {
+          "id": "0bb782250eb699151cad20dbd949299b",
+          "tipo": "image/jpeg",
+          "nombre": "08-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": "espana",
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-05-linkedin-bettina",
+    "data": {
+      "id": "2027-01-05-linkedin-bettina",
+      "fecha": "2027-01-05",
+      "hora": "09:00",
+      "formato": "LinkedIn · Bettina",
+      "pilar": "agencia",
+      "tema": "Por qué cinco bases de tres noches",
+      "titulo": "Por qué cinco bases de tres noches",
+      "texto": "Cuando armamos Norte de España con los 5 sentidos, la primera decisión no fue el destino: fue el ritmo.\n\nEn vez de cambiar de hotel cada día, elegimos cinco bases de tres noches. Parece un detalle de logística, pero cambia el viaje entero: menos valijas, menos madrugones y más tiempo para caminar, sentarse en una plaza y conocer cada lugar de verdad.\n\nDespués de 30 años en turismo, sigo convencida de que un buen itinerario no se mide por la cantidad de ciudades, sino por lo que te llevás de cada una.\n\nSalimos el 24 de mayo de 2027. Si querés conocer el itinerario, escribime.\n\n#viajarengrupo #turismo #viajes",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "1f8ad2cc0cefe048be3f2aa861530111",
+          "tipo": "image/jpeg",
+          "nombre": "01-lamina_linkedin.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-05-historia-frase",
+    "data": {
+      "id": "2027-01-05-historia-frase",
+      "fecha": "2027-01-05",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "agencia",
+      "tema": "Frase de marca",
+      "titulo": "Este año, que el viaje no quede para el año que viene.",
+      "texto": "Este año, que el viaje no quede para el año que viene.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "f10cd7ea3763113dbbf8a1ee0496e405",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia_frase.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-06-historia-adelanto",
+    "data": {
+      "id": "2027-01-06-historia-adelanto",
+      "fecha": "2027-01-06",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "destino",
+      "tema": "Adelanto: ¿Por qué la concha es el símbolo?",
+      "titulo": "¿Por qué la concha es el símbolo?",
+      "texto": "Adelanto del carrusel de la noche.\n\n———\nNota de producción (no copiar en Instagram):\nSe publica sola. A la noche, si quiere, Bettina comparte el carrusel en historias desde el celular.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "9add6d79c1b88950178f5dca4f684502",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-06-carrusel-concha",
+    "data": {
+      "id": "2027-01-06-carrusel-concha",
+      "fecha": "2027-01-06",
+      "hora": "19:00",
+      "formato": "carrusel",
+      "pilar": "destino",
+      "tema": "Curiosidad: la concha del Camino",
+      "titulo": "¿Por qué una concha?",
+      "texto": "Seguro la viste en mochilas, mojones y hasta en el piso de Santiago 🐚 ¿Pero sabés por qué la concha es el símbolo del Camino?\n\nLa verdad es que nadie lo sabe con certeza. Hay una leyenda, una explicación práctica y una certeza: desde hace casi mil años acompaña a los peregrinos.\n\nDeslizá y te contamos. Y si te gustaría llegar a Santiago, está en el recorrido de nuestro Norte de España: escribinos y te contamos más.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Fernando (CC BY-SA 4.0), vía Wikimedia Commons.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#caminodesantiago",
+        "#santiagodecompostela",
+        "#galicia"
+      ],
+      "assets": [
+        {
+          "id": "45828a43eb76ba6031f47d18f493a61e",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        },
+        {
+          "id": "1dc53c3421d941fdffc5130a3042e030",
+          "tipo": "image/jpeg",
+          "nombre": "02-revista.jpg"
+        },
+        {
+          "id": "dffa04ee8fb2e5397689c11ec2e0d869",
+          "tipo": "image/jpeg",
+          "nombre": "03-revista.jpg"
+        },
+        {
+          "id": "55529c83b0c2d180825aadf6df164b22",
+          "tipo": "image/jpeg",
+          "nombre": "04-revista.jpg"
+        },
+        {
+          "id": "6669a439b28d8a1cf2a6851f4609ecd8",
+          "tipo": "image/jpeg",
+          "nombre": "05-revista.jpg"
+        },
+        {
+          "id": "d3df9fa94a224a4c3a48f10ae93432c9",
+          "tipo": "image/jpeg",
+          "nombre": "06-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": "destinos",
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-07-historia-tip",
+    "data": {
+      "id": "2027-01-07-historia-tip",
+      "fecha": "2027-01-07",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "educativo",
+      "tema": "Tip: Sacale foto a tu pasaporte",
+      "titulo": "Sacale foto a tu pasaporte",
+      "texto": "Y guardala en el mail: si lo perdés, ayuda mucho.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "6b282f2aecf0069ce84d6ea38ecf8c9f",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-08-historia-adelanto",
+    "data": {
+      "id": "2027-01-08-historia-adelanto",
+      "fecha": "2027-01-08",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "destino",
+      "tema": "Adelanto: ¿Por qué viajar con nosotras?",
+      "titulo": "¿Por qué viajar con nosotras?",
+      "texto": "Adelanto del carrusel de la noche.\n\n———\nNota de producción (no copiar en Instagram):\nSe publica sola. A la noche, si quiere, Bettina comparte el carrusel en historias desde el celular.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "db43236608c87014f76bb75a8a44fbda",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-08-carrusel-razones",
+    "data": {
+      "id": "2027-01-08-carrusel-razones",
+      "fecha": "2027-01-08",
+      "hora": "19:00",
+      "formato": "carrusel",
+      "pilar": "agencia",
+      "tema": "Confianza: por qué viajar con nosotras",
+      "titulo": "Cinco razones para viajar",
+      "texto": "¿Por qué viajar con Viajar en Grupo? Te contamos lo que nos hace distintas ✨\n\nDetrás de cada salida estoy yo, Bettina Schwartz: licenciada en Turismo, con 30 años de experiencia armando viajes. Y lo que más me importa es que viajes tranquila y acompañada.\n\nPor eso trabajamos con grupos chicos, más noches en cada ciudad y hoteles bien ubicados. Deslizá para conocer las cinco razones.\n\nSi tenés dudas, escribinos: te responde una persona, no un robot.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: José Luis Filpo Cabana (CC BY 3.0), vía Wikimedia Commons.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#viajarsola",
+        "#viajesacompañados",
+        "#turismo"
+      ],
+      "assets": [
+        {
+          "id": "f5f5c82319089bf45b34e8902cab9f2e",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        },
+        {
+          "id": "d3369c36912a959339c28075bb0cbc5f",
+          "tipo": "image/jpeg",
+          "nombre": "02-revista.jpg"
+        },
+        {
+          "id": "badcc3a67a6a957272cab7da8b640e91",
+          "tipo": "image/jpeg",
+          "nombre": "03-revista.jpg"
+        },
+        {
+          "id": "24509190a27bdfe188bc7d457fd2a9bf",
+          "tipo": "image/jpeg",
+          "nombre": "04-revista.jpg"
+        },
+        {
+          "id": "6ca023ad9b21b6e523d134ee808374ea",
+          "tipo": "image/jpeg",
+          "nombre": "05-revista.jpg"
+        },
+        {
+          "id": "97eb47747b8be76b24dbf127878762ec",
+          "tipo": "image/jpeg",
+          "nombre": "06-revista.jpg"
+        },
+        {
+          "id": "3a9260b6056cf27bd6b0563bbef2f64b",
+          "tipo": "image/jpeg",
+          "nombre": "07-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-10-post-meme-enero",
+    "data": {
+      "id": "2027-01-10-post-meme-enero",
+      "fecha": "2027-01-10",
+      "hora": "13:00",
+      "formato": "post",
+      "pilar": "agencia",
+      "tema": "Humor: el plan de 2027",
+      "titulo": "Mi plan para 2027",
+      "texto": "Enero: el mes en que todas decimos \"este año me quedo tranquila\"… y terminamos mirando pasajes 😂\n\nSi ya estás soñando con tu próximo viaje, no lo dejes para después. Contanos en los comentarios a dónde te gustaría ir en 2027 y te ayudamos a armarlo.\n\nY si no querés viajar sola, para eso estamos: salidas en grupo, acompañadas de principio a fin.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Nuri Lopez bartalamus (CC0), vía Wikimedia Commons.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#humorviajero",
+        "#viajes2027",
+        "#viajarsola"
+      ],
+      "assets": [
+        {
+          "id": "eb0766ae2502bfeeb55db42be03bac65",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-11-historia-adelanto",
+    "data": {
+      "id": "2027-01-11-historia-adelanto",
+      "fecha": "2027-01-11",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "destino",
+      "tema": "Adelanto: El día que John conoció a Paul",
+      "titulo": "El día que John conoció a Paul",
+      "texto": "Adelanto del carrusel de la noche.\n\n———\nNota de producción (no copiar en Instagram):\nSe publica sola. A la noche, si quiere, Bettina comparte el carrusel en historias desde el celular.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "9d23c73313c5bad8ac03c698ddfc216d",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-11-carrusel-1957",
+    "data": {
+      "id": "2027-01-11-carrusel-1957",
+      "fecha": "2027-01-11",
+      "hora": "19:00",
+      "formato": "carrusel",
+      "pilar": "destino",
+      "tema": "Beatles: el día que John conoció a Paul",
+      "titulo": "El día que empezó todo",
+      "texto": "El 6 de julio de 1957, en una kermés de iglesia en Woolton, Liverpool, un chico de 15 años fue a escuchar a una banda de skiffle. El cantante tenía 16. Se llamaban Paul y John 🎸\n\nEn 2027 se cumplen 70 años de ese encuentro, y lo vamos a celebrar en Liverpool con The Beatle Experience, de la mano de Alejandra Peñalva y Myrna Cappiello.\n\nDel 25 de agosto al 4 de septiembre de 2027. Escribinos y te mandamos el itinerario.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Rodhullandemu (CC BY-SA 4.0), vía Wikimedia Commons.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#thebeatles",
+        "#liverpool",
+        "#beatlesexperience"
+      ],
+      "assets": [
+        {
+          "id": "2f76a809a453d5e659bfdc2cca0a37b2",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        },
+        {
+          "id": "85dcde22ff1915d76baf2f803e8b4436",
+          "tipo": "image/jpeg",
+          "nombre": "02-revista.jpg"
+        },
+        {
+          "id": "90c4971910437331de18ab18a5e7b8b8",
+          "tipo": "image/jpeg",
+          "nombre": "03-revista.jpg"
+        },
+        {
+          "id": "a3bb6c0f282ffe7fceba1a7cbcb191f3",
+          "tipo": "image/jpeg",
+          "nombre": "04-revista.jpg"
+        },
+        {
+          "id": "0127215b486b34e8acd51cf66abc8867",
+          "tipo": "image/jpeg",
+          "nombre": "05-revista.jpg"
+        },
+        {
+          "id": "498dff20dda592a12fbee020867b8ad3",
+          "tipo": "image/jpeg",
+          "nombre": "06-revista.jpg"
+        },
+        {
+          "id": "0c0d1f4f5171fe72e09fb81c5d5ae4cc",
+          "tipo": "image/jpeg",
+          "nombre": "07-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": "beatles",
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-12-linkedin-bettina",
+    "data": {
+      "id": "2027-01-12-linkedin-bettina",
+      "fecha": "2027-01-12",
+      "hora": "09:00",
+      "formato": "LinkedIn · Bettina",
+      "pilar": "agencia",
+      "tema": "Lo que aprendí en 30 años de viajes",
+      "titulo": "Lo que aprendí en 30 años de viajes",
+      "texto": "Treinta años organizando viajes me enseñaron algo que no está en ningún folleto: la gente no recuerda el hotel ni el horario del tren. Recuerda cómo se sintió.\n\nPor eso, en cada salida grupal, lo más importante para mí es que nadie se sienta sola. Que haya una persona real que responda, que conozca a cada pasajera por su nombre y que esté cuando algo no sale como estaba previsto.\n\nEl turismo cambió muchísimo, y va a seguir cambiando. Pero ese acompañamiento sigue siendo el corazón de nuestro trabajo.\n\n¿Qué es lo que más valorás cuando viajás en grupo?\n\n#viajarengrupo #turismo #viajes",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "8861c4d9250ea3cb7ec3571452129a1b",
+          "tipo": "image/jpeg",
+          "nombre": "01-lamina_linkedin.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-12-historia-frase",
+    "data": {
+      "id": "2027-01-12-historia-frase",
+      "fecha": "2027-01-12",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "agencia",
+      "tema": "Frase de marca",
+      "titulo": "Los lugares se recuerdan. Las compañeras de viaje, también.",
+      "texto": "Los lugares se recuerdan. Las compañeras de viaje, también.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "7fd168490e5863e57f6138a6a42dde64",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia_frase.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-13-historia-adelanto",
+    "data": {
+      "id": "2027-01-13-historia-adelanto",
+      "fecha": "2027-01-13",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "destino",
+      "tema": "Adelanto: Cómo sobrevivir a un vuelo largo",
+      "titulo": "Cómo sobrevivir a un vuelo largo",
+      "texto": "Adelanto del carrusel de la noche.\n\n———\nNota de producción (no copiar en Instagram):\nSe publica sola. A la noche, si quiere, Bettina comparte el carrusel en historias desde el celular.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "3934bb6da80dd2e137687d57e0067080",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-13-carrusel-vuelo",
+    "data": {
+      "id": "2027-01-13-carrusel-vuelo",
+      "fecha": "2027-01-13",
+      "hora": "19:00",
+      "formato": "carrusel",
+      "pilar": "educativo",
+      "tema": "Guía: sobrevivir a un vuelo largo",
+      "titulo": "Guía para vuelos largos",
+      "texto": "Para llegar a Europa hay que pasar muchas horas arriba de un avión ✈️ Pero con un poco de preparación, se pasan mucho mejor.\n\nEstos son los consejos que les damos a nuestras pasajeras antes de cada salida. Deslizá, guardalo y mandáselo a tu compañera de viaje.\n\n¿Tenés algún truco propio? Dejalo en los comentarios, que nos encanta aprender.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Paul-Vincent Roll paviro (CC0), vía Wikimedia Commons.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#tipsdeviaje",
+        "#viajaraeuropa",
+        "#vuelolargo",
+        "#consejosdeviaje"
+      ],
+      "assets": [
+        {
+          "id": "5511a0b59f09d19d02c3fa1e7f00634c",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        },
+        {
+          "id": "7551fefdfcbd903afefb4d56a8685599",
+          "tipo": "image/jpeg",
+          "nombre": "02-revista.jpg"
+        },
+        {
+          "id": "28ed60f18ba967bbddd463a74c6b0286",
+          "tipo": "image/jpeg",
+          "nombre": "03-revista.jpg"
+        },
+        {
+          "id": "11abc7c77831d600a5bfc7b49c5e9782",
+          "tipo": "image/jpeg",
+          "nombre": "04-revista.jpg"
+        },
+        {
+          "id": "442abc1cd6e2a9d13111bf3edb9dfb15",
+          "tipo": "image/jpeg",
+          "nombre": "05-revista.jpg"
+        },
+        {
+          "id": "1fd2bb282903fe89bb6cc626b510a7c3",
+          "tipo": "image/jpeg",
+          "nombre": "06-revista.jpg"
+        },
+        {
+          "id": "5013a324a6a0fdbfbb8a199229628c71",
+          "tipo": "image/jpeg",
+          "nombre": "07-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-14-historia-tip",
+    "data": {
+      "id": "2027-01-14-historia-tip",
+      "fecha": "2027-01-14",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "educativo",
+      "tema": "Tip: Avisá a tu banco",
+      "titulo": "Avisá a tu banco",
+      "texto": "Antes de viajar, para que no te bloqueen la tarjeta.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "e82108b93d7a423f08a0eb3eff1384ac",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-15-historia-adelanto",
+    "data": {
+      "id": "2027-01-15-historia-adelanto",
+      "fecha": "2027-01-15",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "destino",
+      "tema": "Adelanto: ¿Qué incluye el viaje?",
+      "titulo": "¿Qué incluye el viaje?",
+      "texto": "Adelanto del carrusel de la noche.\n\n———\nNota de producción (no copiar en Instagram):\nSe publica sola. A la noche, si quiere, Bettina comparte el carrusel en historias desde el celular.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "547b5f67adf1b611f7756aba0afeb8b4",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-15-carrusel-norte-incluye",
+    "data": {
+      "id": "2027-01-15-carrusel-norte-incluye",
+      "fecha": "2027-01-15",
+      "hora": "19:00",
+      "formato": "carrusel",
+      "pilar": "destino",
+      "tema": "Norte de España: qué incluye",
+      "titulo": "Qué incluye el Norte",
+      "texto": "Una de las preguntas que más me hacen: \"Bettina, ¿qué incluye el viaje?\" 🤍\n\nEn Norte de España con los 5 sentidos tenés cinco bases de tres noches en hoteles 4 estrellas céntricos, cuatro bodegas con degustación, ocho comidas incluidas, una Noche de Blanco entre viñedos y mi acompañamiento durante todo el viaje.\n\nDel 24 de mayo al 10 de junio de 2027. Escribinos y te pasamos el itinerario día por día y el precio final, sin sorpresas.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Basotxerri (CC BY-SA 4.0); José Luis Filpo Cabana (CC BY 3.0); Basotxerri (CC BY-SA 4.0), vía Wikimedia Commons.\n\n———\nNota de producción (no copiar en Instagram):\nIncluye tomado de la tabla `salidas` de la web (norte-espana-2027). Sin precio: verificado por última vez el 28/10/2026.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#nortedeespaña",
+        "#españa",
+        "#viajaraespaña"
+      ],
+      "assets": [
+        {
+          "id": "de9a1f23845c7af720f4eac25c38cd7f",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        },
+        {
+          "id": "a4acbc2759f83475ddd27e9683bc405d",
+          "tipo": "image/jpeg",
+          "nombre": "02-revista.jpg"
+        },
+        {
+          "id": "f1a5c6524780ec40baa4dcbf2a895560",
+          "tipo": "image/jpeg",
+          "nombre": "03-revista.jpg"
+        },
+        {
+          "id": "5c870623c1ad3dff932a42d2ba1f31cc",
+          "tipo": "image/jpeg",
+          "nombre": "04-revista.jpg"
+        },
+        {
+          "id": "cc761049f9fa53664ea166c74372bbc7",
+          "tipo": "image/jpeg",
+          "nombre": "05-revista.jpg"
+        },
+        {
+          "id": "e16cf72f8477ba0abdad9e82e1474847",
+          "tipo": "image/jpeg",
+          "nombre": "06-revista.jpg"
+        },
+        {
+          "id": "a99c7b270419972d420e6d73a901c7e3",
+          "tipo": "image/jpeg",
+          "nombre": "07-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": "espana",
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-17-carrusel-mitos",
+    "data": {
+      "id": "2027-01-17-carrusel-mitos",
+      "fecha": "2027-01-17",
+      "hora": "13:00",
+      "formato": "carrusel",
+      "pilar": "agencia",
+      "tema": "Mitos de viajar en grupo",
+      "titulo": "Mitos de viajar en grupo",
+      "texto": "\"Viajar en grupo es ir corriendo con un paraguas adelante\"… ¿seguro? 🙃\n\nMuchas de nuestras pasajeras llegaron con esas dudas y se fueron con amigas nuevas. Deslizá y derribamos cuatro mitos.\n\nViajar en grupo no es perder libertad: es tener a alguien que se ocupa de los detalles mientras vos disfrutás, y compañía para compartir una cena, una charla o una foto.\n\n¿Tenés otra duda? Dejala en los comentarios y te respondemos.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Basotxerri (CC BY-SA 4.0), vía Wikimedia Commons.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#viajarsola",
+        "#viajesacompañados",
+        "#mitos"
+      ],
+      "assets": [
+        {
+          "id": "3e238efbacbb5549156cc0a96cfeb141",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        },
+        {
+          "id": "10622eb91ab3e5efe5471014e38fa4ce",
+          "tipo": "image/jpeg",
+          "nombre": "02-revista.jpg"
+        },
+        {
+          "id": "d534ca69f49ec70e5e367e0d4e9ed4ab",
+          "tipo": "image/jpeg",
+          "nombre": "03-revista.jpg"
+        },
+        {
+          "id": "64961e2ca272418f25a5106283efe8fe",
+          "tipo": "image/jpeg",
+          "nombre": "04-revista.jpg"
+        },
+        {
+          "id": "b41b74397106d12d38000738366967fc",
+          "tipo": "image/jpeg",
+          "nombre": "05-revista.jpg"
+        },
+        {
+          "id": "5579667c58c961799492eea2a8401706",
+          "tipo": "image/jpeg",
+          "nombre": "06-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-18-historia-adelanto",
+    "data": {
+      "id": "2027-01-18-historia-adelanto",
+      "fecha": "2027-01-18",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "destino",
+      "tema": "Adelanto: Penny Lane existe",
+      "titulo": "Penny Lane existe",
+      "texto": "Adelanto del carrusel de la noche.\n\n———\nNota de producción (no copiar en Instagram):\nSe publica sola. A la noche, si quiere, Bettina comparte el carrusel en historias desde el celular.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "288976c1c1b53bb92bfcb3a040a7efc0",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-18-carrusel-pennylane",
+    "data": {
+      "id": "2027-01-18-carrusel-pennylane",
+      "fecha": "2027-01-18",
+      "hora": "19:00",
+      "formato": "carrusel",
+      "pilar": "destino",
+      "tema": "Una canción, un lugar: Penny Lane y Strawberry Field",
+      "titulo": "Una canción, un lugar",
+      "texto": "¿Sabías que Penny Lane y Strawberry Field existen de verdad? 🎶\n\nEn febrero de 1967 los Beatles lanzaron dos canciones juntas sobre la Liverpool de su infancia: Penny Lane, de Paul, y Strawberry Fields Forever, de John. Las dos nacieron de lugares reales que todavía se pueden visitar.\n\nDeslizá y conocelos. Y si querés pararte ahí con nosotras, The Beatle Experience sale el 25 de agosto de 2027: escribinos y te mandamos el itinerario.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Rept0n1x (CC BY-SA 3.0); Rodhullandemu (CC BY-SA 4.0), vía Wikimedia Commons.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#thebeatles",
+        "#liverpool",
+        "#beatlesexperience"
+      ],
+      "assets": [
+        {
+          "id": "39011c2bd1d234e4ac0c3bbb16bf2be9",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        },
+        {
+          "id": "31a383b353d44341943ac5f851cb15a3",
+          "tipo": "image/jpeg",
+          "nombre": "02-revista.jpg"
+        },
+        {
+          "id": "6771163a3cc00cc476d1b5fad0d103aa",
+          "tipo": "image/jpeg",
+          "nombre": "03-revista.jpg"
+        },
+        {
+          "id": "6901b17874f1bfb1ae74224981ce1c92",
+          "tipo": "image/jpeg",
+          "nombre": "04-revista.jpg"
+        },
+        {
+          "id": "86145ceb4d797440d39892073c19a61a",
+          "tipo": "image/jpeg",
+          "nombre": "05-revista.jpg"
+        },
+        {
+          "id": "56d3a4e2730707bfcc3e1c3e59475148",
+          "tipo": "image/jpeg",
+          "nombre": "06-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": "beatles",
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-19-linkedin-bettina",
+    "data": {
+      "id": "2027-01-19-linkedin-bettina",
+      "fecha": "2027-01-19",
+      "hora": "09:00",
+      "formato": "LinkedIn · Bettina",
+      "pilar": "agencia",
+      "tema": "Viajar a Europa en 2027: qué cambia",
+      "titulo": "Viajar a Europa en 2027: qué cambia",
+      "texto": "Para quienes trabajamos con viajes a Europa, 2027 trae cambios que conviene explicar con tiempo.\n\nDesde abril de 2026 funciona el EES, el sistema de entradas y salidas de la Unión Europea: el pasaporte ya no se sella y, la primera vez, se registran huellas y foto. Y se viene el ETIAS, una autorización online que costará 20 euros; la Unión Europea va a anunciar su fecha de inicio con al menos seis meses de aviso.\n\nAdemás, el pasaporte tiene que estar vigente tres meses después de la salida y haber sido emitido en los últimos diez años.\n\nContarlo con claridad es parte de acompañar a nuestros pasajeros.\n\n#viajarengrupo #turismo #viajes",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "31267bf6d1950ae86260a69f5e425563",
+          "tipo": "image/jpeg",
+          "nombre": "01-lamina_linkedin.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-19-historia-frase",
+    "data": {
+      "id": "2027-01-19-historia-frase",
+      "fecha": "2027-01-19",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "agencia",
+      "tema": "Frase de marca",
+      "titulo": "Viajar sola no es lo mismo que estar sola.",
+      "texto": "Viajar sola no es lo mismo que estar sola.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "c8090c525c983bca8ddbac11f155c04e",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia_frase.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-20-historia-adelanto",
+    "data": {
+      "id": "2027-01-20-historia-adelanto",
+      "fecha": "2027-01-20",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "destino",
+      "tema": "Adelanto: ¿Por qué la sidra se sirve tan alto?",
+      "titulo": "¿Por qué la sidra se sirve tan alto?",
+      "texto": "Adelanto del carrusel de la noche.\n\n———\nNota de producción (no copiar en Instagram):\nSe publica sola. A la noche, si quiere, Bettina comparte el carrusel en historias desde el celular.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "68aa920eb7bb22effc286fb5d6967899",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-20-carrusel-sidra",
+    "data": {
+      "id": "2027-01-20-carrusel-sidra",
+      "fecha": "2027-01-20",
+      "hora": "19:00",
+      "formato": "carrusel",
+      "pilar": "destino",
+      "tema": "Curiosidad: por qué se escancia la sidra",
+      "titulo": "¿Por qué tan alto?",
+      "texto": "Si alguna vez viste a alguien servir sidra con el brazo bien arriba, no es para lucirse 😄\n\nEn Asturias la sidra se escancia: se tira desde lo alto para que golpee contra el borde del vaso. Ese golpe libera el gas y la vuelve espumosa por unos segundos. Por eso se sirve poquito, un culín, y se toma enseguida.\n\nLo vas a vivir en nuestro Norte de España 2027. Escribinos y te contamos el recorrido.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Pablo Turégano (CC BY-SA 3.0 es); Tanja Freibott (CC BY-SA 3.0 es), vía Wikimedia Commons.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#asturias",
+        "#sidra",
+        "#nortedeespaña"
+      ],
+      "assets": [
+        {
+          "id": "d7f57ee0fdd1d63b21c4023b00103a15",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        },
+        {
+          "id": "8503c6407614008643d8833e4db7e70c",
+          "tipo": "image/jpeg",
+          "nombre": "02-revista.jpg"
+        },
+        {
+          "id": "648d7956c839975c3384b6eea7c1853e",
+          "tipo": "image/jpeg",
+          "nombre": "03-revista.jpg"
+        },
+        {
+          "id": "bc05b5a37db7596c9ec507b6734b5279",
+          "tipo": "image/jpeg",
+          "nombre": "04-revista.jpg"
+        },
+        {
+          "id": "dc92e1cf09353a0d0908c9dda997363b",
+          "tipo": "image/jpeg",
+          "nombre": "05-revista.jpg"
+        },
+        {
+          "id": "cb267b26da8855a2a737469a32df6bda",
+          "tipo": "image/jpeg",
+          "nombre": "06-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": "espana",
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-21-historia-tip",
+    "data": {
+      "id": "2027-01-21-historia-tip",
+      "fecha": "2027-01-21",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "educativo",
+      "tema": "Tip: Un candado chico",
+      "titulo": "Un candado chico",
+      "texto": "Para la valija y para el locker del hotel.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "f7b040335655de24bff89b1f4d94fece",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-22-historia-adelanto",
+    "data": {
+      "id": "2027-01-22-historia-adelanto",
+      "fecha": "2027-01-22",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "destino",
+      "tema": "Adelanto: Mirá tu pasaporte hoy",
+      "titulo": "Mirá tu pasaporte hoy",
+      "texto": "Adelanto del carrusel de la noche.\n\n———\nNota de producción (no copiar en Instagram):\nSe publica sola. A la noche, si quiere, Bettina comparte el carrusel en historias desde el celular.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "73945fa46923db08c15280ab40a55024",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-22-carrusel-pasaporte",
+    "data": {
+      "id": "2027-01-22-carrusel-pasaporte",
+      "fecha": "2027-01-22",
+      "hora": "19:00",
+      "formato": "carrusel",
+      "pilar": "educativo",
+      "tema": "Guía: el pasaporte para viajar a Europa",
+      "titulo": "Mirá tu pasaporte hoy",
+      "texto": "Antes de soñar con Europa, hacé esto: buscá tu pasaporte y fijate dos fechas 🛂\n\nPara entrar al espacio Schengen, el pasaporte tiene que seguir vigente al menos tres meses después del día en que salís de Europa, y tiene que haber sido emitido en los últimos diez años.\n\nSi viajás en mayo, junio o agosto, este es el momento de revisarlo. Deslizá y guardá este posteo.\n\n¿Dudas? Escribinos y te ayudamos.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Tukp, sobre un original de Cytis (Public domain), vía Wikimedia Commons.\n\n———\nNota de producción (no copiar en Instagram):\nRegla verificada el 22/12/2026: Reglamento (UE) 2016/399, art. 6, y Your Europe (europa.eu).",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#tipsdeviaje",
+        "#viajaraeuropa",
+        "#pasaporte",
+        "#schengen"
+      ],
+      "assets": [
+        {
+          "id": "2652db12d203f6ba8ecfa4d54d71daef",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        },
+        {
+          "id": "e25b7135b28436c6003e351606cb9a54",
+          "tipo": "image/jpeg",
+          "nombre": "02-revista.jpg"
+        },
+        {
+          "id": "16fc0902d053c568f28eb9e440b24f47",
+          "tipo": "image/jpeg",
+          "nombre": "03-revista.jpg"
+        },
+        {
+          "id": "08485b0d990f286438774baa97f4977b",
+          "tipo": "image/jpeg",
+          "nombre": "04-revista.jpg"
+        },
+        {
+          "id": "36674b21bd2614b10cedbbf6c69b3f68",
+          "tipo": "image/jpeg",
+          "nombre": "05-revista.jpg"
+        },
+        {
+          "id": "ce14cde2cb2942d9b5ee90ad48aa3af1",
+          "tipo": "image/jpeg",
+          "nombre": "06-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-24-post-meme-sola",
+    "data": {
+      "id": "2027-01-24-post-meme-sola",
+      "fecha": "2027-01-24",
+      "hora": "13:00",
+      "formato": "post",
+      "pilar": "agencia",
+      "tema": "Humor: viajar sola en grupo",
+      "titulo": "Viajar sola, ¿sola?",
+      "texto": "Lo que una imagina antes de su primer viaje sola en grupo… y lo que pasa en realidad 😄\n\nCasi todas llegan con la misma duda: \"¿y si no conozco a nadie?\". Y casi todas vuelven con un grupo de WhatsApp nuevo y planes para el próximo viaje.\n\nSi tenés ganas de viajar y no tenés con quién, escribinos: te contamos cómo son nuestras salidas.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Jacky Lo hclojacky (CC0); Basotxerri (CC BY-SA 4.0), vía Wikimedia Commons.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#viajarsola",
+        "#humorviajero",
+        "#viajesacompañados"
+      ],
+      "assets": [
+        {
+          "id": "715fed5db541054448bf0ed30edef8db",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-25-historia-adelanto",
+    "data": {
+      "id": "2027-01-25-historia-adelanto",
+      "fecha": "2027-01-25",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "destino",
+      "tema": "Adelanto: El museo que cambió una ciudad",
+      "titulo": "El museo que cambió una ciudad",
+      "texto": "Adelanto del carrusel de la noche.\n\n———\nNota de producción (no copiar en Instagram):\nSe publica sola. A la noche, si quiere, Bettina comparte el carrusel en historias desde el celular.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "260f813217b52ae6d44dc6e79132bd69",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-25-carrusel-guggenheim",
+    "data": {
+      "id": "2027-01-25-carrusel-guggenheim",
+      "fecha": "2027-01-25",
+      "hora": "19:00",
+      "formato": "carrusel",
+      "pilar": "destino",
+      "tema": "Curiosidad: el efecto Bilbao",
+      "titulo": "El efecto Bilbao",
+      "texto": "¿Un museo puede cambiar una ciudad entera? En Bilbao, sí ✨\n\nEl Museo Guggenheim abrió en octubre de 1997, diseñado por Frank Gehry, con una fachada de titanio, piedra y vidrio que parece moverse con la luz. Fue tan importante para la ciudad que en todo el mundo se habla del \"efecto Bilbao\".\n\nLo visitamos en nuestro Norte de España 2027. Escribinos y te contamos el recorrido completo.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: José Ligero Loarte (CC BY-SA 4.0), vía Wikimedia Commons.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#bilbao",
+        "#guggenheim",
+        "#paisvasco"
+      ],
+      "assets": [
+        {
+          "id": "99ea31dc69a541b9f5e3f34939062cf5",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        },
+        {
+          "id": "934be7591ae31efc0d48df67e2ffc315",
+          "tipo": "image/jpeg",
+          "nombre": "02-revista.jpg"
+        },
+        {
+          "id": "355cd088c8a0dbc4bc8ef53bf0015a8d",
+          "tipo": "image/jpeg",
+          "nombre": "03-revista.jpg"
+        },
+        {
+          "id": "0a3a80abcf0bbae5498d7a4a66f8718c",
+          "tipo": "image/jpeg",
+          "nombre": "04-revista.jpg"
+        },
+        {
+          "id": "4de23b3f4bb48c8ad2e2acd10be740ff",
+          "tipo": "image/jpeg",
+          "nombre": "05-revista.jpg"
+        },
+        {
+          "id": "ed20ae29fdfc8b80a7a4eff9dc881fdd",
+          "tipo": "image/jpeg",
+          "nombre": "06-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": "espana",
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-26-linkedin-bettina",
+    "data": {
+      "id": "2027-01-26-linkedin-bettina",
+      "fecha": "2027-01-26",
+      "hora": "09:00",
+      "formato": "LinkedIn · Bettina",
+      "pilar": "agencia",
+      "tema": "70 años de un encuentro",
+      "titulo": "70 años de un encuentro",
+      "texto": "El 6 de julio de 1957, en una kermés de Woolton, Liverpool, John Lennon y Paul McCartney se conocieron. En 2027 se cumplen 70 años.\n\nCon esa excusa armamos The Beatle Experience, un viaje de Londres a Liverpool del 25 de agosto al 4 de septiembre de 2027, acompañado por Alejandra Peñalva y Myrna Cappiello.\n\nMe gusta pensar el turismo así: un viaje con una historia detrás, que se disfruta más porque se entiende mejor. No es solo ver lugares: es saber por qué importan.\n\nSi te interesa el itinerario, escribime.\n\n#viajarengrupo #turismo #viajes",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "808dabe2ff2dfa9de602c3a71b8f3e4f",
+          "tipo": "image/jpeg",
+          "nombre": "01-lamina_linkedin.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-26-historia-frase",
+    "data": {
+      "id": "2027-01-26-historia-frase",
+      "fecha": "2027-01-26",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "agencia",
+      "tema": "Frase de marca",
+      "titulo": "Elegí un destino. Del resto nos ocupamos juntas.",
+      "texto": "Elegí un destino. Del resto nos ocupamos juntas.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "b35f24d4f7d51d0b5a1c0f996781058d",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia_frase.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-27-historia-adelanto",
+    "data": {
+      "id": "2027-01-27-historia-adelanto",
+      "fecha": "2027-01-27",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "destino",
+      "tema": "Adelanto: La cueva donde nacieron los Beatles",
+      "titulo": "La cueva donde nacieron los Beatles",
+      "texto": "Adelanto del carrusel de la noche.\n\n———\nNota de producción (no copiar en Instagram):\nSe publica sola. A la noche, si quiere, Bettina comparte el carrusel en historias desde el celular.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "3ce5b9c1a0d17bfd6d3019b6f0b7ac3a",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-27-carrusel-cavern",
+    "data": {
+      "id": "2027-01-27-carrusel-cavern",
+      "fecha": "2027-01-27",
+      "hora": "19:00",
+      "formato": "carrusel",
+      "pilar": "destino",
+      "tema": "Beatles: el Cavern Club",
+      "titulo": "La cueva de los Beatles",
+      "texto": "Un sótano en una calle angosta de Liverpool. Ahí empezó todo 🎸\n\nEntre 1961 y 1963 los Beatles tocaron en el Cavern Club cerca de 300 veces (la cifra más citada es 292). El club original cerró en 1973 y se reconstruyó en 1984, casi en el mismo lugar, con ladrillos del edificio original.\n\nLo vamos a vivir en The Beatle Experience, del 25 de agosto al 4 de septiembre de 2027, con Alejandra Peñalva y Myrna Cappiello. Escribinos y te mandamos el itinerario.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Jennifer Boyer (CC BY 2.0); Terry Kearney (CC0), vía Wikimedia Commons.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#thebeatles",
+        "#cavernclub",
+        "#liverpool"
+      ],
+      "assets": [
+        {
+          "id": "9ddc5d27b10a7df3e6d9ddc7d17fb6d5",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        },
+        {
+          "id": "13028926c717caacfbd1c9be2f2244a0",
+          "tipo": "image/jpeg",
+          "nombre": "02-revista.jpg"
+        },
+        {
+          "id": "4341290b3f3dab1bf166338fe8b82a77",
+          "tipo": "image/jpeg",
+          "nombre": "03-revista.jpg"
+        },
+        {
+          "id": "868b51c46cecb0517e24083f7a63ce79",
+          "tipo": "image/jpeg",
+          "nombre": "04-revista.jpg"
+        },
+        {
+          "id": "e3535cf5badba7e3b77325288d12f138",
+          "tipo": "image/jpeg",
+          "nombre": "05-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": "beatles",
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-28-historia-tip",
+    "data": {
+      "id": "2027-01-28-historia-tip",
+      "fecha": "2027-01-28",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "educativo",
+      "tema": "Tip: Llevá un adaptador",
+      "titulo": "Llevá un adaptador",
+      "texto": "En España el enchufe es distinto al nuestro.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "9aa52691f5666251c8277d214719bb50",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-29-historia-adelanto",
+    "data": {
+      "id": "2027-01-29-historia-adelanto",
+      "fecha": "2027-01-29",
+      "hora": "10:00",
+      "formato": "historias",
+      "pilar": "destino",
+      "tema": "Adelanto: Qué llevar al norte de España",
+      "titulo": "Qué llevar al norte de España",
+      "texto": "Adelanto del carrusel de la noche.\n\n———\nNota de producción (no copiar en Instagram):\nSe publica sola. A la noche, si quiere, Bettina comparte el carrusel en historias desde el celular.",
+      "hashtags": [],
+      "assets": [
+        {
+          "id": "d6ae38fed61910716678edbc0a2ad99a",
+          "tipo": "image/jpeg",
+          "nombre": "01-historia.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-29-carrusel-valija-norte",
+    "data": {
+      "id": "2027-01-29-carrusel-valija-norte",
+      "fecha": "2027-01-29",
+      "hora": "19:00",
+      "formato": "carrusel",
+      "pilar": "educativo",
+      "tema": "Guía: qué llevar al norte de España",
+      "titulo": "Valija para el Norte",
+      "texto": "El norte de España es verde por algo: el clima cambia rápido, y en un mismo día podés tener sol, viento y una lluvia finita 🌦️\n\nPor eso, para nuestro viaje de mayo y junio, te recomendamos armar la valija en capas. Deslizá y guardá esta lista.\n\n¿Ya te anotaste? Escribinos y te pasamos el itinerario completo.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Diego Delso (CC BY-SA 4.0), vía Wikimedia Commons.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#nortedeespaña",
+        "#valija",
+        "#tipsdeviaje"
+      ],
+      "assets": [
+        {
+          "id": "712b67efca777965e7dd95eb515e54c1",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        },
+        {
+          "id": "79950dd72f3c8f1caa6d45a117883be2",
+          "tipo": "image/jpeg",
+          "nombre": "02-revista.jpg"
+        },
+        {
+          "id": "4a86c4099856332600eab91a863a317d",
+          "tipo": "image/jpeg",
+          "nombre": "03-revista.jpg"
+        },
+        {
+          "id": "abb741dd1e2f846215020a7ad1b06667",
+          "tipo": "image/jpeg",
+          "nombre": "04-revista.jpg"
+        },
+        {
+          "id": "f6a1ffe7c8a370ee1471ff5422467fdc",
+          "tipo": "image/jpeg",
+          "nombre": "05-revista.jpg"
+        },
+        {
+          "id": "851368c56ddb681862f5037546b0d3eb",
+          "tipo": "image/jpeg",
+          "nombre": "06-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": "espana",
+      "verificacion": null
+    }
+  },
+  {
+    "doc_id": "2027-01-31-post-pregunta",
+    "data": {
+      "id": "2027-01-31-post-pregunta",
+      "fecha": "2027-01-31",
+      "hora": "13:00",
+      "formato": "post",
+      "pilar": "agencia",
+      "tema": "Cierre de enero: ¿a dónde vas en 2027?",
+      "titulo": "¿A dónde vas?",
+      "texto": "Se fue enero… y la pregunta sigue en el aire: ¿a dónde vas en 2027? 🌍\n\nEste año tenemos dos viajes acompañados que armamos con mucho cariño: el Norte de España, del 24 de mayo al 10 de junio, y The Beatle Experience en Londres y Liverpool, del 25 de agosto al 4 de septiembre.\n\nContanos en los comentarios cuál te tienta más, o escribinos y te ayudamos a elegir.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Kent Wang (CC BY-SA 4.0), vía Wikimedia Commons.",
+      "hashtags": [
+        "#viajarengrupo",
+        "#viajesgrupales",
+        "#agenciadeviajes",
+        "#viajes2027",
+        "#nortedeespaña",
+        "#liverpool"
+      ],
+      "assets": [
+        {
+          "id": "13764c2d063674bb93c8a86289b28591",
+          "tipo": "image/jpeg",
+          "nombre": "01-revista.jpg"
+        }
+      ],
+      "version": 1,
+      "estado": "pendiente",
+      "comentario": "",
+      "programa": null,
+      "verificacion": null
+    }
+  }
+]

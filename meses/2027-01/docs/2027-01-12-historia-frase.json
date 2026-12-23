@@ -1,0 +1,23 @@
+{
+  "id": "2027-01-12-historia-frase",
+  "fecha": "2027-01-12",
+  "hora": "10:00",
+  "formato": "historias",
+  "pilar": "agencia",
+  "tema": "Frase de marca",
+  "titulo": "Los lugares se recuerdan. Las compañeras de viaje, también.",
+  "texto": "Los lugares se recuerdan. Las compañeras de viaje, también.",
+  "hashtags": [],
+  "assets": [
+    {
+      "id": "7fd168490e5863e57f6138a6a42dde64",
+      "tipo": "image/jpeg",
+      "nombre": "01-historia_frase.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "verificacion": null
+}

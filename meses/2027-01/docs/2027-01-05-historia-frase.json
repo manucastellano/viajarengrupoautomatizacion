@@ -1,0 +1,23 @@
+{
+  "id": "2027-01-05-historia-frase",
+  "fecha": "2027-01-05",
+  "hora": "10:00",
+  "formato": "historias",
+  "pilar": "agencia",
+  "tema": "Frase de marca",
+  "titulo": "Este año, que el viaje no quede para el año que viene.",
+  "texto": "Este año, que el viaje no quede para el año que viene.",
+  "hashtags": [],
+  "assets": [
+    {
+      "id": "f10cd7ea3763113dbbf8a1ee0496e405",
+      "tipo": "image/jpeg",
+      "nombre": "01-historia_frase.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "verificacion": null
+}

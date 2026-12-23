@@ -1,0 +1,60 @@
+{
+  "id": "2027-01-15-carrusel-norte-incluye",
+  "fecha": "2027-01-15",
+  "hora": "19:00",
+  "formato": "carrusel",
+  "pilar": "destino",
+  "tema": "Norte de España: qué incluye",
+  "titulo": "Qué incluye el Norte",
+  "texto": "Una de las preguntas que más me hacen: \"Bettina, ¿qué incluye el viaje?\" 🤍\n\nEn Norte de España con los 5 sentidos tenés cinco bases de tres noches en hoteles 4 estrellas céntricos, cuatro bodegas con degustación, ocho comidas incluidas, una Noche de Blanco entre viñedos y mi acompañamiento durante todo el viaje.\n\nDel 24 de mayo al 10 de junio de 2027. Escribinos y te pasamos el itinerario día por día y el precio final, sin sorpresas.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Basotxerri (CC BY-SA 4.0); José Luis Filpo Cabana (CC BY 3.0); Basotxerri (CC BY-SA 4.0), vía Wikimedia Commons.\n\n———\nNota de producción (no copiar en Instagram):\nIncluye tomado de la tabla `salidas` de la web (norte-espana-2027). Sin precio: verificado por última vez el 28/10/2026.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#nortedeespaña",
+    "#españa",
+    "#viajaraespaña"
+  ],
+  "assets": [
+    {
+      "id": "de9a1f23845c7af720f4eac25c38cd7f",
+      "tipo": "image/jpeg",
+      "nombre": "01-revista.jpg"
+    },
+    {
+      "id": "a4acbc2759f83475ddd27e9683bc405d",
+      "tipo": "image/jpeg",
+      "nombre": "02-revista.jpg"
+    },
+    {
+      "id": "f1a5c6524780ec40baa4dcbf2a895560",
+      "tipo": "image/jpeg",
+      "nombre": "03-revista.jpg"
+    },
+    {
+      "id": "5c870623c1ad3dff932a42d2ba1f31cc",
+      "tipo": "image/jpeg",
+      "nombre": "04-revista.jpg"
+    },
+    {
+      "id": "cc761049f9fa53664ea166c74372bbc7",
+      "tipo": "image/jpeg",
+      "nombre": "05-revista.jpg"
+    },
+    {
+      "id": "e16cf72f8477ba0abdad9e82e1474847",
+      "tipo": "image/jpeg",
+      "nombre": "06-revista.jpg"
+    },
+    {
+      "id": "a99c7b270419972d420e6d73a901c7e3",
+      "tipo": "image/jpeg",
+      "nombre": "07-revista.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": "espana",
+  "verificacion": null
+}

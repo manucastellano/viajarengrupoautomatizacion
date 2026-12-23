@@ -1,0 +1,55 @@
+{
+  "id": "2027-01-06-carrusel-concha",
+  "fecha": "2027-01-06",
+  "hora": "19:00",
+  "formato": "carrusel",
+  "pilar": "destino",
+  "tema": "Curiosidad: la concha del Camino",
+  "titulo": "¿Por qué una concha?",
+  "texto": "Seguro la viste en mochilas, mojones y hasta en el piso de Santiago 🐚 ¿Pero sabés por qué la concha es el símbolo del Camino?\n\nLa verdad es que nadie lo sabe con certeza. Hay una leyenda, una explicación práctica y una certeza: desde hace casi mil años acompaña a los peregrinos.\n\nDeslizá y te contamos. Y si te gustaría llegar a Santiago, está en el recorrido de nuestro Norte de España: escribinos y te contamos más.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Fernando (CC BY-SA 4.0), vía Wikimedia Commons.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#caminodesantiago",
+    "#santiagodecompostela",
+    "#galicia"
+  ],
+  "assets": [
+    {
+      "id": "45828a43eb76ba6031f47d18f493a61e",
+      "tipo": "image/jpeg",
+      "nombre": "01-revista.jpg"
+    },
+    {
+      "id": "1dc53c3421d941fdffc5130a3042e030",
+      "tipo": "image/jpeg",
+      "nombre": "02-revista.jpg"
+    },
+    {
+      "id": "dffa04ee8fb2e5397689c11ec2e0d869",
+      "tipo": "image/jpeg",
+      "nombre": "03-revista.jpg"
+    },
+    {
+      "id": "55529c83b0c2d180825aadf6df164b22",
+      "tipo": "image/jpeg",
+      "nombre": "04-revista.jpg"
+    },
+    {
+      "id": "6669a439b28d8a1cf2a6851f4609ecd8",
+      "tipo": "image/jpeg",
+      "nombre": "05-revista.jpg"
+    },
+    {
+      "id": "d3df9fa94a224a4c3a48f10ae93432c9",
+      "tipo": "image/jpeg",
+      "nombre": "06-revista.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": "destinos",
+  "verificacion": null
+}

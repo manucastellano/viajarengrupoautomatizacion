@@ -1,0 +1,55 @@
+{
+  "id": "2027-01-18-carrusel-pennylane",
+  "fecha": "2027-01-18",
+  "hora": "19:00",
+  "formato": "carrusel",
+  "pilar": "destino",
+  "tema": "Una canción, un lugar: Penny Lane y Strawberry Field",
+  "titulo": "Una canción, un lugar",
+  "texto": "¿Sabías que Penny Lane y Strawberry Field existen de verdad? 🎶\n\nEn febrero de 1967 los Beatles lanzaron dos canciones juntas sobre la Liverpool de su infancia: Penny Lane, de Paul, y Strawberry Fields Forever, de John. Las dos nacieron de lugares reales que todavía se pueden visitar.\n\nDeslizá y conocelos. Y si querés pararte ahí con nosotras, The Beatle Experience sale el 25 de agosto de 2027: escribinos y te mandamos el itinerario.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Rept0n1x (CC BY-SA 3.0); Rodhullandemu (CC BY-SA 4.0), vía Wikimedia Commons.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#thebeatles",
+    "#liverpool",
+    "#beatlesexperience"
+  ],
+  "assets": [
+    {
+      "id": "39011c2bd1d234e4ac0c3bbb16bf2be9",
+      "tipo": "image/jpeg",
+      "nombre": "01-revista.jpg"
+    },
+    {
+      "id": "31a383b353d44341943ac5f851cb15a3",
+      "tipo": "image/jpeg",
+      "nombre": "02-revista.jpg"
+    },
+    {
+      "id": "6771163a3cc00cc476d1b5fad0d103aa",
+      "tipo": "image/jpeg",
+      "nombre": "03-revista.jpg"
+    },
+    {
+      "id": "6901b17874f1bfb1ae74224981ce1c92",
+      "tipo": "image/jpeg",
+      "nombre": "04-revista.jpg"
+    },
+    {
+      "id": "86145ceb4d797440d39892073c19a61a",
+      "tipo": "image/jpeg",
+      "nombre": "05-revista.jpg"
+    },
+    {
+      "id": "56d3a4e2730707bfcc3e1c3e59475148",
+      "tipo": "image/jpeg",
+      "nombre": "06-revista.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": "beatles",
+  "verificacion": null
+}

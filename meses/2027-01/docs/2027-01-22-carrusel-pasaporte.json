@@ -1,0 +1,56 @@
+{
+  "id": "2027-01-22-carrusel-pasaporte",
+  "fecha": "2027-01-22",
+  "hora": "19:00",
+  "formato": "carrusel",
+  "pilar": "educativo",
+  "tema": "Guía: el pasaporte para viajar a Europa",
+  "titulo": "Mirá tu pasaporte hoy",
+  "texto": "Antes de soñar con Europa, hacé esto: buscá tu pasaporte y fijate dos fechas 🛂\n\nPara entrar al espacio Schengen, el pasaporte tiene que seguir vigente al menos tres meses después del día en que salís de Europa, y tiene que haber sido emitido en los últimos diez años.\n\nSi viajás en mayo, junio o agosto, este es el momento de revisarlo. Deslizá y guardá este posteo.\n\n¿Dudas? Escribinos y te ayudamos.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Tukp, sobre un original de Cytis (Public domain), vía Wikimedia Commons.\n\n———\nNota de producción (no copiar en Instagram):\nRegla verificada el 22/12/2026: Reglamento (UE) 2016/399, art. 6, y Your Europe (europa.eu).",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#tipsdeviaje",
+    "#viajaraeuropa",
+    "#pasaporte",
+    "#schengen"
+  ],
+  "assets": [
+    {
+      "id": "2652db12d203f6ba8ecfa4d54d71daef",
+      "tipo": "image/jpeg",
+      "nombre": "01-revista.jpg"
+    },
+    {
+      "id": "e25b7135b28436c6003e351606cb9a54",
+      "tipo": "image/jpeg",
+      "nombre": "02-revista.jpg"
+    },
+    {
+      "id": "16fc0902d053c568f28eb9e440b24f47",
+      "tipo": "image/jpeg",
+      "nombre": "03-revista.jpg"
+    },
+    {
+      "id": "08485b0d990f286438774baa97f4977b",
+      "tipo": "image/jpeg",
+      "nombre": "04-revista.jpg"
+    },
+    {
+      "id": "36674b21bd2614b10cedbbf6c69b3f68",
+      "tipo": "image/jpeg",
+      "nombre": "05-revista.jpg"
+    },
+    {
+      "id": "ce14cde2cb2942d9b5ee90ad48aa3af1",
+      "tipo": "image/jpeg",
+      "nombre": "06-revista.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "verificacion": null
+}

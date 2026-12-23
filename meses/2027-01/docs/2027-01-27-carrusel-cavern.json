@@ -1,0 +1,50 @@
+{
+  "id": "2027-01-27-carrusel-cavern",
+  "fecha": "2027-01-27",
+  "hora": "19:00",
+  "formato": "carrusel",
+  "pilar": "destino",
+  "tema": "Beatles: el Cavern Club",
+  "titulo": "La cueva de los Beatles",
+  "texto": "Un sótano en una calle angosta de Liverpool. Ahí empezó todo 🎸\n\nEntre 1961 y 1963 los Beatles tocaron en el Cavern Club cerca de 300 veces (la cifra más citada es 292). El club original cerró en 1973 y se reconstruyó en 1984, casi en el mismo lugar, con ladrillos del edificio original.\n\nLo vamos a vivir en The Beatle Experience, del 25 de agosto al 4 de septiembre de 2027, con Alejandra Peñalva y Myrna Cappiello. Escribinos y te mandamos el itinerario.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: Jennifer Boyer (CC BY 2.0); Terry Kearney (CC0), vía Wikimedia Commons.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#thebeatles",
+    "#cavernclub",
+    "#liverpool"
+  ],
+  "assets": [
+    {
+      "id": "9ddc5d27b10a7df3e6d9ddc7d17fb6d5",
+      "tipo": "image/jpeg",
+      "nombre": "01-revista.jpg"
+    },
+    {
+      "id": "13028926c717caacfbd1c9be2f2244a0",
+      "tipo": "image/jpeg",
+      "nombre": "02-revista.jpg"
+    },
+    {
+      "id": "4341290b3f3dab1bf166338fe8b82a77",
+      "tipo": "image/jpeg",
+      "nombre": "03-revista.jpg"
+    },
+    {
+      "id": "868b51c46cecb0517e24083f7a63ce79",
+      "tipo": "image/jpeg",
+      "nombre": "04-revista.jpg"
+    },
+    {
+      "id": "e3535cf5badba7e3b77325288d12f138",
+      "tipo": "image/jpeg",
+      "nombre": "05-revista.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": "beatles",
+  "verificacion": null
+}

@@ -1,0 +1,55 @@
+{
+  "id": "2027-01-25-carrusel-guggenheim",
+  "fecha": "2027-01-25",
+  "hora": "19:00",
+  "formato": "carrusel",
+  "pilar": "destino",
+  "tema": "Curiosidad: el efecto Bilbao",
+  "titulo": "El efecto Bilbao",
+  "texto": "¿Un museo puede cambiar una ciudad entera? En Bilbao, sí ✨\n\nEl Museo Guggenheim abrió en octubre de 1997, diseñado por Frank Gehry, con una fachada de titanio, piedra y vidrio que parece moverse con la luz. Fue tan importante para la ciudad que en todo el mundo se habla del \"efecto Bilbao\".\n\nLo visitamos en nuestro Norte de España 2027. Escribinos y te contamos el recorrido completo.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos: José Ligero Loarte (CC BY-SA 4.0), vía Wikimedia Commons.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#bilbao",
+    "#guggenheim",
+    "#paisvasco"
+  ],
+  "assets": [
+    {
+      "id": "99ea31dc69a541b9f5e3f34939062cf5",
+      "tipo": "image/jpeg",
+      "nombre": "01-revista.jpg"
+    },
+    {
+      "id": "934be7591ae31efc0d48df67e2ffc315",
+      "tipo": "image/jpeg",
+      "nombre": "02-revista.jpg"
+    },
+    {
+      "id": "355cd088c8a0dbc4bc8ef53bf0015a8d",
+      "tipo": "image/jpeg",
+      "nombre": "03-revista.jpg"
+    },
+    {
+      "id": "0a3a80abcf0bbae5498d7a4a66f8718c",
+      "tipo": "image/jpeg",
+      "nombre": "04-revista.jpg"
+    },
+    {
+      "id": "4de23b3f4bb48c8ad2e2acd10be740ff",
+      "tipo": "image/jpeg",
+      "nombre": "05-revista.jpg"
+    },
+    {
+      "id": "ed20ae29fdfc8b80a7a4eff9dc881fdd",
+      "tipo": "image/jpeg",
+      "nombre": "06-revista.jpg"
+    }
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": "espana",
+  "verificacion": null
+}
