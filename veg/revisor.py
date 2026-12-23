@@ -28,8 +28,8 @@ def revisar(pieza: Pieza, salida: Salida | None, hoy: date) -> list[str]:
         problemas.append(f"Número de WhatsApp desactualizado: usar {WHATSAPP}")
     if pieza.formato != "historias" and not ("link" in pieza.texto.lower() and "perfil" in pieza.texto.lower()):
         problemas.append("Falta aclarar que el contacto está en el link del perfil")
-    if _PRECIO.search(pieza.texto) and "desde" not in pieza.texto.lower():
-        problemas.append('El precio va con "desde"')
+    if _PRECIO.search(pieza.texto) and not ("desde" in pieza.texto.lower() or "final" in pieza.texto.lower()):
+        problemas.append('El precio va con "desde"')  # o "final": precio cerrado de una salida propia
     if _MAYUSCULAS.search(pieza.texto):
         problemas.append("Mayúsculas sostenidas en el texto")
     es_historia_de_venta = pieza.formato == "historias" and (_PRECIO.search(pieza.texto) or "cupo" in pieza.texto.lower())

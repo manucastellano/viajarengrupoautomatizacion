@@ -102,3 +102,6 @@ def test_falta_aclarar_que_el_contacto_esta_en_el_link_del_perfil():
 def test_historias_no_exigen_aclaracion_del_link():
     h = pieza(formato="historias", pilar="agencia", salida_id=None, titulo="", texto="", hashtags=[])
     assert revisar(h, None, HOY) == []
+
+def test_precio_final_se_acepta():
+    assert 'El precio va con "desde"' not in revisar(pieza(texto="USD 9.680 final. Escribinos por WhatsApp."), NORTE, HOY)

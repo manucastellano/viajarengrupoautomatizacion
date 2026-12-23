@@ -80,12 +80,13 @@ PIEZAS = [
             "Así pensamos este viaje: cinco bases de tres noches para conocer Galicia, Asturias, Cantabria, "
             "el País Vasco, Navarra y La Rioja con calma, saboreando cada lugar.\n\n"
             "Salimos el 24 de mayo y volvemos el 10 de junio de 2027, y viajo con ustedes.\n\n"
+            "USD 9.680 final por persona, sin sorpresas (Viajar en Grupo, Leg. 19725).\n\n"
             "Deslizá y elegí tu región favorita. Comentá NORTE y te mando el itinerario completo.\n\n"
             + CONTACTO
         ),
         "hashtags": NORTE,
-        "nota": "Sin precio: la última verificación es del 28/10/2026. Si Manuel confirma el precio final, se puede "
-                "sumar al texto.",
+        "nota": "Precio USD 9.680 final confirmado por Manuel el 23/12/2026 (vale 15 días: hasta el 07/01/2027). "
+                "Si se reprograma después del 07/01, volver a confirmarlo antes de publicar.",
         "laminas": [
             ("revista", {"modo": "portada", "foto": "covadonga", "etiqueta": "Norte de España con los 5 sentidos",
                          "titulo": "Seis regiones,", "acento": "cinco bases"}),
@@ -102,8 +103,8 @@ PIEZAS = [
             ("revista", {"modo": "foto", "foto": "rioja", "numero": "06", "titulo": "La Rioja",
                          "texto": "Viñedos y bodegas con degustación."}),
             ("revista", CIERRE | {"programa": "espana", "etiqueta": "24 de mayo al 10 de junio de 2027",
-                                  "titulo": "¿Te", "acento": "sumás?",
-                                  "texto": "Comentá NORTE y te mando el itinerario."}),
+                                  "titulo": "¿Te", "acento": "sumás?", "dato": "USD 9.680", "tam_dato": 170,
+                                  "texto": "Precio final por persona. Comentá NORTE y te mando el itinerario.<br><small>Viajar en Grupo · Leg. 19725</small>"}),
         ],
     },
     {
