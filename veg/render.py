@@ -15,7 +15,7 @@ PLANTILLAS = RAIZ / "plantillas"
 CHROMIUM_NUBE = Path("/opt/pw-browsers/chromium")
 TAMANOS = {
     "post_paquete": (1080, 1350), "lamina": (1080, 1350), "revista": (1080, 1350),
-    "lamina_linkedin": (1080, 1350), "lamina_ranking": (1080, 1350), "placa_resena": (1080, 1350),
+    "lamina_linkedin": (1080, 1350), "lamina_ranking": (1080, 1350), "lamina_foto": (1080, 1350), "placa_resena": (1080, 1350),
     "portada_reel": (1080, 1920), "historia": (1080, 1920),
     "placa_cierre": (1080, 1920), "subtitulo": (1080, 1920),
     "historia_postal": (1080, 1920), "historia_frase": (1080, 1920), "tapa_destacada": (1080, 1920),

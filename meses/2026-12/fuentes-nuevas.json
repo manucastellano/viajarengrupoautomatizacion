@@ -113,5 +113,35 @@
     "autor": "Basile Morin",
     "licencia": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Double_torii_path_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg"
+  },
+  "copacabana": {
+    "autor": "Donatas Dabravolskas",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Top_Down_View_of_Copacabana_Mosaic_and_Palm_Trees_3.jpg"
+  },
+  "puertomadero": {
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Puerto_Madero,_Buenos_Aires,_Argentina2.jpg"
+  },
+  "saona": {
+    "autor": "James Berridge",
+    "licencia": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Isla_Saona_Dominican_Republic.jpg"
+  },
+  "aerolineas": {
+    "autor": "Carlos Delgado",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Boeing_747-475_-_Aerolíneas_Argentinas_-_LV-ALJ.jpg"
+  },
+  "llaollao": {
+    "autor": "Fernando",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Llao_Llao_Peninsula.jpg"
+  },
+  "show": {
+    "autor": "Paolo Ascioti / Color Fest",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Color_Fest_2025,_palco_principale_di_notte.jpg"
   }
 }

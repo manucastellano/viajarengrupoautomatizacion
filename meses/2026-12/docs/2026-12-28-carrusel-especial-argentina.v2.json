@@ -1,0 +1,54 @@
+{
+  "texto": "¿A dónde viajamos los argentinos en 2026? 🇦🇷✈️\n\nArrancamos nuestro especial de fin de año con los destinos más elegidos, los que más crecieron, cómo se repartió el cielo argentino y los shows que movieron al país. Deslizá 👉\n\n¿Y vos? Dejanos tu comentario: ¿a dónde viajaste este año?\n\nGuardalo y mañana seguimos con el mundo y Latinoamérica.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos con licencia libre; créditos y fuentes en la última lámina.\n\n———\nNota de producción (no copiar en Instagram):\nVersión 2 (27/12), estilo «más imagen, menos texto» pedido por Manuel. Lámina 1 = VIDEO (01-portada_movimiento.mp4, 7 s, zoom lento sobre la foto de Río): en el carrusel va como ítem de video (media_type VIDEO, is_carousel_item). Si la API rechaza el video, usar 01-lamina_foto.png en su lugar. Las láminas 02 a 08 son PNG. Fuentes y créditos de fotos en la lámina 8. Música: la agrega Manuel a mano desde el celular. Revisar el día de la publicación que no haya cifras nuevas de ANAC para diciembre.",
+  "assets": [
+    {
+      "id": "0c1bac8146e3ff9b96af0f2c3fe6af3e",
+      "nombre": "01-portada_movimiento.mp4",
+      "tipo": "video"
+    },
+    {
+      "id": "a43ae2039ca45bb0c31e6064ea59f738",
+      "nombre": "01-lamina_foto.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "f8255de7a836aa5971abc2be52395079",
+      "nombre": "02-lamina_foto.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "e0ac34d6af26da50c3a5bef9debd16c1",
+      "nombre": "03-lamina_foto.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "e93f39ff752458983ece16e294136c11",
+      "nombre": "04-lamina_foto.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "d3b32108b94dee33c584ae8ee2204f51",
+      "nombre": "05-lamina_foto.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "79871c42e85a8d6e3a794a9a9688dc4c",
+      "nombre": "06-lamina_foto.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "4ed488ceb7729e44da8dd59656c17897",
+      "nombre": "07-lamina_foto.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "7f4c8dc7516dd3bf832a07449ea05c1f",
+      "nombre": "08-lamina_foto.png",
+      "tipo": "imagen"
+    }
+  ],
+  "version": 2,
+  "estado": "pendiente",
+  "comentario": "",
+  "titulo": "El 2026 de los argentinos"
+}

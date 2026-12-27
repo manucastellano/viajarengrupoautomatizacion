@@ -1,0 +1,23 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="{{ raiz }}/base.css"><style>
+.lienzo{background:var(--verde)}.capa{background:transparent!important}
+.fondo{position:absolute;inset:0;background:center/cover no-repeat}
+.borroso{filter:blur(38px) brightness(.8);transform:scale(1.15)}
+.encuadre{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);width:100%;display:block}
+.v1{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.12) 30%,rgba(0,0,0,0) 55%,rgba(0,0,0,.18) 75%,rgba(0,0,0,.6) 100%)}
+.arriba{position:absolute;left:70px;right:70px;top:{{ top|default(110) }}px;text-align:center;color:#fff}
+h1{font-size:{{ tam|default(124) }}px;line-height:1.05;text-shadow:0 4px 30px rgba(0,0,0,.45)}
+.sub{margin-top:26px;font-family:var(--font-texto);font-weight:600;font-size:30px;letter-spacing:.16em;text-transform:uppercase;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.bajada{position:absolute;left:90px;right:90px;bottom:{{ abajo|default(120) }}px;text-align:center;color:#fff;font-family:var(--font-texto);font-weight:600;font-size:33px;line-height:1.45;letter-spacing:.14em;text-transform:uppercase;text-shadow:0 2px 16px rgba(0,0,0,.7)}
+.handle{position:absolute;left:0;right:0;bottom:48px;text-align:center;color:#fff;font-family:var(--font-texto);font-weight:500;font-size:24px;letter-spacing:.06em;opacity:.85}
+.cierre{color:var(--marfil)}
+.cierre .arriba{top:210px}
+.cierre .preg{font-family:var(--font-texto);font-weight:300;font-size:44px;line-height:1.4;margin-top:40px}
+.creditos{position:absolute;left:90px;right:90px;bottom:110px;font-family:var(--font-texto);font-size:21px;line-height:1.5;color:var(--marfil);opacity:.8;text-align:center}
+.creditos b{font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+</style></head><body><div class="lienzo p{{ ' cierre' if creditos }}{{ ' capa' if capa }}">
+{% if capa %}<div class="v1"></div>{% endif %}{% if foto and not capa %}{% if encuadre %}<div class="fondo borroso" style="background-image:url('{{ foto }}')"></div><img class="encuadre" src="{{ foto }}">{% else %}<div class="fondo" style="background-image:url('{{ foto }}');background-position:{{ pos|default('center') }}"></div>{% endif %}<div class="v1"></div>{% endif %}
+<div class="arriba"><h1 class="disp">{{ titulo }}</h1>{% if sub %}<p class="sub">{{ sub }}</p>{% endif %}{% if pregunta %}<p class="preg">{{ pregunta|safe }}</p>{% endif %}</div>
+{% if bajada %}<p class="bajada">{{ bajada|safe }}</p>{% endif %}
+{% if creditos %}<div class="creditos">{% for c in creditos %}<p style="margin:0 0 14px">{{ c|safe }}</p>{% endfor %}</div>{% endif %}
+{% if handle %}<div class="handle">@viajar.en.grupo</div>{% endif %}
+</div></body></html>
