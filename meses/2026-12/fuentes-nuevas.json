@@ -143,5 +143,80 @@
     "autor": "Paolo Ascioti / Color Fest",
     "licencia": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Color_Fest_2025,_palco_principale_di_notte.jpg"
+  },
+  "seul": {
+    "autor": "Basile Morin",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg"
+  },
+  "chefchaouen": {
+    "autor": "Fbrandao.1963",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2018_01_(Blue)_-_Chaouen.jpg"
+  },
+  "tokio": {
+    "autor": "Ximonic (Simo Räsänen)",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shibuya_skyline_from_Tokyu_Plaza_in_Omotesando,_Harajuku,_Tokyo,_2024_May_-_2.jpg"
+  },
+  "bangkok_noche": {
+    "autor": "Benh LIEU SONG",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bangkok_Night_Wikimedia_Commons.jpg"
+  },
+  "avion_aa": {
+    "autor": "DiscoA340",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:American_Airlines_A320_landing_at_DCA.jpg"
+  },
+  "gramado": {
+    "autor": "Felipe Valduga",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Light_trails_in_Centro_de_Gramado_at_night_(25415341663).jpg"
+  },
+  "porto": {
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Puente_de_Don_Luis_I,_Oporto,_Portugal,_2019-06-02,_DD_29-31_HDR.jpg"
+  },
+  "watarun": {
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg"
+  },
+  "tulum": {
+    "autor": "FeldBum",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Beach_and_Ruins_at_Tulum.jpg"
+  },
+  "metlife": {
+    "autor": "babyknight",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:New_Meadowlands_Stadium_Mezz_Corner.jpg"
+  },
+  "valthorens": {
+    "autor": "DimiTalen",
+    "licencia": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:View_of_Val_Thorens_in_the_morning_from_Boismint_1.jpg"
+  },
+  "catedral": {
+    "autor": "Matiasmehdi",
+    "licencia": "dominio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Cerro_Catedral,_Argentina.jpg"
+  },
+  "haas": {
+    "autor": "AL6NT",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hass_VF-17_Silverstone.jpg"
+  },
+  "cortina": {
+    "autor": "Marmolada48",
+    "licencia": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cortina_d’Ampezzo_Olympic_Rings_2025_-_XXV_Giochi_olimpici_invernali.jpg"
+  },
+  "azteca": {
+    "autor": "ProtoplasmaKid",
+    "licencia": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vista_aérea_nocturna_del_Estadio_Azteca.jpg"
   }
 }
