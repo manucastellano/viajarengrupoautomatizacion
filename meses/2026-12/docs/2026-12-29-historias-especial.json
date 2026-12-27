@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-29-historias-especial",
+  "fecha": "2026-12-29",
+  "hora": "10:00",
+  "formato": "historias",
+  "pilar": "educativo",
+  "tema": "Especial 2026: adelanto",
+  "titulo": "¿Sabés cuál es el mejor hotel de Latinoamérica?",
+  "texto": "Adelanto del especial «El 2026 en viajes».\n\n———\nNota de producción (no copiar en Instagram):\nSubir tal cual. La respuesta está en el carrusel de hoy a las 19. Si Bettina quiere, puede sumar desde el celular un sticker de pregunta o de encuesta, y a la tarde compartir el carrusel.",
+  "hashtags": [],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "salida_id": null,
+  "assets": [
+    {
+      "id": "b7fa56db634a081260118a094ebd23f2",
+      "nombre": "01-historia.png",
+      "tipo": "imagen"
+    }
+  ],
+  "verificacion": null
+}

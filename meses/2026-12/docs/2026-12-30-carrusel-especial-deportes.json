@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-30-carrusel-especial-deportes",
+  "fecha": "2026-12-30",
+  "hora": "13:00",
+  "formato": "carrusel",
+  "pilar": "educativo",
+  "tema": "Especial 2026: deportes y nieve",
+  "titulo": "Viajar para alentar",
+  "texto": "En 2026 viajamos para alentar ⚽🏁⛷️\n\nTercera parte del especial: el Mundial con más público de la historia, la temporada récord de la Fórmula 1, los Juegos de Invierno y los centros de ski que marcaron el año, en el mundo y en Argentina. Deslizá 👉\n\n¿Viajaste para ver algún partido o una carrera? Dejanos tu comentario.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\n———\nNota de producción (no copiar en Instagram):\nEspecial 2026, parte 3 de 4. Mundial: la cifra de 50.000 argentinos es una estimación de la consultora Qualy (otras fuentes dan entre 30.000 y 300.000); el texto dice «unos». No mencionar el resultado de la final. Va a las 13:00 porque a las 19:00 sale el carrusel de ETIAS.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#resumen2026",
+    "#turismodeportivo",
+    "#ski"
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "salida_id": null,
+  "assets": [
+    {
+      "id": "fe3c37c34d06650c6725d66e57f90742",
+      "nombre": "01-lamina.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "7283b0215e8f19e9abd98be5c816e1f3",
+      "nombre": "02-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "61afd978e4e34efeebd5b159f1e301bc",
+      "nombre": "03-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "db42cf6dc0e9bf84c05f144cc92750a3",
+      "nombre": "04-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "146008f6fcb45769f1bc1e50cd3bce7d",
+      "nombre": "05-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "400d516d8ef08f05e74d1bc9f5faa03f",
+      "nombre": "06-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "59e203eefd97c4b0536e2eef28f76c97",
+      "nombre": "07-lamina.png",
+      "tipo": "imagen"
+    }
+  ],
+  "verificacion": null
+}

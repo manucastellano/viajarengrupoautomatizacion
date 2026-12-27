@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-31-carrusel-especial-exoticos",
+  "fecha": "2026-12-31",
+  "hora": "13:00",
+  "formato": "carrusel",
+  "pilar": "educativo",
+  "tema": "Especial 2026: destinos lejanos",
+  "titulo": "Los destinos lejanos",
+  "texto": "Cada vez nos animamos a ir más lejos 🌏\n\nCerramos nuestro especial con los destinos exóticos que más crecen entre los argentinos: Japón a la cabeza, y Asia y África cada vez más cerca. Deslizá 👉\n\n¿Cuál es el destino lejano que soñás conocer? Dejanos tu comentario y lo pensamos juntos para 2027.\n\n¡Feliz año nuevo! 🥂\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFoto: Basile Morin (CC BY-SA 4.0), vía Wikimedia Commons.\n\n———\nNota de producción (no copiar en Instagram):\nEspecial 2026, parte 4 de 4. La lámina de crecimientos usa datos de Despegar del primer semestre de 2025 (lo aclara al pie): no hay cifras de 2026 publicadas. Si Manuel pasa las salidas de VEG más vendidas en 2026, se suma una lámina antes del cierre.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#resumen2026",
+    "#japon",
+    "#destinosexoticos"
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "salida_id": null,
+  "assets": [
+    {
+      "id": "27f9495a7c008c51a9d68dc9fdc6e5e9",
+      "nombre": "01-lamina.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "beb0f17d1dba069f06140a440316f1a7",
+      "nombre": "02-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "735df8a69880c89001a6ce35332948d2",
+      "nombre": "03-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "5dd5e8a726869f874bc6642d5f5e9733",
+      "nombre": "04-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "dbbf96b4285c139ed40bb4ba0a84be79",
+      "nombre": "05-lamina.png",
+      "tipo": "imagen"
+    }
+  ],
+  "verificacion": null
+}

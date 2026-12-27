@@ -103,5 +103,15 @@
     "licencia": "Public domain",
     "archivo": "Photomontage_Listenbourg_passport_-_derivative_work.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Photomontage_Listenbourg_passport_-_derivative_work.jpg"
+  },
+  "rio": {
+    "autor": "Wilfredo Rodríguez (Wilfredor)",
+    "licencia": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_skyline_and_Sugarloaf_Mountain_at_sunset,_Brazil_3.jpg"
+  },
+  "kioto": {
+    "autor": "Basile Morin",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Double_torii_path_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg"
   }
 }

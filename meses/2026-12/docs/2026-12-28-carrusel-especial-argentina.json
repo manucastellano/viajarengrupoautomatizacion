@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-28-carrusel-especial-argentina",
+  "fecha": "2026-12-28",
+  "hora": "19:00",
+  "formato": "carrusel",
+  "pilar": "educativo",
+  "tema": "Especial 2026: viajeros argentinos",
+  "titulo": "El 2026 de los argentinos",
+  "texto": "¿A dónde viajamos los argentinos en 2026? 🇦🇷✈️\n\nArrancamos nuestro especial de fin de año con los destinos más elegidos, los que más crecieron, cómo se repartió el cielo argentino y los shows que movieron al país. Deslizá 👉\n\n¿Y vos? Dejanos tu comentario: ¿a dónde viajaste este año?\n\nGuardalo y mañana seguimos con el mundo y Latinoamérica.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFoto: Wilfredo Rodríguez (Wilfredor) (CC0), vía Wikimedia Commons.\n\n———\nNota de producción (no copiar en Instagram):\nEspecial 2026, parte 1 de 4. Fuentes al pie de cada lámina (balances publicados del 22 al 25/12). Revisar el día de la publicación que no haya cifras nuevas de ANAC para diciembre.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#resumen2026",
+    "#argentinosviajeros",
+    "#riodejaneiro"
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "salida_id": null,
+  "assets": [
+    {
+      "id": "bc97c339c8366a6c8b621f1fb15643ce",
+      "nombre": "01-lamina.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "84dd1f9de87c92dae537eb9ebe9520b3",
+      "nombre": "02-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "9f61c42fae4c2d21b381f582e30bd8f5",
+      "nombre": "03-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "b56a9357be7db017745cc3cb2ed26440",
+      "nombre": "04-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "305b74cefc355ed35cff9a8cb1424a8c",
+      "nombre": "05-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "253920af779c9598f509850cbfd1733b",
+      "nombre": "06-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "ad5b6ba9d131329f2d970e644efc03e9",
+      "nombre": "07-lamina.png",
+      "tipo": "imagen"
+    }
+  ],
+  "verificacion": null
+}

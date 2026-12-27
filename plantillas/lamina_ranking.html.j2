@@ -1,0 +1,19 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="{{ raiz }}/base.css"><style>
+.claro{background:var(--marfil);color:var(--verde)}.oscuro{background:var(--verde);color:var(--marfil)}
+.c{position:absolute;left:100px;right:100px;top:130px;bottom:170px;display:flex;flex-direction:column}
+.ante{font-size:38px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--turquesa);margin-bottom:18px}
+h1{font-size:{{ tam|default(92) }}px;margin-bottom:70px}
+ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:{{ gap|default(52) }}px}
+li{display:flex;align-items:baseline;gap:30px}
+.n{font-family:var(--font-display);font-size:84px;line-height:1;color:var(--turquesa);min-width:90px;text-align:right}
+.it{font-size:58px;font-weight:600;line-height:1.2}
+.det{display:block;font-size:38px;font-weight:300;margin-top:4px}
+.nota{margin-top:auto;font-size:42px;font-weight:400;line-height:1.35}
+.fuente{position:absolute;left:100px;right:420px;bottom:66px;font-size:24px;font-weight:400;opacity:.75}
+.compacto h1{margin-bottom:44px}.compacto ol{gap:24px}.compacto .it{font-size:50px}.compacto .det{font-size:32px}.compacto .n{font-size:72px}.compacto .nota{font-size:36px}
+</style></head><body><div class="lienzo p {{ 'oscuro' if oscuro else 'claro' }}">
+<div class="c{{ ' compacto' if (items|length >= 5) or (items|length >= 4 and nota) }}"><p class="txt ante">{{ etiqueta }}</p><h1 class="disp">{{ titulo }}</h1>
+<ol>{% for it in items %}<li><span class="n">{{ it.n }}</span><span class="txt it">{{ it.t }}{% if it.d %}<span class="det">{{ it.d }}</span>{% endif %}</span></li>{% endfor %}</ol>
+{% if nota %}<p class="txt nota">{{ nota }}</p>{% endif %}</div>
+<div class="fuente txt">{{ fuente }}</div><div class="pie" style="right:100px;bottom:66px">@viajar.en.grupo</div>
+</div></body></html>

@@ -1,147 +1,318 @@
 {
- "2026-12-12-post-n": [
-  {
-   "id": "094e45511a966f9034cf04e28311b8c6",
-   "nombre": "01.jpg",
-   "tipo": "imagen"
-  }
- ],
- "2026-12-14-carrusel-n": [
-  {
-   "id": "8fb9242fa07149471e986822333caa3d",
-   "nombre": "01.jpg",
-   "tipo": "imagen"
-  },
-  {
-   "id": "9abda26e255676f1a04c24313fb3e599",
-   "nombre": "02.jpg",
-   "tipo": "imagen"
-  },
-  {
-   "id": "9c13d9ff70800e64b97020d245f8ac50",
-   "nombre": "03.jpg",
-   "tipo": "imagen"
-  },
-  {
-   "id": "b06d03dc1fc90ae8c4b780dc678613d8",
-   "nombre": "04.jpg",
-   "tipo": "imagen"
-  },
-  {
-   "id": "b4b7fb662cf581e23391dd796c8253f0",
-   "nombre": "05.jpg",
-   "tipo": "imagen"
-  },
-  {
-   "id": "2b2042f87e72c745d7cb774341082210",
-   "nombre": "06.jpg",
-   "tipo": "imagen"
-  },
-  {
-   "id": "ad9901043422915469d5f11e5236d4bf",
-   "nombre": "07.jpg",
-   "tipo": "imagen"
-  }
- ],
- "2026-12-15-historias-n": [
-  {
-   "id": "3a6228d9e876fd0bd9c04d29912a9a5b",
-   "nombre": "01.jpg",
-   "tipo": "imagen"
-  }
- ],
- "2026-12-18-post-n": [
-  {
-   "id": "072b1fee1ca371a962913b934e9f7076",
-   "nombre": "01.jpg",
-   "tipo": "imagen"
-  }
- ],
- "2026-12-20-historias-n": [
-  {
-   "id": "e7066146543707cb0038f079497798a2",
-   "nombre": "01.jpg",
-   "tipo": "imagen"
-  }
- ],
- "2026-12-21-carrusel-n": [
-  {
-   "id": "25cd3ba438f721757a3441c5cf95a320",
-   "nombre": "01.jpg",
-   "tipo": "imagen"
-  },
-  {
-   "id": "4dcd2d5f1073733fbc00276124c0c00d",
-   "nombre": "02.jpg",
-   "tipo": "imagen"
-  },
-  {
-   "id": "071bb55f5dafbeef4eecccf91178f431",
-   "nombre": "03.jpg",
-   "tipo": "imagen"
-  },
-  {
-   "id": "70f8ace90e74bd6d39b4d222389c4e61",
-   "nombre": "04.jpg",
-   "tipo": "imagen"
-  }
- ],
- "2026-12-24-post-n": [
-  {
-   "id": "88abb32f91023f6c39956ed19d83bebc",
-   "nombre": "01.jpg",
-   "tipo": "imagen"
-  }
- ],
- "2026-12-26-historias-n": [
-  {
-   "id": "b8bf4732bf9a61220b424ad8c0863147",
-   "nombre": "01.jpg",
-   "tipo": "imagen"
-  }
- ],
- "2026-12-28-carrusel-n": [
-  {
-   "id": "dfc2b8908dfe703988ad216db4304b77",
-   "nombre": "01.jpg",
-   "tipo": "imagen"
-  },
-  {
-   "id": "9dfc90e66721b13d5c8314904148e59e",
-   "nombre": "02.jpg",
-   "tipo": "imagen"
-  },
-  {
-   "id": "16a3bb070ff172e3fdcc6559afd7554e",
-   "nombre": "03.jpg",
-   "tipo": "imagen"
-  },
-  {
-   "id": "ee0e1fa17d3f0bb4ba6d8f83df257d40",
-   "nombre": "04.jpg",
-   "tipo": "imagen"
-  },
-  {
-   "id": "3aa52c4cf5fe66303c3fb73b484c6c84",
-   "nombre": "05.jpg",
-   "tipo": "imagen"
-  },
-  {
-   "id": "78cad84ce659d1c9b910e7bfa68505fa",
-   "nombre": "06.jpg",
-   "tipo": "imagen"
-  },
-  {
-   "id": "33960faec8f9d2a97e3d327e1fa78810",
-   "nombre": "07.jpg",
-   "tipo": "imagen"
-  }
- ],
- "2026-12-31-post-n": [
-  {
-   "id": "20a9a9c68687173870a4314083007937",
-   "nombre": "01.jpg",
-   "tipo": "imagen"
-  }
- ]
+  "2026-12-12-post-n": [
+    {
+      "id": "094e45511a966f9034cf04e28311b8c6",
+      "nombre": "01.jpg",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-14-carrusel-n": [
+    {
+      "id": "8fb9242fa07149471e986822333caa3d",
+      "nombre": "01.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "id": "9abda26e255676f1a04c24313fb3e599",
+      "nombre": "02.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "id": "9c13d9ff70800e64b97020d245f8ac50",
+      "nombre": "03.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "id": "b06d03dc1fc90ae8c4b780dc678613d8",
+      "nombre": "04.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "id": "b4b7fb662cf581e23391dd796c8253f0",
+      "nombre": "05.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "id": "2b2042f87e72c745d7cb774341082210",
+      "nombre": "06.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "id": "ad9901043422915469d5f11e5236d4bf",
+      "nombre": "07.jpg",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-15-historias-n": [
+    {
+      "id": "3a6228d9e876fd0bd9c04d29912a9a5b",
+      "nombre": "01.jpg",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-18-post-n": [
+    {
+      "id": "072b1fee1ca371a962913b934e9f7076",
+      "nombre": "01.jpg",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-20-historias-n": [
+    {
+      "id": "e7066146543707cb0038f079497798a2",
+      "nombre": "01.jpg",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-21-carrusel-n": [
+    {
+      "id": "25cd3ba438f721757a3441c5cf95a320",
+      "nombre": "01.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "id": "4dcd2d5f1073733fbc00276124c0c00d",
+      "nombre": "02.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "id": "071bb55f5dafbeef4eecccf91178f431",
+      "nombre": "03.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "id": "70f8ace90e74bd6d39b4d222389c4e61",
+      "nombre": "04.jpg",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-24-post-n": [
+    {
+      "id": "88abb32f91023f6c39956ed19d83bebc",
+      "nombre": "01.jpg",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-26-historias-n": [
+    {
+      "id": "b8bf4732bf9a61220b424ad8c0863147",
+      "nombre": "01.jpg",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-28-carrusel-n": [
+    {
+      "id": "dfc2b8908dfe703988ad216db4304b77",
+      "nombre": "01.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "id": "9dfc90e66721b13d5c8314904148e59e",
+      "nombre": "02.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "id": "16a3bb070ff172e3fdcc6559afd7554e",
+      "nombre": "03.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "id": "ee0e1fa17d3f0bb4ba6d8f83df257d40",
+      "nombre": "04.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "id": "3aa52c4cf5fe66303c3fb73b484c6c84",
+      "nombre": "05.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "id": "78cad84ce659d1c9b910e7bfa68505fa",
+      "nombre": "06.jpg",
+      "tipo": "imagen"
+    },
+    {
+      "id": "33960faec8f9d2a97e3d327e1fa78810",
+      "nombre": "07.jpg",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-31-post-n": [
+    {
+      "id": "20a9a9c68687173870a4314083007937",
+      "nombre": "01.jpg",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-28-carrusel-especial-argentina": [
+    {
+      "id": "bc97c339c8366a6c8b621f1fb15643ce",
+      "nombre": "01-lamina.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "84dd1f9de87c92dae537eb9ebe9520b3",
+      "nombre": "02-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "9f61c42fae4c2d21b381f582e30bd8f5",
+      "nombre": "03-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "b56a9357be7db017745cc3cb2ed26440",
+      "nombre": "04-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "305b74cefc355ed35cff9a8cb1424a8c",
+      "nombre": "05-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "253920af779c9598f509850cbfd1733b",
+      "nombre": "06-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "ad5b6ba9d131329f2d970e644efc03e9",
+      "nombre": "07-lamina.png",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-28-historias-especial": [
+    {
+      "id": "1749cbc241729b18ec8d9aea87f263e5",
+      "nombre": "01-historia.png",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-29-carrusel-especial-mundo": [
+    {
+      "id": "db632164f6c081ded57c008d3d77d044",
+      "nombre": "01-lamina.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "67eb7d02ac4787a0212ea89166d814c4",
+      "nombre": "02-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "2fc5915d393d4e5b6ea0f188398b2f04",
+      "nombre": "03-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "e3f04cb718088d258de469b4342907ff",
+      "nombre": "04-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "fdb03e3dca75144d168da1392ab4059a",
+      "nombre": "05-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "f6e663c96331f846d6ecbb1db3fa8c26",
+      "nombre": "06-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "85c861d57539d9a1b3e384ca97e751b2",
+      "nombre": "07-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "86842dfd587b4fe31af129b827be5da5",
+      "nombre": "08-lamina.png",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-29-historias-especial": [
+    {
+      "id": "b7fa56db634a081260118a094ebd23f2",
+      "nombre": "01-historia.png",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-30-carrusel-especial-deportes": [
+    {
+      "id": "fe3c37c34d06650c6725d66e57f90742",
+      "nombre": "01-lamina.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "7283b0215e8f19e9abd98be5c816e1f3",
+      "nombre": "02-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "61afd978e4e34efeebd5b159f1e301bc",
+      "nombre": "03-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "db42cf6dc0e9bf84c05f144cc92750a3",
+      "nombre": "04-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "146008f6fcb45769f1bc1e50cd3bce7d",
+      "nombre": "05-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "400d516d8ef08f05e74d1bc9f5faa03f",
+      "nombre": "06-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "59e203eefd97c4b0536e2eef28f76c97",
+      "nombre": "07-lamina.png",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-30-historias-especial": [
+    {
+      "id": "68676d7ab3c323d1fb380eca6b51abe8",
+      "nombre": "01-historia.png",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-31-carrusel-especial-exoticos": [
+    {
+      "id": "27f9495a7c008c51a9d68dc9fdc6e5e9",
+      "nombre": "01-lamina.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "beb0f17d1dba069f06140a440316f1a7",
+      "nombre": "02-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "735df8a69880c89001a6ce35332948d2",
+      "nombre": "03-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "5dd5e8a726869f874bc6642d5f5e9733",
+      "nombre": "04-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "dbbf96b4285c139ed40bb4ba0a84be79",
+      "nombre": "05-lamina.png",
+      "tipo": "imagen"
+    }
+  ],
+  "2026-12-31-historias-especial": [
+    {
+      "id": "26f82606a4425eea86345d8da4573196",
+      "nombre": "01-historia.png",
+      "tipo": "imagen"
+    }
+  ]
 }

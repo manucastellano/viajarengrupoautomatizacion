@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-29-carrusel-especial-mundo",
+  "fecha": "2026-12-29",
+  "hora": "19:00",
+  "formato": "carrusel",
+  "pilar": "educativo",
+  "tema": "Especial 2026: el mundo",
+  "titulo": "El 2026 en el mundo",
+  "texto": "El mundo también eligió 🌍\n\nSegunda parte de nuestro especial: las ciudades que más turistas recibieron, las aerolíneas con más vuelos, el mejor hotel del mundo según los viajeros (¡el segundo está muy cerca nuestro!), las experiencias más valoradas y las giras que más entradas vendieron. Deslizá 👉\n\n¿Cuál te sorprendió más? Dejanos tu comentario.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\n———\nNota de producción (no copiar en Instagram):\nEspecial 2026, parte 2 de 4. Ciudades: es el último ranking de Euromonitor (llegadas de 2025), por eso la lámina lo aclara. Aerolíneas: OAG mide vuelos programados en diciembre de 2026.",
+  "hashtags": [
+    "#viajarengrupo",
+    "#viajesgrupales",
+    "#agenciadeviajes",
+    "#resumen2026",
+    "#tripadvisor",
+    "#porto"
+  ],
+  "version": 1,
+  "estado": "pendiente",
+  "comentario": "",
+  "programa": null,
+  "salida_id": null,
+  "assets": [
+    {
+      "id": "db632164f6c081ded57c008d3d77d044",
+      "nombre": "01-lamina.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "67eb7d02ac4787a0212ea89166d814c4",
+      "nombre": "02-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "2fc5915d393d4e5b6ea0f188398b2f04",
+      "nombre": "03-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "e3f04cb718088d258de469b4342907ff",
+      "nombre": "04-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "fdb03e3dca75144d168da1392ab4059a",
+      "nombre": "05-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "f6e663c96331f846d6ecbb1db3fa8c26",
+      "nombre": "06-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "85c861d57539d9a1b3e384ca97e751b2",
+      "nombre": "07-lamina_ranking.png",
+      "tipo": "imagen"
+    },
+    {
+      "id": "86842dfd587b4fe31af129b827be5da5",
+      "nombre": "08-lamina.png",
+      "tipo": "imagen"
+    }
+  ],
+  "verificacion": null
+}
