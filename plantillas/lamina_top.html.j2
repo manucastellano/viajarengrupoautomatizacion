@@ -1,0 +1,25 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="{{ raiz }}/base.css"><style>
+/* Lámina de ranking para escanear: puesto enorme arriba, nombre y un dato grande abajo, casi sin texto. */
+.lienzo{background:var(--verde)}.capa{background:transparent!important}
+.fondo{position:absolute;inset:0;background:center/cover no-repeat}
+.borroso{filter:blur(38px) brightness(.8);transform:scale(1.15)}
+.encuadre{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);width:100%;display:block}
+.v1{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.15) 22%,rgba(0,0,0,0) 40%,rgba(0,0,0,.25) 58%,rgba(0,0,0,.82) 100%)}
+.puesto{position:absolute;left:70px;top:60px;display:flex;align-items:center;gap:26px;color:#fff}
+.num{font-family:var(--font-display);font-size:230px;line-height:1;color:var(--turquesa);text-shadow:0 6px 30px rgba(0,0,0,.45)}
+.num small{font-size:110px;vertical-align:top;margin-right:4px}
+.chip{font-family:var(--font-texto);font-weight:700;font-size:32px;letter-spacing:.14em;text-transform:uppercase;background:rgba(0,0,0,.45);border:2px solid rgba(255,255,255,.6);border-radius:40px;padding:12px 26px;margin-top:40px}
+.abajo{position:absolute;left:70px;right:70px;bottom:{{ abajo|default(110) }}px;color:#fff}
+h1{font-size:{{ tam|default(116) }}px;line-height:1.02;text-shadow:0 4px 26px rgba(0,0,0,.5);margin:0}
+.lugar{font-family:var(--font-texto);font-weight:600;font-size:32px;letter-spacing:.12em;text-transform:uppercase;opacity:.9;margin-top:14px}
+.dato{display:flex;align-items:baseline;gap:22px;margin-top:34px;padding-top:30px;border-top:4px solid var(--turquesa)}
+.dato b{font-family:var(--font-display);font-weight:400;font-size:{{ tam_dato|default(120) }}px;line-height:1;color:var(--turquesa);white-space:nowrap}
+.dato span{font-family:var(--font-texto);font-weight:600;font-size:40px;line-height:1.25}
+.handle{position:absolute;left:0;right:0;bottom:44px;text-align:center;color:#fff;font-family:var(--font-texto);font-weight:500;font-size:24px;letter-spacing:.06em;opacity:.85}
+</style></head><body><div class="lienzo p{{ ' capa' if capa }}">
+{% if capa %}<div class="v1"></div>{% endif %}{% if foto and not capa %}{% if encuadre %}<div class="fondo borroso" style="background-image:url('{{ foto }}')"></div><img class="encuadre" src="{{ foto }}">{% else %}<div class="fondo" style="background-image:url('{{ foto }}');background-position:{{ pos|default('center') }}"></div>{% endif %}<div class="v1"></div>{% endif %}
+{% if puesto %}<div class="puesto"><div class="num">{% if puesto is number %}<small>#</small>{% endif %}{{ puesto }}</div>{% if chip %}<div class="chip">{{ chip }}</div>{% endif %}</div>{% endif %}
+<div class="abajo"><h1 class="disp">{{ titulo }}</h1>{% if lugar %}<p class="lugar">{{ lugar }}</p>{% endif %}
+{% if dato %}<div class="dato"><b>{{ dato }}</b>{% if dato_txt %}<span>{{ dato_txt|safe }}</span>{% endif %}</div>{% endif %}</div>
+{% if handle %}<div class="handle">@viajar.en.grupo</div>{% endif %}
+</div></body></html>
