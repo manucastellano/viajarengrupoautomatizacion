@@ -1,0 +1,56 @@
+{
+ "id": "2027-01-02-especial-6-experiencias",
+ "fecha": "2027-01-02",
+ "hora": "19:00",
+ "formato": "carrusel",
+ "pilar": "educativo",
+ "programa": null,
+ "salida_id": null,
+ "verificacion": null,
+ "tema": "Especial 2026: Las experiencias más elegidas",
+ "titulo": "Las experiencias más elegidas",
+ "texto": "Las experiencias más elegidas del mundo 🧭\n\nSexta parte de nuestro especial: las excursiones y actividades mejor valoradas por los viajeros en 2026. Deslizá 👉\n\n¿Cuál harías primero? Dejanos tu comentario.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos con licencia libre; créditos y fuentes en la última lámina.\n\n———\nNota de producción: carrusel 6/8 del especial \"El 2026 en viajes\". Va con VIDEOS de Pexels: Manuel los baja y los nombra 6-01.mp4, 6-02.mp4, etc. (uno por lámina, menos el cierre). Se arman con meses/2026-12/videos_especial_v3.py. NO se publica con fotos (pedido de Manuel 28/12). Música: la agrega Manuel a mano.",
+ "hashtags": [
+  "#viajarengrupo",
+  "#viajesgrupales",
+  "#agenciadeviajes",
+  "#resumen2026",
+  "#experiencias",
+  "#porto"
+ ],
+ "assets": [
+  {
+   "id": "397b67f86bb8b1178b160e8deb21d34d",
+   "nombre": "6-01.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "0830b515f2545fc114fa22758ca97193",
+   "nombre": "6-02.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "a8cb5411d35971aff539f92ce27b1348",
+   "nombre": "6-03.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "c916038ab17e9600227479978821b3f1",
+   "nombre": "6-04.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "cbdc05d047bbcabcf7508ba57dded157",
+   "nombre": "6-05.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "08903b1c0af5061a6472b652fe4f9200",
+   "nombre": "6-06.png",
+   "tipo": "imagen"
+  }
+ ],
+ "estado": "cambios",
+ "comentario": "Esperando los videos de Pexels de Manuel. No publicar con fotos.",
+ "version": 1
+}

@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-30-especial-3-ski",
+ "fecha": "2026-12-30",
+ "hora": "13:00",
+ "formato": "carrusel",
+ "pilar": "educativo",
+ "programa": null,
+ "salida_id": null,
+ "verificacion": null,
+ "tema": "Especial 2026: Los centros de ski más elegidos",
+ "titulo": "Los centros de ski más elegidos",
+ "texto": "Los centros de ski y snowboard que marcaron el año ⛷️🏂\n\nTercera parte de nuestro especial: los mejores del mundo según los World Ski Awards y los que más gente movieron en la Argentina. Deslizá 👉\n\n¿Sos de ski o de snowboard? Dejanos tu comentario.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos con licencia libre; créditos y fuentes en la última lámina.\n\n———\nNota de producción: carrusel 3/8 del especial \"El 2026 en viajes\". Va con VIDEOS de Pexels: Manuel los baja y los nombra 3-01.mp4, 3-02.mp4, etc. (uno por lámina, menos el cierre). Se arman con meses/2026-12/videos_especial_v3.py. NO se publica con fotos (pedido de Manuel 28/12). Música: la agrega Manuel a mano.",
+ "hashtags": [
+  "#viajarengrupo",
+  "#viajesgrupales",
+  "#agenciadeviajes",
+  "#resumen2026",
+  "#ski",
+  "#snowboard"
+ ],
+ "assets": [
+  {
+   "id": "baa5a9d984d8a4f5e44c1687c95107fd",
+   "nombre": "3-01.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "99b7c8ccb85fdcbc02be32b85ac4a1a9",
+   "nombre": "3-02.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "aa2cb1b7b7b226398c0270e84acc9fe9",
+   "nombre": "3-03.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "65f0838922b36fbecd2279fa2dfb275c",
+   "nombre": "3-04.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "82036b307f61e8e1f0074f5de4951c45",
+   "nombre": "3-05.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "35c6ca4f2ba45073105be5505650842f",
+   "nombre": "3-06.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "1a756e57e400b406b77aa4df88888ba6",
+   "nombre": "3-07.png",
+   "tipo": "imagen"
+  }
+ ],
+ "estado": "cambios",
+ "comentario": "Esperando los videos de Pexels de Manuel. No publicar con fotos.",
+ "version": 1
+}

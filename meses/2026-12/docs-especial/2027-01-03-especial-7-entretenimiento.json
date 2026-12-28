@@ -1,0 +1,56 @@
+{
+ "id": "2027-01-03-especial-7-entretenimiento",
+ "fecha": "2027-01-03",
+ "hora": "13:00",
+ "formato": "carrusel",
+ "pilar": "educativo",
+ "programa": null,
+ "salida_id": null,
+ "verificacion": null,
+ "tema": "Especial 2026: El deporte y la música que más movieron",
+ "titulo": "El deporte y la música que más movieron",
+ "texto": "El deporte y la música que más gente hicieron viajar ⚽🏁🎶\n\nSéptima parte de nuestro especial: el Mundial con más público de la historia, la temporada récord de la Fórmula 1, los Juegos de Invierno y las giras que más entradas vendieron. Deslizá 👉\n\n¿Viajaste para ver un partido, una carrera o un recital? Dejanos tu comentario.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos con licencia libre; créditos y fuentes en la última lámina.\n\n———\nNota de producción: carrusel 7/8 del especial \"El 2026 en viajes\". Va con VIDEOS de Pexels: Manuel los baja y los nombra 7-01.mp4, 7-02.mp4, etc. (uno por lámina, menos el cierre). Se arman con meses/2026-12/videos_especial_v3.py. NO se publica con fotos (pedido de Manuel 28/12). Música: la agrega Manuel a mano.",
+ "hashtags": [
+  "#viajarengrupo",
+  "#viajesgrupales",
+  "#agenciadeviajes",
+  "#resumen2026",
+  "#turismodeportivo",
+  "#recitales"
+ ],
+ "assets": [
+  {
+   "id": "c84061555b4197593b6fea964257cc4b",
+   "nombre": "7-01.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "b416fc1196e5c9f891b9011f02111724",
+   "nombre": "7-02.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "895754e55086249a994909671468f93e",
+   "nombre": "7-03.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "65d500e8bf4b41c2937f820b0a4ce1f9",
+   "nombre": "7-04.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "ea36168ca5e5ba58baab747d1c7b0ccf",
+   "nombre": "7-05.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "56d926cfd0308bb0696f6db6f6ceeb54",
+   "nombre": "7-06.png",
+   "tipo": "imagen"
+  }
+ ],
+ "estado": "cambios",
+ "comentario": "Esperando los videos de Pexels de Manuel. No publicar con fotos.",
+ "version": 1
+}

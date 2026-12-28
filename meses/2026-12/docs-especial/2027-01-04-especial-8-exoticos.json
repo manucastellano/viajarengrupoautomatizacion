@@ -1,0 +1,66 @@
+{
+ "id": "2027-01-04-especial-8-exoticos",
+ "fecha": "2027-01-04",
+ "hora": "13:00",
+ "formato": "carrusel",
+ "pilar": "educativo",
+ "programa": null,
+ "salida_id": null,
+ "verificacion": null,
+ "tema": "Especial 2026: Los destinos exóticos que más crecen",
+ "titulo": "Los destinos exóticos que más crecen",
+ "texto": "Cada vez nos animamos a ir más lejos 🌏\n\nCerramos nuestro especial con los destinos exóticos que más crecen entre los argentinos: Japón a la cabeza, y Asia y África cada vez más cerca. Deslizá 👉\n\n¿Cuál es el destino lejano que soñás conocer? Dejanos tu comentario y lo pensamos juntos para 2027.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos con licencia libre; créditos y fuentes en la última lámina.\n\n———\nNota de producción: carrusel 8/8 del especial \"El 2026 en viajes\". Va con VIDEOS de Pexels: Manuel los baja y los nombra 8-01.mp4, 8-02.mp4, etc. (uno por lámina, menos el cierre). Se arman con meses/2026-12/videos_especial_v3.py. NO se publica con fotos (pedido de Manuel 28/12). Música: la agrega Manuel a mano.",
+ "hashtags": [
+  "#viajarengrupo",
+  "#viajesgrupales",
+  "#agenciadeviajes",
+  "#resumen2026",
+  "#japon",
+  "#destinosexoticos"
+ ],
+ "assets": [
+  {
+   "id": "c11d755b03644592118e68ca5d7019be",
+   "nombre": "8-01.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "468a0987e7c15c2cb1682f1e7a0f1adc",
+   "nombre": "8-02.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "fa1fe2a58290c8e21e2a974241da9296",
+   "nombre": "8-03.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "fe43fb735091879bb16c955bbf68090d",
+   "nombre": "8-04.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "ea24dd3334a578e5caca4021644235fd",
+   "nombre": "8-05.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "789528b01243ed919a7e9af56977a365",
+   "nombre": "8-06.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "4a5ff3dd6b5bc223d0d6e1a9c10de9ae",
+   "nombre": "8-07.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "3918df6236bf74a7538b83a72b9510c4",
+   "nombre": "8-08.png",
+   "tipo": "imagen"
+  }
+ ],
+ "estado": "cambios",
+ "comentario": "Esperando los videos de Pexels de Manuel. No publicar con fotos.",
+ "version": 1
+}

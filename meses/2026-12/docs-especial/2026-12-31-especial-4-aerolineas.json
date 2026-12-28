@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-31-especial-4-aerolineas",
+ "fecha": "2026-12-31",
+ "hora": "11:00",
+ "formato": "carrusel",
+ "pilar": "educativo",
+ "programa": null,
+ "salida_id": null,
+ "verificacion": null,
+ "tema": "Especial 2026: Las aerolíneas que más volaron",
+ "titulo": "Las aerolíneas que más volaron",
+ "texto": "Las aerolíneas que más volaron ✈️\n\nCuarta parte de nuestro especial: las que más vuelos programaron en el mundo y las que más pasajeros llevaron dentro de la Argentina. Deslizá 👉\n\n¿Con cuál volaste este año? Dejanos tu comentario.\n\n¡Feliz año nuevo! 🥂\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos con licencia libre; créditos y fuentes en la última lámina.\n\n———\nNota de producción: carrusel 4/8 del especial \"El 2026 en viajes\". Va con VIDEOS de Pexels: Manuel los baja y los nombra 4-01.mp4, 4-02.mp4, etc. (uno por lámina, menos el cierre). Se arman con meses/2026-12/videos_especial_v3.py. NO se publica con fotos (pedido de Manuel 28/12). Música: la agrega Manuel a mano.",
+ "hashtags": [
+  "#viajarengrupo",
+  "#viajesgrupales",
+  "#agenciadeviajes",
+  "#resumen2026",
+  "#aerolineas",
+  "#aviones"
+ ],
+ "assets": [
+  {
+   "id": "4ac7aa9702480fd106245d37879359e5",
+   "nombre": "4-01.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "2c9b90425bc5df0a32c5b7a27e5589ac",
+   "nombre": "4-02.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "3ffe6bd9b7ffc2c673fafa47c74cda2b",
+   "nombre": "4-03.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "18466d4a8c27a6999b8291972ab784fa",
+   "nombre": "4-04.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "bf4657f905fdaffb2e1903082d572adb",
+   "nombre": "4-05.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "f354c77ad62d503cbc22426cda8351d7",
+   "nombre": "4-06.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "ec38f6faba2ad940998881c184bdc42f",
+   "nombre": "4-07.png",
+   "tipo": "imagen"
+  }
+ ],
+ "estado": "cambios",
+ "comentario": "Esperando los videos de Pexels de Manuel. No publicar con fotos.",
+ "version": 1
+}

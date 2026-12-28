@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-29-especial-2-mundo",
+ "fecha": "2026-12-29",
+ "hora": "13:00",
+ "formato": "carrusel",
+ "pilar": "educativo",
+ "programa": null,
+ "salida_id": null,
+ "verificacion": null,
+ "tema": "Especial 2026: Las ciudades más visitadas del mundo",
+ "titulo": "Las ciudades más visitadas del mundo",
+ "texto": "Las ciudades que más turistas recibieron 🌍\n\nSegunda parte de nuestro especial: el ranking de las ciudades más visitadas del mundo. Asia se lleva el podio. Deslizá 👉\n\n¿Cuál ya conocés y cuál tenés pendiente? Dejanos tu comentario.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos con licencia libre; créditos y fuentes en la última lámina.\n\n———\nNota de producción: carrusel 2/8 del especial \"El 2026 en viajes\". Va con VIDEOS de Pexels: Manuel los baja y los nombra 2-01.mp4, 2-02.mp4, etc. (uno por lámina, menos el cierre). Se arman con meses/2026-12/videos_especial_v3.py. NO se publica con fotos (pedido de Manuel 28/12). Música: la agrega Manuel a mano.",
+ "hashtags": [
+  "#viajarengrupo",
+  "#viajesgrupales",
+  "#agenciadeviajes",
+  "#resumen2026",
+  "#bangkok",
+  "#viajaralmundo"
+ ],
+ "assets": [
+  {
+   "id": "8a004e3b79fe04a88af7aa014915cdf4",
+   "nombre": "2-01.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "23536435c5bd6560557b8114419508b2",
+   "nombre": "2-02.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "40a0d73959a8a3077bd4d752926fb7b0",
+   "nombre": "2-03.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "c58d27045a8e263c3ab41d53daab7902",
+   "nombre": "2-04.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "f8689e3c3779b74fdc5a906e9d86a917",
+   "nombre": "2-05.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "9a9563306bc1efcebe587a4a22485e63",
+   "nombre": "2-06.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "752f99cfc90b7936ecd677870930724c",
+   "nombre": "2-07.png",
+   "tipo": "imagen"
+  }
+ ],
+ "estado": "cambios",
+ "comentario": "Esperando los videos de Pexels de Manuel. No publicar con fotos.",
+ "version": 1
+}

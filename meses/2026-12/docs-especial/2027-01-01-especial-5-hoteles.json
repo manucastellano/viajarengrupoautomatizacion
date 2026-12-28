@@ -1,0 +1,61 @@
+{
+ "id": "2027-01-01-especial-5-hoteles",
+ "fecha": "2027-01-01",
+ "hora": "13:00",
+ "formato": "carrusel",
+ "pilar": "educativo",
+ "programa": null,
+ "salida_id": null,
+ "verificacion": null,
+ "tema": "Especial 2026: Los hoteles más elegidos por los viajeros",
+ "titulo": "Los hoteles más elegidos por los viajeros",
+ "texto": "Los hoteles que más eligieron los viajeros 🏨\n\nArrancamos el año con la quinta parte de nuestro especial: los mejores hoteles del mundo según las reseñas de los viajeros. ¡El segundo está muy cerca nuestro! Deslizá 👉\n\n¿En cuál te quedarías? Dejanos tu comentario.\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos con licencia libre; créditos y fuentes en la última lámina.\n\n———\nNota de producción: carrusel 5/8 del especial \"El 2026 en viajes\". Va con VIDEOS de Pexels: Manuel los baja y los nombra 5-01.mp4, 5-02.mp4, etc. (uno por lámina, menos el cierre). Se arman con meses/2026-12/videos_especial_v3.py. NO se publica con fotos (pedido de Manuel 28/12). Música: la agrega Manuel a mano.",
+ "hashtags": [
+  "#viajarengrupo",
+  "#viajesgrupales",
+  "#agenciadeviajes",
+  "#resumen2026",
+  "#hoteles",
+  "#tripadvisor"
+ ],
+ "assets": [
+  {
+   "id": "0b4124867b558611eb1e8b6435968a5f",
+   "nombre": "5-01.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "a827247c56bc1add63ce32e1329180f4",
+   "nombre": "5-02.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "d78258a962c9089cb0e017319ee790b7",
+   "nombre": "5-03.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "fde5f80cb6e5d577d1ef80eefb812562",
+   "nombre": "5-04.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "1369f54d171edcde641aba114f05c452",
+   "nombre": "5-05.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "07a02392f314c424022b360fe2581fd7",
+   "nombre": "5-06.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "689f5d8d865e287c94d5c1c2d111be7a",
+   "nombre": "5-07.png",
+   "tipo": "imagen"
+  }
+ ],
+ "estado": "cambios",
+ "comentario": "Esperando los videos de Pexels de Manuel. No publicar con fotos.",
+ "version": 1
+}

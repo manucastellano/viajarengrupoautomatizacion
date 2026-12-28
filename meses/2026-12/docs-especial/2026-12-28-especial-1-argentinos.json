@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-28-especial-1-argentinos",
+ "fecha": "2026-12-28",
+ "hora": "20:00",
+ "formato": "carrusel",
+ "pilar": "educativo",
+ "programa": null,
+ "salida_id": null,
+ "verificacion": null,
+ "tema": "Especial 2026: Los destinos más elegidos por los argentinos",
+ "titulo": "Los destinos más elegidos por los argentinos",
+ "texto": "Así viajamos los argentinos en 2026 ✈️\n\nArrancamos nuestro especial de fin de año: ocho rankings, uno por día, con lo que más eligieron los viajeros. Hoy, los destinos favoritos de los argentinos, afuera y adentro del país, y el que más creció. Deslizá 👉\n\n¿Y vos? Dejanos tu comentario: ¿a dónde viajaste este año?\n\n📲 El WhatsApp de Bettina está en el link de nuestro perfil.\n\nFotos con licencia libre; créditos y fuentes en la última lámina.\n\n———\nNota de producción: carrusel 1/8 del especial \"El 2026 en viajes\". Va con VIDEOS de Pexels: Manuel los baja y los nombra 1-01.mp4, 1-02.mp4, etc. (uno por lámina, menos el cierre). Se arman con meses/2026-12/videos_especial_v3.py. NO se publica con fotos (pedido de Manuel 28/12). Música: la agrega Manuel a mano.",
+ "hashtags": [
+  "#viajarengrupo",
+  "#viajesgrupales",
+  "#agenciadeviajes",
+  "#resumen2026",
+  "#argentinos",
+  "#destinos"
+ ],
+ "assets": [
+  {
+   "id": "ac4d8390f792ee2cf8496b3985facaff",
+   "nombre": "1-01.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "54af4b0ddc50f3586299bb87fd4e9b35",
+   "nombre": "1-02.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "325d063a0829bab10c3070ad5ea6a897",
+   "nombre": "1-03.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "e08b7f810b5635986decf8c454bbb790",
+   "nombre": "1-04.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "6c9e1c8104e2bb1ad57ce8384b4a441c",
+   "nombre": "1-05.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "05be7ff41814a489115016d2c3f1a556",
+   "nombre": "1-06.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "aa5965b311732bc3f97dea23ef183114",
+   "nombre": "1-07.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "83e25c1cfb9ee6a50571d7fc366d499d",
+   "nombre": "1-08.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "099efe30fde7812be7596b49ccdcddf7",
+   "nombre": "1-09.png",
+   "tipo": "imagen"
+  },
+  {
+   "id": "e03915ff166cdab21766e690db92836c",
+   "nombre": "1-10.png",
+   "tipo": "imagen"
+  }
+ ],
+ "estado": "cambios",
+ "comentario": "Esperando los videos de Pexels de Manuel. No publicar con fotos.",
+ "version": 1
+}
