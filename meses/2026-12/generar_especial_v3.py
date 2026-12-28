@@ -18,6 +18,9 @@ FUENTES = json.loads((MES / "fuentes-nuevas.json").read_text(encoding="utf-8"))
 HT = ["#viajarengrupo", "#viajesgrupales", "#agenciadeviajes", "#resumen2026"]
 CONTACTO = "📲 El WhatsApp de Bettina está en el link de nuestro perfil."
 PIE = "Fotos con licencia libre; créditos y fuentes en la última lámina."
+PIE_VIDEO = "Videos de Pexels; fuentes en la última lámina."
+# Secciones que ya tienen los videos de Pexels de Manuel montados (meses/2026-12/videos_especial_v3.py).
+CON_VIDEO = {"2026-12-28-especial-1-argentinos"}
 
 
 def f(n):
@@ -54,7 +57,7 @@ seccion("2026-12-28-especial-1-argentinos", "dic", "2026-12-28", "20:00", "Los d
     lam("floripa", "Florianópolis", "N.º 5 en el exterior."),
     lam("puertomadero", "Buenos Aires", "N.º 1 dentro del país:<br>32% de los pasajeros de cabotaje.", pos="62% center"),
     lam("llaollao", "Bariloche", "N.º 2 dentro del país.<br>Le siguen Iguazú, Córdoba y Mendoza.", pos="30% center"),
-    lam("saona", "Bayahíbe", "El que más creció: +140%.<br>En la foto, la Isla Saona.", sub="(República Dominicana)", pos="100% center"),
+    lam("saona", "Bayahíbe", "El que más creció en reservas:<br>+140%.", sub="(República Dominicana)", pos="100% center"),
     cierre("¿A dónde viajaste en 2026?", "Contanos en los comentarios.<br>Mañana: las ciudades más visitadas del mundo.",
            "Almundo, balance 2026 de vuelos (ventas de 2026 frente a 2025)."),
 ], "Así viajamos los argentinos en 2026 ✈️\n\n"
@@ -193,7 +196,9 @@ def datos_render(pid):
     for d in SECCIONES[pid]["laminas"]:
         d = dict(d)
         if "_fuentes" in d:
-            d["creditos"] = ["<b>Fuentes</b><br>" + d.pop("_fuentes"), "<b>Fotos</b><br>" + creditos(pid) + d.pop("_extra")]
+            fuentes, extra = d.pop("_fuentes"), d.pop("_extra")
+            medios = "<b>Videos</b><br>Pexels." if pid in CON_VIDEO else "<b>Fotos</b><br>" + creditos(pid) + extra
+            d["creditos"] = ["<b>Fuentes</b><br>" + fuentes, medios]
         d = {k: (v.as_uri() if isinstance(v, Path) else v) for k, v in d.items() if not k.startswith("_")}
         out.append(d)
     return out
@@ -201,7 +206,7 @@ def datos_render(pid):
 
 def caption(pid):
     s = SECCIONES[pid]
-    return s["texto"] + "\n\n" + CONTACTO + "\n\n" + PIE
+    return s["texto"] + "\n\n" + CONTACTO + "\n\n" + (PIE_VIDEO if pid in CON_VIDEO else PIE)
 
 
 if __name__ == "__main__":
