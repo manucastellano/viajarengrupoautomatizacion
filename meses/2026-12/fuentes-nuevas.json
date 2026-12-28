@@ -218,5 +218,120 @@
     "autor": "ProtoplasmaKid",
     "licencia": "CC BY 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Vista_aérea_nocturna_del_Estadio_Azteca.jpg"
+  },
+  "madrid": {
+    "autor": "Carlos Delgado",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gran_Vía_-_01.jpg"
+  },
+  "puntacana": {
+    "autor": "Mustang Joe",
+    "licencia": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bávaro_Sunrise,_Dominican_Republic.jpg"
+  },
+  "miami": {
+    "autor": "Marc Averette",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Downtown_Miami_aerial_2008.jpg"
+  },
+  "floripa": {
+    "autor": "TheHvalros",
+    "licencia": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Florianopolis_LagoaDaConceicao_South.jpg"
+  },
+  "hongkong": {
+    "autor": "Benh LIEU SONG",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Harbour_Night_2019-06-11.jpg"
+  },
+  "londres": {
+    "autor": "Diliff",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:London_Skyline_from_Waterloo_Bridge,_London,_UK_-_Diliff.jpg"
+  },
+  "macao": {
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vistas_de_Macao,_2013-08-08,_DD_02.jpg"
+  },
+  "estambul": {
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cuerno_de_Oro,_Estambul,_Turquía,_2024-09-28,_DD_141-143_HDR.jpg"
+  },
+  "united": {
+    "autor": "Anna Zvereva",
+    "licencia": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:United_Airlines,_N69063,_Boeing_767-424_ER_(49597633137).jpg"
+  },
+  "jetsmart": {
+    "autor": "Mike Burdett",
+    "licencia": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:F-WWDX_Airbus_A320-271N_@_Toulouse.jpg"
+  },
+  "cairo": {
+    "autor": "Joo925",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cairo_Nile_2016.jpg"
+  },
+  "laax": {
+    "autor": "qwesy qwesy",
+    "licencia": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Skigebiet_Laax_-_panoramio.jpg"
+  },
+  "lenas": {
+    "autor": "Calamarcito",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Las_Leñas_Nevado.jpg"
+  },
+  "castor": {
+    "autor": "Fredlyfish4",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Martial_Mountains_1.JPG"
+  },
+  "bandung": {
+    "autor": "Afrogindahood",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bandung_viewed_from_Pagerwangi,_Lembang.jpg"
+  },
+  "livigno": {
+    "autor": "Sjaak Kempe",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:20180620_08_Livigno_-_Lago_di_Livigno_(42999035982).jpg"
+  },
+  "sisters": {
+    "autor": "Michael Thompson",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:South_Sister_Morning_Light_(42339688).jpeg"
+  },
+  "miyajima": {
+    "autor": "Lianguanlun",
+    "licencia": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Itsukushima_Shrine_great_torii_in_mist_Miyajima.jpg"
+  },
+  "sagrada": {
+    "autor": "Euku",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Barcelona,_Sagrada_Familia_by_night,_2015.jpg"
+  },
+  "silfra": {
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cañón_Silfra,_Parque_Nacional_de_Þingvellir,_Suðurland,_Islandia,_2014-08-16,_DD_056.JPG"
+  },
+  "concierto": {
+    "autor": "Paolo Ascioti / Color Fest",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Color_Fest_2025,_palco_principale_di_notte.jpg"
+  },
+  "latam": {
+    "autor": "DiscoA340",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:LATAM_Boeing_787_at_CDG.jpg"
+  },
+  "johannesburgo": {
+    "autor": "Khaanya96",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Johannesburg_skyline.jpg"
   }
 }

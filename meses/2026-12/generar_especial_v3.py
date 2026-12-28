@@ -1,0 +1,222 @@
+"""Especial «El 2026 en viajes», versión 3 (28/12): 8 secciones, un carrusel por día del 28/12 al 04/01.
+
+Pedido de Manuel: cada sección es un ranking propio. Foto a pantalla completa, un ganador por lámina,
+fuentes y créditos en la última. Datos: los mismos verificados el 27/12 (ver generar_especial_2026.py).
+Uso: .venv/bin/python meses/2026-12/generar_especial_v3.py [ids...]
+"""
+import json
+import sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(RAIZ))
+from veg.render import render_png  # noqa: E402
+
+MES = RAIZ / "meses" / "2026-12"
+STOCK = RAIZ / "material" / "stock" / "2026-12"
+FUENTES = json.loads((MES / "fuentes-nuevas.json").read_text(encoding="utf-8"))
+HT = ["#viajarengrupo", "#viajesgrupales", "#agenciadeviajes", "#resumen2026"]
+CONTACTO = "📲 El WhatsApp de Bettina está en el link de nuestro perfil."
+PIE = "Fotos con licencia libre; créditos y fuentes en la última lámina."
+
+
+def f(n):
+    return STOCK / f"{n}.jpg"
+
+
+def portada(foto, titulo, n, bajada="Deslizá y mirá el ranking", **kw):
+    return {"foto": f(foto), "titulo": titulo, "sub": f"(especial 2026 · {n}/8)", "bajada": bajada,
+            "handle": True, "_foto": foto, **kw}
+
+
+def lam(foto, titulo, bajada, **kw):
+    return {"foto": f(foto), "titulo": titulo, "bajada": bajada, "_foto": foto, **kw}
+
+
+def cierre(titulo, pregunta, fuentes, extra=""):
+    return {"titulo": titulo, "pregunta": pregunta, "handle": True, "_fuentes": fuentes, "_extra": extra}
+
+
+SECCIONES = {}
+
+
+def seccion(pid, tablero, fecha, hora, titulo, laminas, texto, tags):
+    SECCIONES[pid] = {"tablero": tablero, "fecha": fecha, "hora": hora, "titulo": titulo,
+                      "laminas": laminas, "texto": texto, "hashtags": HT + tags}
+
+
+seccion("2026-12-28-especial-1-argentinos", "dic", "2026-12-28", "20:00", "Los destinos más elegidos por los argentinos", [
+    portada("rio", "Los destinos que más eligieron los argentinos", 1, tam=104),
+    lam("copacabana", "Río de Janeiro", "N.º 1 en el exterior.<br>Casi 12 de cada 100 pasajeros."),
+    lam("madrid", "Madrid", "N.º 2 en el exterior:<br>9 de cada 100 pasajeros."),
+    lam("puntacana", "Punta Cana", "N.º 3 en el exterior."),
+    lam("miami", "Miami", "N.º 4 en el exterior."),
+    lam("floripa", "Florianópolis", "N.º 5 en el exterior."),
+    lam("puertomadero", "Buenos Aires", "N.º 1 dentro del país:<br>32% de los pasajeros de cabotaje.", pos="62% center"),
+    lam("llaollao", "Bariloche", "N.º 2 dentro del país.<br>Le siguen Iguazú, Córdoba y Mendoza.", pos="30% center"),
+    lam("saona", "Bayahíbe", "El que más creció: +140%.<br>En la foto, la Isla Saona.", sub="(República Dominicana)", pos="100% center"),
+    cierre("¿A dónde viajaste en 2026?", "Contanos en los comentarios.<br>Mañana: las ciudades más visitadas del mundo.",
+           "Almundo, balance 2026 de vuelos (ventas de 2026 frente a 2025)."),
+], "Así viajamos los argentinos en 2026 ✈️\n\n"
+   "Arrancamos nuestro especial de fin de año: ocho rankings, uno por día, con lo que más eligieron los viajeros. "
+   "Hoy, los destinos favoritos de los argentinos, afuera y adentro del país, y el que más creció. Deslizá 👉\n\n"
+   "¿Y vos? Dejanos tu comentario: ¿a dónde viajaste este año?", ["#argentinos", "#destinos"])
+
+seccion("2026-12-29-especial-2-mundo", "dic", "2026-12-29", "13:00", "Las ciudades más visitadas del mundo", [
+    portada("watarun", "Las ciudades más visitadas del mundo", 2, pos="35% center"),
+    lam("bangkok_noche", "Bangkok", "N.º 1 del mundo:<br>30,3 millones de turistas.", encuadre=True),
+    lam("hongkong", "Hong Kong", "N.º 2 del mundo."),
+    lam("londres", "Londres", "N.º 3 del mundo."),
+    lam("macao", "Macao", "N.º 4 del mundo."),
+    lam("estambul", "Estambul", "N.º 5 del mundo."),
+    cierre("¿Cuál conocés?", "Contanos en los comentarios.<br>Mañana: los centros de ski más elegidos.",
+           "Euromonitor, último ranking publicado (llegadas internacionales de 2025)."),
+], "Las ciudades que más turistas recibieron 🌍\n\n"
+   "Segunda parte de nuestro especial: el ranking de las ciudades más visitadas del mundo. Asia se lleva el podio. "
+   "Deslizá 👉\n\n¿Cuál ya conocés y cuál tenés pendiente? Dejanos tu comentario.", ["#bangkok", "#viajaralmundo"])
+
+seccion("2026-12-30-especial-3-ski", "dic", "2026-12-30", "13:00", "Los centros de ski más elegidos", [
+    portada("valthorens", "Los centros de ski y snowboard del año", 3, tam=104, pos="30% center"),
+    lam("valthorens", "Val Thorens", "Mejor centro de ski del mundo,<br>por 11.ª vez.", sub="(Francia)", pos="65% center"),
+    lam("laax", "LAAX", "Mejor centro de freestyle<br>y snowboard del mundo.", sub="(Suiza)"),
+    lam("catedral", "Cerro Catedral", "El centro de ski más convocante<br>de la Argentina.", sub="(Bariloche)", pos="40% center"),
+    lam("castor", "Cerro Castor", "24% más de visitantes en el arranque.<br>En la foto, los montes Martial (Ushuaia)."),
+    lam("lenas", "Las Leñas", "Unos 2.000 visitantes por día<br>el fin de semana del 9 de julio.", sub="(Mendoza)"),
+    cierre("¿Ski o snowboard?", "Contanos en los comentarios.<br>Mañana: las aerolíneas que más volaron.",
+           "World Ski Awards 2026. Prensa argentina sobre la temporada de invierno 2026."),
+], "Los centros de ski y snowboard que marcaron el año ⛷️🏂\n\n"
+   "Tercera parte de nuestro especial: los mejores del mundo según los World Ski Awards y los que más gente "
+   "movieron en la Argentina. Deslizá 👉\n\n¿Sos de ski o de snowboard? Dejanos tu comentario.", ["#ski", "#snowboard"])
+
+seccion("2026-12-31-especial-4-aerolineas", "dic", "2026-12-31", "11:00", "Las aerolíneas que más volaron", [
+    portada("aerolineas", "Las aerolíneas que más volaron", 4, encuadre=True, tam=110),
+    lam("avion_aa", "American Airlines", "N.º 1 del mundo:<br>198.917 vuelos en diciembre.", tam=108, pos="60% center"),
+    lam("united", "United Airlines", "N.º 2 del mundo:<br>156.014 vuelos en diciembre.", tam=108, encuadre=True),
+    lam("latam", "LATAM", "9.ª del mundo: la única<br>latinoamericana del top 10.", encuadre=True),
+    lam("aerolineas", "Aerolíneas Argentinas", "N.º 1 en el país: 69 de cada 100<br>pasajeros de cabotaje en noviembre.", encuadre=True, tam=104),
+    lam("jetsmart", "JetSMART", "N.º 2 en el país: 29 de cada 100<br>pasajeros de cabotaje.", encuadre=True),
+    cierre("¿Con cuál volaste este año?", "Contanos en los comentarios.<br>¡Feliz año nuevo! 🥂",
+           "OAG, vuelos programados en diciembre de 2026. ANAC, noviembre de 2026 (vía Aviación News)."),
+], "Las aerolíneas que más volaron ✈️\n\n"
+   "Cuarta parte de nuestro especial: las que más vuelos programaron en el mundo y las que más pasajeros "
+   "llevaron dentro de la Argentina. Deslizá 👉\n\n¿Con cuál volaste este año? Dejanos tu comentario.\n\n"
+   "¡Feliz año nuevo! 🥂", ["#aerolineas", "#aviones"])
+
+seccion("2027-01-01-especial-5-hoteles", "ene", "2027-01-01", "13:00", "Los hoteles más elegidos por los viajeros", [
+    portada("livigno", "Los hoteles más elegidos por los viajeros", 5, tam=104),
+    lam("bandung", "G.H. Universal Hotel", "N.º 1 del mundo.<br>En la foto, Bandung (Indonesia).", tam=100, encuadre=True),
+    lam("gramado", "Colline de France", "N.º 2 del mundo y el mejor de Latinoamérica.<br>En la foto, Gramado (Brasil).", tam=104, pos="45% center"),
+    lam("livigno", "Sporting Family", "N.º 3 del mundo.<br>En la foto, Livigno (Italia).", tam=104),
+    lam("londres", "Royal Lancaster", "N.º 4 del mundo.<br>En la foto, Londres.", tam=104),
+    lam("sisters", "FivePine Lodge", "N.º 5 del mundo.<br>En la foto, Oregon (Estados Unidos).", tam=104),
+    cierre("¿En cuál te quedarías?", "Contanos en los comentarios.<br>Mañana: las experiencias más elegidas.",
+           "Tripadvisor Travelers' Choice 2026 (reseñas de 2025)."),
+], "Los hoteles que más eligieron los viajeros 🏨\n\n"
+   "Arrancamos el año con la quinta parte de nuestro especial: los mejores hoteles del mundo según las reseñas "
+   "de los viajeros. ¡El segundo está muy cerca nuestro! Deslizá 👉\n\n¿En cuál te quedarías? Dejanos tu comentario.",
+   ["#hoteles", "#tripadvisor"])
+
+seccion("2027-01-02-especial-6-experiencias", "ene", "2027-01-02", "19:00", "Las experiencias más elegidas", [
+    portada("porto", "Las experiencias más elegidas", 6, tam=110, pos="30% center"),
+    lam("porto", "Porto", "N.º 1 del mundo:<br>The Unvanquished Tour.", pos="70% center"),
+    lam("miyajima", "Miyajima", "N.º 2 del mundo:<br>Hiroshima y Miyajima en un día.", sub="(Japón)"),
+    lam("sagrada", "Barcelona", "N.º 3 del mundo: Barcelona en un día,<br>con la Sagrada Familia y el Park Güell."),
+    lam("silfra", "Silfra", "La n.º 1 «una vez en la vida»: snorkel<br>entre dos placas tectónicas.", sub="(Islandia)"),
+    cierre("¿Cuál harías?", "Contanos en los comentarios.<br>Mañana: el deporte y la música que más nos movieron.",
+           "Tripadvisor Travelers' Choice 2026, experiencias."),
+], "Las experiencias más elegidas del mundo 🧭\n\n"
+   "Sexta parte de nuestro especial: las excursiones y actividades mejor valoradas por los viajeros en 2026. "
+   "Deslizá 👉\n\n¿Cuál harías primero? Dejanos tu comentario.", ["#experiencias", "#porto"])
+
+seccion("2027-01-03-especial-7-entretenimiento", "ene", "2027-01-03", "13:00", "El deporte y la música que más movieron", [
+    portada("azteca", "Viajar para alentar", 7, bajada="El deporte y la música que más gente movieron", pos="88% center"),
+    lam("metlife", "Mundial 2026", "Récord: 6.810.966 espectadores.<br>La final, acá: 80.663 personas.", pos="40% center"),
+    lam("haas", "Fórmula 1", "Récord: 7,2 millones de espectadores.<br>Silverstone, el GP con más público.", pos="42% center"),
+    lam("cortina", "Milano Cortina 2026", "1,3 millones de entradas.<br>El 63% del público llegó del exterior.", tam=104, pos="30% center"),
+    lam("concierto", "Las giras del año", "BTS, Bruno Mars, The Weeknd,<br>Bad Bunny y Harry Styles."),
+    cierre("¿A qué viajarías?", "¿Un partido, una carrera o un recital?<br>Mañana: los destinos exóticos que más crecen.",
+           "FIFA. Fórmula 1, balance de la temporada 2026. olympics.com. Pollstar, giras de noviembre de 2025 "
+           "a noviembre de 2026 (vía AP).", " La foto del recital es del Color Fest 2025 (Italia), a modo ilustrativo."),
+], "El deporte y la música que más gente hicieron viajar ⚽🏁🎶\n\n"
+   "Séptima parte de nuestro especial: el Mundial con más público de la historia, la temporada récord de la "
+   "Fórmula 1, los Juegos de Invierno y las giras que más entradas vendieron. Deslizá 👉\n\n"
+   "¿Viajaste para ver un partido, una carrera o un recital? Dejanos tu comentario.", ["#turismodeportivo", "#recitales"])
+
+seccion("2027-01-04-especial-8-exoticos", "ene", "2027-01-04", "13:00", "Los destinos exóticos que más crecen", [
+    portada("kioto", "Los destinos exóticos que más crecen", 8),
+    lam("tokio", "Japón", "Tokio: +155%. Japón pasó de 1,2%<br>a 2,2% de las reservas.", pos="55% center"),
+    lam("johannesburgo", "Johannesburgo", "El lejano que más creció:<br>+175% de reservas.", encuadre=True),
+    lam("watarun", "Bangkok", "+107% de reservas.", pos="35% center"),
+    lam("cairo", "El Cairo", "+98% de reservas."),
+    lam("seul", "Seúl", "+84% de reservas."),
+    lam("chefchaouen", "Marruecos", "Con Egipto y Sudáfrica,<br>en el radar 2027."),
+    cierre("¿A dónde te animás en 2027?", "Contanos tu destino soñado<br>y lo pensamos juntos.",
+           "GuruWalk, reservas de argentinos. Despegar, primer semestre de 2025 frente a 2024 (último dato publicado). "
+           "Tip Travel, tendencias 2026-2027."),
+], "Cada vez nos animamos a ir más lejos 🌏\n\n"
+   "Cerramos nuestro especial con los destinos exóticos que más crecen entre los argentinos: Japón a la cabeza, "
+   "y Asia y África cada vez más cerca. Deslizá 👉\n\n"
+   "¿Cuál es el destino lejano que soñás conocer? Dejanos tu comentario y lo pensamos juntos para 2027.",
+   ["#japon", "#destinosexoticos"])
+
+
+NOMBRES = {"rio": "Río", "copacabana": "Copacabana", "puertomadero": "Puerto Madero", "llaollao": "Llao Llao",
+           "saona": "Isla Saona", "aerolineas": "Aerolíneas Argentinas", "avion_aa": "American Airlines", "show": "show",
+           "castor": "Montes Martial", "cairo": "El Cairo", "londres": "Londres", "watarun": "Wat Arun", "kioto": "Kioto",
+           "tokio": "Tokio", "chefchaouen": "Chefchaouen", "azteca": "Estadio Azteca", "metlife": "MetLife Stadium",
+           "haas": "Silverstone", "cortina": "Cortina", "gramado": "Gramado", "bandung": "Bandung", "livigno": "Livigno",
+           "sisters": "Oregon", "porto": "Porto", "miyajima": "Miyajima", "sagrada": "Sagrada Familia", "silfra": "Silfra",
+           "bangkok_noche": "Bangkok", "laax": "LAAX", "valthorens": "Val Thorens", "catedral": "Cerro Catedral", "lenas": "Las Leñas",
+           "united": "United", "jetsmart": "JetSMART", "seul": "Seúl", "floripa": "Florianópolis", "madrid": "Madrid",
+           "puntacana": "Punta Cana", "miami": "Miami", "hongkong": "Hong Kong", "macao": "Macao", "estambul": "Estambul",
+           "concierto": "recital", "latam": "LATAM", "johannesburgo": "Johannesburgo"}
+
+
+def creditos(pid):
+    vistos, partes = [], []
+    for d in SECCIONES[pid]["laminas"]:
+        n = d.get("_foto")
+        if n and n not in vistos:
+            vistos.append(n)
+            c = FUENTES[n]
+            partes.append(f"{d['titulo'] if n not in NOMBRES else NOMBRES[n]} — {c['autor']} ({c['licencia']})")
+    return "; ".join(partes) + ". Vía Wikimedia Commons."
+
+
+def faltantes(pid):
+    return sorted({d["_foto"] for d in SECCIONES[pid]["laminas"] if d.get("_foto") and not f(d["_foto"]).exists()}
+                  | {d["_foto"] for d in SECCIONES[pid]["laminas"] if d.get("_foto") and d["_foto"] not in FUENTES})
+
+
+def datos_render(pid):
+    out = []
+    for d in SECCIONES[pid]["laminas"]:
+        d = dict(d)
+        if "_fuentes" in d:
+            d["creditos"] = ["<b>Fuentes</b><br>" + d.pop("_fuentes"), "<b>Fotos</b><br>" + creditos(pid) + d.pop("_extra")]
+        d = {k: (v.as_uri() if isinstance(v, Path) else v) for k, v in d.items() if not k.startswith("_")}
+        out.append(d)
+    return out
+
+
+def caption(pid):
+    s = SECCIONES[pid]
+    return s["texto"] + "\n\n" + CONTACTO + "\n\n" + PIE
+
+
+if __name__ == "__main__":
+    solo = set(sys.argv[1:])
+    for pid in SECCIONES:
+        if solo and pid not in solo:
+            continue
+        falta = faltantes(pid)
+        if falta:
+            print("FALTAN fotos", pid, falta, flush=True)
+            continue
+        carpeta = MES / "piezas" / pid
+        carpeta.mkdir(parents=True, exist_ok=True)
+        for viejo in carpeta.glob("*.png"):
+            viejo.unlink()
+        for i, d in enumerate(datos_render(pid), 1):
+            render_png("lamina_foto", d, carpeta / f"{i:02d}-lamina_foto.png")
+        print("render", pid, flush=True)
