@@ -18,7 +18,7 @@ h1{font-size:{{ tam|default(116) }}px;line-height:1.02;text-shadow:0 3px 18px rg
 .handle{position:absolute;left:0;right:0;bottom:44px;text-align:center;color:#fff;font-family:var(--font-texto);font-weight:500;font-size:24px;letter-spacing:.06em;opacity:.85}
 </style></head><body><div class="lienzo p{{ ' capa' if capa }}">
 {% if capa %}<div class="v1"></div>{% endif %}{% if foto and not capa %}{% if encuadre %}<div class="fondo borroso" style="background-image:url('{{ foto }}')"></div><img class="encuadre" src="{{ foto }}">{% else %}<div class="fondo" style="background-image:url('{{ foto }}');background-position:{{ pos|default('center') }}"></div>{% endif %}<div class="v1"></div>{% endif %}
-{% if puesto %}<div class="puesto"><div class="num">{% if puesto is number %}<small>#</small>{% endif %}{{ puesto }}</div>{% if chip %}<div class="chip">{{ chip }}</div>{% endif %}</div>{% endif %}
+{% if puesto or chip %}<div class="puesto">{% if puesto %}<div class="num">{% if puesto is number %}<small>#</small>{% endif %}{{ puesto }}</div>{% endif %}{% if chip %}<div class="chip">{{ chip }}</div>{% endif %}</div>{% endif %}
 <div class="abajo"><h1 class="disp">{{ titulo }}</h1>{% if lugar %}<p class="lugar">{{ lugar }}</p>{% endif %}
 {% if dato %}<div class="dato"><b>{{ dato }}</b>{% if dato_txt %}<span>{{ dato_txt|safe }}</span>{% endif %}</div>{% endif %}</div>
 {% if handle %}<div class="handle">@viajar.en.grupo</div>{% endif %}

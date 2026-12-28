@@ -20,7 +20,8 @@ CONTACTO = "📲 El WhatsApp de Bettina está en el link de nuestro perfil."
 PIE = "Fotos con licencia libre; créditos y fuentes en la última lámina."
 PIE_VIDEO = "Videos de Pexels; fuentes en la última lámina."
 # Secciones que ya tienen los videos de Pexels de Manuel montados (meses/2026-12/videos_especial_v3.py).
-CON_VIDEO = {"2026-12-28-especial-1-argentinos", "2026-12-29-especial-2-mundo"}
+CON_VIDEO = {"2026-12-28-especial-1-argentinos", "2026-12-29-especial-2-mundo", "2026-12-30-especial-3-ski",
+             "2026-12-31-especial-4-aerolineas"}
 
 
 def f(n):
@@ -90,11 +91,11 @@ seccion("2026-12-29-especial-2-mundo", "dic", "2026-12-29", "13:00", "Las ciudad
 
 seccion("2026-12-30-especial-3-ski", "dic", "2026-12-30", "13:00", "Los centros de ski más elegidos", [
     portada("valthorens", "Los centros de ski y snowboard del año", 3, tam=104, pos="30% center"),
-    lam("valthorens", "Val Thorens", "Mejor centro de ski del mundo,<br>por 11.ª vez.", sub="(Francia)", pos="65% center"),
-    lam("laax", "LAAX", "Mejor centro de freestyle<br>y snowboard del mundo.", sub="(Suiza)"),
-    lam("catedral", "Cerro Catedral", "El centro de ski más convocante<br>de la Argentina.", sub="(Bariloche)", pos="40% center"),
-    lam("castor", "Cerro Castor", "24% más de visitantes en el arranque.<br>En la foto, los montes Martial (Ushuaia)."),
-    lam("lenas", "Las Leñas", "Unos 2.000 visitantes por día<br>el fin de semana del 9 de julio.", sub="(Mendoza)"),
+    top("valthorens", 1, "Del mundo", "Val Thorens", "Francia", "11 veces", "elegido el mejor<br>centro de ski", pos="65% center"),
+    top("laax", 1, "Freestyle y snowboard", "LAAX", "Suiza", dato_txt=""),
+    top("catedral", 1, "En la Argentina", "Cerro Catedral", "Bariloche", dato="", pos="40% center"),
+    top("castor", "", "Temporada 2026", "Cerro Castor", "Ushuaia", "+24%", "de visitantes<br>en el arranque"),
+    top("lenas", "", "Temporada 2026", "Las Leñas", "Mendoza", "2.000", "visitantes por día<br>el finde del 9 de julio"),
     cierre("¿Ski o snowboard?", "Contanos en los comentarios.<br>Mañana: las aerolíneas que más volaron.",
            "World Ski Awards 2026. Prensa argentina sobre la temporada de invierno 2026."),
 ], "Los centros de ski y snowboard que marcaron el año ⛷️🏂\n\n"
@@ -103,11 +104,11 @@ seccion("2026-12-30-especial-3-ski", "dic", "2026-12-30", "13:00", "Los centros 
 
 seccion("2026-12-31-especial-4-aerolineas", "dic", "2026-12-31", "11:00", "Las aerolíneas que más volaron", [
     portada("aerolineas", "Las aerolíneas que más volaron", 4, encuadre=True, tam=110),
-    lam("avion_aa", "American Airlines", "N.º 1 del mundo:<br>198.917 vuelos en diciembre.", tam=108, pos="60% center"),
-    lam("united", "United Airlines", "N.º 2 del mundo:<br>156.014 vuelos en diciembre.", tam=108, encuadre=True),
-    lam("latam", "LATAM", "9.ª del mundo: la única<br>latinoamericana del top 10.", encuadre=True),
-    lam("aerolineas", "Aerolíneas Argentinas", "N.º 1 en el país: 69 de cada 100<br>pasajeros de cabotaje en noviembre.", encuadre=True, tam=104),
-    lam("jetsmart", "JetSMART", "N.º 2 en el país: 29 de cada 100<br>pasajeros de cabotaje.", encuadre=True),
+    top("avion_aa", 1, "Del mundo", "American Airlines", "Estados Unidos", "198.917", "vuelos<br>en diciembre", tam=104, pos="60% center"),
+    top("united", 2, "Del mundo", "United Airlines", "Estados Unidos", "156.014", "vuelos<br>en diciembre", tam=104, encuadre=True),
+    top("latam", 9, "Del mundo", "LATAM", "Latinoamérica", "Top 10", "la única aerolínea<br>latinoamericana", encuadre=True),
+    top("aerolineas", 1, "En el país", "Aerolíneas Argentinas", "", "69%", "de los pasajeros de<br>cabotaje en noviembre", encuadre=True, tam=100),
+    top("jetsmart", 2, "En el país", "JetSMART", "", "29%", "de los pasajeros de<br>cabotaje en noviembre", encuadre=True),
     cierre("¿Con cuál volaste este año?", "Contanos en los comentarios.<br>¡Feliz año nuevo! 🥂",
            "OAG, vuelos programados en diciembre de 2026. ANAC, noviembre de 2026 (vía Aviación News)."),
 ], "Las aerolíneas que más volaron ✈️\n\n"
