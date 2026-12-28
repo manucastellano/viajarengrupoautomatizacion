@@ -20,7 +20,7 @@ CONTACTO = "📲 El WhatsApp de Bettina está en el link de nuestro perfil."
 PIE = "Fotos con licencia libre; créditos y fuentes en la última lámina."
 PIE_VIDEO = "Videos de Pexels; fuentes en la última lámina."
 # Secciones que ya tienen los videos de Pexels de Manuel montados (meses/2026-12/videos_especial_v3.py).
-CON_VIDEO = {"2026-12-28-especial-1-argentinos"}
+CON_VIDEO = {"2026-12-28-especial-1-argentinos", "2026-12-29-especial-2-mundo"}
 
 
 def f(n):
