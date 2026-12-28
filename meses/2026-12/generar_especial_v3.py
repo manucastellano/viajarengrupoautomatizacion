@@ -19,6 +19,9 @@ HT = ["#viajarengrupo", "#viajesgrupales", "#agenciadeviajes", "#resumen2026"]
 CONTACTO = "📲 El WhatsApp de Bettina está en el link de nuestro perfil."
 PIE = "Fotos con licencia libre; créditos y fuentes en la última lámina."
 PIE_VIDEO = "Videos de Pexels; fuentes en la última lámina."
+# Láminas de video hechas con una foto con licencia (paneo), cuando no hay video de Pexels del lugar.
+FOTO_EN_VIDEO = {"2026-12-31-especial-4-aerolineas":
+                 "<br>Aerolíneas Argentinas: foto de Carlos Delgado (CC BY-SA 3.0), vía Wikimedia Commons."}
 # Secciones que ya tienen los videos de Pexels de Manuel montados (meses/2026-12/videos_especial_v3.py).
 CON_VIDEO = {"2026-12-28-especial-1-argentinos", "2026-12-29-especial-2-mundo", "2026-12-30-especial-3-ski",
              "2026-12-31-especial-4-aerolineas"}
@@ -208,7 +211,7 @@ def datos_render(pid):
         d = dict(d)
         if "_fuentes" in d:
             fuentes, extra = d.pop("_fuentes"), d.pop("_extra")
-            medios = "<b>Videos</b><br>Pexels." if pid in CON_VIDEO else "<b>Fotos</b><br>" + creditos(pid) + extra
+            medios = "<b>Videos</b><br>Pexels." + FOTO_EN_VIDEO.get(pid, "") if pid in CON_VIDEO else "<b>Fotos</b><br>" + creditos(pid) + extra
             d["creditos"] = ["<b>Fuentes</b><br>" + fuentes, medios]
         d = {k: (v.as_uri() if isinstance(v, Path) else v) for k, v in d.items() if not k.startswith("_")}
         out.append(d)
@@ -217,7 +220,7 @@ def datos_render(pid):
 
 def caption(pid):
     s = SECCIONES[pid]
-    return s["texto"] + "\n\n" + CONTACTO + "\n\n" + (PIE_VIDEO if pid in CON_VIDEO else PIE)
+    return s["texto"] + "\n\n" + CONTACTO + "\n\n" + ((PIE_VIDEO.replace("Videos de Pexels", "Videos de Pexels y fotos con licencia") if pid in FOTO_EN_VIDEO else PIE_VIDEO) if pid in CON_VIDEO else PIE)
 
 
 if __name__ == "__main__":
