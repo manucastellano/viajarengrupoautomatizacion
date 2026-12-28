@@ -36,6 +36,16 @@ def lam(foto, titulo, bajada, **kw):
     return {"foto": f(foto), "titulo": titulo, "bajada": bajada, "_foto": foto, **kw}
 
 
+def top(foto, puesto, chip, titulo, lugar="", dato="", dato_txt="", **kw):
+    """Lámina de ranking visual (plantilla lamina_top): puesto grande, nombre y un dato. Pedido de Manuel 28/12."""
+    return {"foto": f(foto), "puesto": puesto, "chip": chip, "titulo": titulo, "lugar": lugar, "dato": dato,
+            "dato_txt": dato_txt, "_foto": foto, "_plantilla": "lamina_top", **kw}
+
+
+def plantilla(d):
+    return d.get("_plantilla", "lamina_foto")
+
+
 def cierre(titulo, pregunta, fuentes, extra=""):
     return {"titulo": titulo, "pregunta": pregunta, "handle": True, "_fuentes": fuentes, "_extra": extra}
 
@@ -67,11 +77,11 @@ seccion("2026-12-28-especial-1-argentinos", "dic", "2026-12-28", "20:00", "Los d
 
 seccion("2026-12-29-especial-2-mundo", "dic", "2026-12-29", "13:00", "Las ciudades más visitadas del mundo", [
     portada("watarun", "Las ciudades más visitadas del mundo", 2, pos="35% center"),
-    lam("bangkok_noche", "Bangkok", "N.º 1 del mundo:<br>30,3 millones de turistas.", encuadre=True),
-    lam("hongkong", "Hong Kong", "N.º 2 del mundo."),
-    lam("londres", "Londres", "N.º 3 del mundo."),
-    lam("macao", "Macao", "N.º 4 del mundo."),
-    lam("estambul", "Estambul", "N.º 5 del mundo."),
+    top("bangkok_noche", 1, "Del mundo", "Bangkok", "Tailandia", "30,3 M", "de turistas<br>en un año", encuadre=True),
+    top("hongkong", 2, "Del mundo", "Hong Kong", "China"),
+    top("londres", 3, "Del mundo", "Londres", "Reino Unido"),
+    top("macao", 4, "Del mundo", "Macao", "China"),
+    top("estambul", 5, "Del mundo", "Estambul", "Turquía"),
     cierre("¿Cuál conocés?", "Contanos en los comentarios.<br>Mañana: los centros de ski más elegidos.",
            "Euromonitor, último ranking publicado (llegadas internacionales de 2025)."),
 ], "Las ciudades que más turistas recibieron 🌍\n\n"
@@ -222,6 +232,6 @@ if __name__ == "__main__":
         carpeta.mkdir(parents=True, exist_ok=True)
         for viejo in carpeta.glob("*.png"):
             viejo.unlink()
-        for i, d in enumerate(datos_render(pid), 1):
-            render_png("lamina_foto", d, carpeta / f"{i:02d}-lamina_foto.png")
+        for i, (crudo, d) in enumerate(zip(SECCIONES[pid]["laminas"], datos_render(pid)), 1):
+            render_png(plantilla(crudo), d, carpeta / f"{i:02d}-lamina_foto.png")
         print("render", pid, flush=True)

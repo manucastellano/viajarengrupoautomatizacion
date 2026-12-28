@@ -39,7 +39,7 @@ if __name__ == "__main__":
             continue
         laminas = v3.datos_render(pid)
         destino = v3.MES / "piezas" / pid
-        for i, d in enumerate(laminas, 1):
+        for i, (crudo, d) in enumerate(zip(v3.SECCIONES[pid]["laminas"], laminas), 1):
             if "creditos" in d:
                 continue
             videos = sorted(carpeta.glob(f"{sec}-{i:02d}.*"))
@@ -48,6 +48,6 @@ if __name__ == "__main__":
                 continue
             with tempfile.TemporaryDirectory() as tmp:
                 capa = Path(tmp) / "capa.png"
-                render_png("lamina_foto", {**d, "capa": True}, capa, transparente=True)
+                render_png(v3.plantilla(crudo), {**d, "capa": True}, capa, transparente=True)
                 montar(videos[0], capa, destino / f"{i:02d}-video.mp4")
             print("video", pid, i, flush=True)
