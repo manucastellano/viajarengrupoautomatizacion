@@ -160,6 +160,11 @@ seccion("2027-01-03-especial-7-entretenimiento", "ene", "2027-01-03", "13:00", "
 ], "El deporte y la música que más gente hicieron viajar ⚽🏁🎶\n\n"
    "Séptima parte de nuestro especial: el Mundial con más público de la historia, la temporada récord de la "
    "Fórmula 1, los Juegos de Invierno y las giras que más entradas vendieron. Deslizá 👉\n\n"
+   "⚽ Mundial 2026: 6.810.966 espectadores. Solo la final, en el MetLife "
+   "Stadium, reunió a 80.663 personas.\n"
+   "🏁 Fórmula 1: 7,2 millones de espectadores en la temporada. Los Grandes Premios con más público: "
+   "Silverstone (564.000), Melbourne (484.000) y Madrid (350.000).\n"
+   "⛷️ Milano Cortina 2026: 1,3 millones de entradas vendidas, y el 63% del público llegó del exterior.\n\n"
    "¿Viajaste para ver un partido, una carrera o un recital? Dejanos tu comentario.", ["#turismodeportivo", "#recitales"])
 
 seccion("2027-01-04-especial-8-exoticos", "ene", "2027-01-04", "13:00", "Los destinos exóticos que más crecen", [
