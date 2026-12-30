@@ -21,7 +21,9 @@ PIE = "Fotos con licencia libre; créditos y fuentes en la última lámina."
 PIE_VIDEO = "Videos de Pexels; fuentes en la última lámina."
 # Láminas de video hechas con una foto con licencia (paneo), cuando no hay video de Pexels del lugar.
 FOTO_EN_VIDEO = {"2026-12-31-especial-4-aerolineas":
-                 "<br>Aerolíneas Argentinas: foto de Carlos Delgado (CC BY-SA 3.0), vía Wikimedia Commons."}
+                 "<br>Aerolíneas Argentinas: foto de Carlos Delgado (CC BY-SA 3.0), vía Wikimedia Commons.",
+                 "2027-01-01-especial-5-hoteles":
+                 "<br>Bandung: foto de Afrogindahood (CC BY-SA 4.0), vía Wikimedia Commons."}
 # Secciones que ya tienen los videos de Pexels de Manuel montados (meses/2026-12/videos_especial_v3.py).
 CON_VIDEO = {"2026-12-28-especial-1-argentinos", "2026-12-29-especial-2-mundo", "2026-12-30-especial-3-ski",
              "2026-12-31-especial-4-aerolineas", "2027-01-01-especial-5-hoteles", "2027-01-02-especial-6-experiencias",
