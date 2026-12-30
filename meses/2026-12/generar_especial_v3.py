@@ -133,7 +133,13 @@ seccion("2027-01-01-especial-5-hoteles", "ene", "2027-01-01", "13:00", "Los hote
            "Tripadvisor Travelers' Choice 2026 (reseñas de 2025)."),
 ], "Los hoteles que más eligieron los viajeros 🏨\n\n"
    "Arrancamos el año con la quinta parte de nuestro especial: los mejores hoteles del mundo según las reseñas "
-   "de los viajeros. ¡El segundo está muy cerca nuestro! Deslizá 👉\n\n¿En cuál te quedarías? Dejanos tu comentario.",
+   "de los viajeros. ¡El segundo está muy cerca nuestro! Deslizá 👉\n\n"
+   "🥇 G.H. Universal Hotel, Bandung (Indonesia)\n"
+   "🥈 Colline de France, Gramado (Brasil): además, el mejor de Latinoamérica\n"
+   "🥉 Sporting Family, Livigno (Italia)\n"
+   "4️⃣ Royal Lancaster, Londres (Reino Unido)\n"
+   "5️⃣ FivePine Lodge, Oregon (Estados Unidos)\n\n"
+   "¿En cuál te quedarías? Dejanos tu comentario.",
    ["#hoteles", "#tripadvisor"])
 
 seccion("2027-01-02-especial-6-experiencias", "ene", "2027-01-02", "19:00", "Las experiencias más elegidas", [
@@ -146,7 +152,12 @@ seccion("2027-01-02-especial-6-experiencias", "ene", "2027-01-02", "19:00", "Las
            "Tripadvisor Travelers' Choice 2026, experiencias."),
 ], "Las experiencias más elegidas del mundo 🧭\n\n"
    "Sexta parte de nuestro especial: las excursiones y actividades mejor valoradas por los viajeros en 2026. "
-   "Deslizá 👉\n\n¿Cuál harías primero? Dejanos tu comentario.", ["#experiencias", "#porto"])
+   "Deslizá 👉\n\n"
+   "🥇 Porto (Portugal): The Unvanquished Tour\n"
+   "🥈 Japón: Hiroshima y Miyajima en un día\n"
+   "🥉 Barcelona (España): la ciudad en un día, con la Sagrada Familia y el Park Güell\n"
+   "⭐ La n.º 1 «una vez en la vida»: snorkel en Silfra (Islandia), entre dos placas tectónicas\n\n"
+   "¿Cuál harías primero? Dejanos tu comentario.", ["#experiencias", "#porto"])
 
 seccion("2027-01-03-especial-7-entretenimiento", "ene", "2027-01-03", "13:00", "El deporte y la música que más movieron", [
     portada("azteca", "Viajar para alentar", 7, bajada="El deporte y la música que más gente movieron", pos="88% center"),
