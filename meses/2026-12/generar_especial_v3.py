@@ -24,7 +24,8 @@ FOTO_EN_VIDEO = {"2026-12-31-especial-4-aerolineas":
                  "<br>Aerolíneas Argentinas: foto de Carlos Delgado (CC BY-SA 3.0), vía Wikimedia Commons."}
 # Secciones que ya tienen los videos de Pexels de Manuel montados (meses/2026-12/videos_especial_v3.py).
 CON_VIDEO = {"2026-12-28-especial-1-argentinos", "2026-12-29-especial-2-mundo", "2026-12-30-especial-3-ski",
-             "2026-12-31-especial-4-aerolineas"}
+             "2026-12-31-especial-4-aerolineas", "2027-01-01-especial-5-hoteles", "2027-01-02-especial-6-experiencias",
+             "2027-01-03-especial-7-entretenimiento"}
 
 
 def f(n):
@@ -121,11 +122,11 @@ seccion("2026-12-31-especial-4-aerolineas", "dic", "2026-12-31", "11:00", "Las a
 
 seccion("2027-01-01-especial-5-hoteles", "ene", "2027-01-01", "13:00", "Los hoteles más elegidos por los viajeros", [
     portada("livigno", "Los hoteles más elegidos por los viajeros", 5, tam=104),
-    lam("bandung", "G.H. Universal Hotel", "N.º 1 del mundo.<br>En la foto, Bandung (Indonesia).", tam=100, encuadre=True),
-    lam("gramado", "Colline de France", "N.º 2 del mundo y el mejor de Latinoamérica.<br>En la foto, Gramado (Brasil).", tam=104, pos="45% center"),
-    lam("livigno", "Sporting Family", "N.º 3 del mundo.<br>En la foto, Livigno (Italia).", tam=104),
-    lam("londres", "Royal Lancaster", "N.º 4 del mundo.<br>En la foto, Londres.", tam=104),
-    lam("sisters", "FivePine Lodge", "N.º 5 del mundo.<br>En la foto, Oregon (Estados Unidos).", tam=104),
+    top("bandung", 1, "Del mundo", "G.H. Universal Hotel", "Bandung, Indonesia", tam=100),
+    top("gramado", 2, "Del mundo", "Colline de France", "Gramado, Brasil", "N.º 1", "de Latinoamérica", tam=104),
+    top("livigno", 3, "Del mundo", "Sporting Family", "Livigno, Italia", tam=104),
+    top("londres", 4, "Del mundo", "Royal Lancaster", "Londres, Reino Unido", tam=104),
+    top("sisters", 5, "Del mundo", "FivePine Lodge", "Oregon, Estados Unidos", tam=104),
     cierre("¿En cuál te quedarías?", "Contanos en los comentarios.<br>Mañana: las experiencias más elegidas.",
            "Tripadvisor Travelers' Choice 2026 (reseñas de 2025)."),
 ], "Los hoteles que más eligieron los viajeros 🏨\n\n"
@@ -135,10 +136,10 @@ seccion("2027-01-01-especial-5-hoteles", "ene", "2027-01-01", "13:00", "Los hote
 
 seccion("2027-01-02-especial-6-experiencias", "ene", "2027-01-02", "19:00", "Las experiencias más elegidas", [
     portada("porto", "Las experiencias más elegidas", 6, tam=110, pos="30% center"),
-    lam("porto", "Porto", "N.º 1 del mundo:<br>The Unvanquished Tour.", pos="70% center"),
-    lam("miyajima", "Miyajima", "N.º 2 del mundo:<br>Hiroshima y Miyajima en un día.", sub="(Japón)"),
-    lam("sagrada", "Barcelona", "N.º 3 del mundo: Barcelona en un día,<br>con la Sagrada Familia y el Park Güell."),
-    lam("silfra", "Silfra", "La n.º 1 «una vez en la vida»: snorkel<br>entre dos placas tectónicas.", sub="(Islandia)"),
+    top("porto", 1, "Del mundo", "Porto", "Portugal · The Unvanquished Tour"),
+    top("miyajima", 2, "Del mundo", "Miyajima", "Japón · Un día con Hiroshima"),
+    top("sagrada", 3, "Del mundo", "Barcelona", "España · Sagrada Familia y Park Güell"),
+    top("silfra", 1, "Una vez en la vida", "Silfra", "Islandia · Snorkel entre dos placas tectónicas"),
     cierre("¿Cuál harías?", "Contanos en los comentarios.<br>Mañana: el deporte y la música que más nos movieron.",
            "Tripadvisor Travelers' Choice 2026, experiencias."),
 ], "Las experiencias más elegidas del mundo 🧭\n\n"
@@ -147,13 +148,13 @@ seccion("2027-01-02-especial-6-experiencias", "ene", "2027-01-02", "19:00", "Las
 
 seccion("2027-01-03-especial-7-entretenimiento", "ene", "2027-01-03", "13:00", "El deporte y la música que más movieron", [
     portada("azteca", "Viajar para alentar", 7, bajada="El deporte y la música que más gente movieron", pos="88% center"),
-    lam("metlife", "Mundial 2026", "Récord: 6.810.966 espectadores.<br>La final, acá: 80.663 personas.", pos="40% center"),
-    lam("haas", "Fórmula 1", "Récord: 7,2 millones de espectadores.<br>Silverstone, el GP con más público.", pos="42% center"),
-    lam("cortina", "Milano Cortina 2026", "1,3 millones de entradas.<br>El 63% del público llegó del exterior.", tam=104, pos="30% center"),
-    lam("concierto", "Las giras del año", "BTS, Bruno Mars, The Weeknd,<br>Bad Bunny y Harry Styles."),
+    top("metlife", "", "Récord de público", "Mundial 2026", "", "6,8 M", "de espectadores"),
+    top("haas", "", "Temporada récord", "Fórmula 1", "", "7,2 M", "de espectadores"),
+    top("cortina", "", "Juegos de Invierno", "Milano Cortina 2026", "Italia", "63%", "del público llegó<br>del exterior", tam=100),
+    top("concierto", "", "Las giras del año", "Recitales", "BTS · Bruno Mars · The Weeknd · Bad Bunny · Harry Styles"),
     cierre("¿A qué viajarías?", "¿Un partido, una carrera o un recital?<br>Mañana: los destinos exóticos que más crecen.",
            "FIFA. Fórmula 1, balance de la temporada 2026. olympics.com. Pollstar, giras de noviembre de 2025 "
-           "a noviembre de 2026 (vía AP).", " La foto del recital es del Color Fest 2025 (Italia), a modo ilustrativo."),
+           "a noviembre de 2026 (vía AP). Videos ilustrativos.", " La foto del recital es del Color Fest 2025 (Italia), a modo ilustrativo."),
 ], "El deporte y la música que más gente hicieron viajar ⚽🏁🎶\n\n"
    "Séptima parte de nuestro especial: el Mundial con más público de la historia, la temporada récord de la "
    "Fórmula 1, los Juegos de Invierno y las giras que más entradas vendieron. Deslizá 👉\n\n"
