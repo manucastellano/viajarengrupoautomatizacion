@@ -98,7 +98,7 @@ pieza("norte", "2027-01-04-carrusel-norte-regiones", "2027-01-04", "19:00", "El 
     top("bilbao", 4, "País Vasco", "Bilbao", "El Guggenheim, la costa y los pintxos"),
     top(None, 5, "Navarra", "Pamplona", "Sus plazas y su casco antiguo"),
     top("rioja", 6, "La Rioja", "Viñedos", "Bodegas con degustación"),
-    cierre("¿Querés saber más?", "Sumate a nuestro webinar informativo.<br>Comentá NORTE y te pasamos el link.",
+    cierre("¿Querés saber más?", "Sumate a nuestro webinar informativo de enero.<br>Comentá NORTE y te avisamos la fecha.",
            "Salida Norte de España con los 5 sentidos, de Viajar en Grupo (Leg. 19725)."),
 ], ["costa del País Vasco o San Juan de Gaztelugatxe (portada)", "Santiago de Compostela, la catedral",
     "Picos de Europa o lagos de Covadonga", "Santillana del Mar o un pueblo de piedra de Cantabria",
@@ -113,10 +113,11 @@ pieza("norte", "2027-01-04-carrusel-norte-regiones", "2027-01-04", "19:00", "El 
    "6️⃣ La Rioja: viñedos y bodegas con degustación\n\n"
    "Salimos el 24 de mayo y volvemos el 10 de junio de 2027, y viajo con ustedes. USD 9.680 final por persona, "
    "sin sorpresas (Viajar en Grupo, Leg. 19725).\n\n"
-   "¿Querés saber más? Sumate a nuestro webinar informativo: comentá NORTE y te pasamos el link.",
+   "¿Querés saber más? En enero hacemos un webinar informativo sobre el viaje: comentá NORTE y te avisamos la fecha.",
    NORTE + ["#viajaraespaña", "#galicia", "#paisvasco"], tipo="grupal", programa="espana",
    nota="Precio USD 9.680 final confirmado por Manuel el 23/12/2026 (vale 15 días: hasta el 07/01/2027). Si se "
-   "reprograma después del 07/01, volver a confirmarlo antes de publicar.")
+   "reprograma después del 07/01, volver a confirmarlo antes de publicar. Webinar: fecha tentativa 22/01/2027 "
+   "(Manuel, 02/01), sin confirmar: la fecha no se publica hasta que Manuel la confirme.")
 
 pieza("concha", "2027-01-06-carrusel-concha", "2027-01-06", "19:00", "¿Por qué una concha?", [
     portada("santiago", "¿Por qué la concha es el símbolo del Camino?", tam=104),
