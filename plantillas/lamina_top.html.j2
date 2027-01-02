@@ -16,10 +16,12 @@ h1{font-size:{{ tam|default(116) }}px;line-height:1.02;text-shadow:0 3px 18px rg
 .dato b{font-family:var(--font-display);font-weight:400;font-size:{{ tam_dato|default(120) }}px;line-height:1;color:var(--turquesa);white-space:nowrap;text-shadow:0 0 3px rgba(0,0,0,.5),0 3px 18px rgba(0,0,0,.8)}
 .dato span{font-family:var(--font-texto);font-weight:700;font-size:40px;line-height:1.25;text-shadow:0 2px 12px rgba(0,0,0,.8)}
 .handle{position:absolute;left:0;right:0;bottom:44px;text-align:center;color:#fff;font-family:var(--font-texto);font-weight:500;font-size:24px;letter-spacing:.06em;opacity:.85}
-</style></head><body><div class="lienzo p{{ ' capa' if capa }}">
+.cinta{position:absolute;left:0;right:0;top:0;height:26px}.insignia{display:inline-block;font-family:var(--font-texto);font-weight:700;font-size:26px;letter-spacing:.16em;text-transform:uppercase;color:#fff;border:2px solid rgba(255,255,255,.75);border-radius:40px;padding:10px 24px;margin-bottom:34px;text-shadow:0 2px 10px rgba(0,0,0,.6)}.logo{position:absolute;right:56px;bottom:40px;width:130px;height:130px}.letra{position:absolute;left:90px;right:90px;bottom:84px;text-align:center;font-family:var(--font-texto);font-size:21px;letter-spacing:.04em;opacity:.85}
+</style></head><body><div{% if fondo %} style="background:{{ fondo }}{% if claro %};color:var(--verde){% endif %}"{% endif %} class="lienzo p{{ ' capa' if capa }}">
 {% if capa %}<div class="v1"></div>{% endif %}{% if foto and not capa %}{% if encuadre %}<div class="fondo borroso" style="background-image:url('{{ foto }}')"></div><img class="encuadre" src="{{ foto }}">{% else %}<div class="fondo" style="background-image:url('{{ foto }}');background-position:{{ pos|default('center') }}"></div>{% endif %}<div class="v1"></div>{% endif %}
 {% if puesto or chip %}<div class="puesto">{% if puesto %}<div class="num">{% if puesto is number %}<small>#</small>{% endif %}{{ puesto }}</div>{% endif %}{% if chip %}<div class="chip">{{ chip }}</div>{% endif %}</div>{% endif %}
 <div class="abajo"><h1 class="disp">{{ titulo }}</h1>{% if lugar %}<p class="lugar">{{ lugar }}</p>{% endif %}
 {% if dato %}<div class="dato"><b>{{ dato }}</b>{% if dato_txt %}<span>{{ dato_txt|safe }}</span>{% endif %}</div>{% endif %}</div>
 {% if handle %}<div class="handle">@viajar.en.grupo</div>{% endif %}
+{% if cinta %}<div class="cinta" style="background:{{ cinta }}"></div>{% endif %}{% if letra %}<p class="letra"{% if claro %} style="color:var(--verde)"{% endif %}>{{ letra|safe }}</p>{% endif %}{% if logo %}<img class="logo" src="{{ raiz }}/logo-circular.png">{% endif %}
 </div></body></html>
